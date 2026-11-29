@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T11:39:49.818Z",
+    "updatedAt": "2026-11-29T11:41:42.396Z",
     "updatedBy": "Nguyễn Phú Lộc",
     "action": "Học sinh Nguyễn Phú Lộc nộp bài"
   },
@@ -19937,10 +19937,10 @@
       {
         "student": "Nguyễn Phú Lộc",
         "username": "loc",
-        "attempts": 44,
+        "attempts": 45,
         "totalScore": 125,
         "highestScore": 10,
-        "lastSubmit": "18:39:49 29/11/2026"
+        "lastSubmit": "18:41:42 29/11/2026"
       },
       {
         "student": "Thầy Nguyễn Thế Phương",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795952502211,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 24. Phân loại ký tự trong chuỗi",
+        "assignmentId": 32,
+        "score": 10,
+        "timestamp": "18:41:42 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Mvc2@26pro$%911",
+            "expected": "So chu cai: 6\nSo chu so: 6\nSo ky tu dac biet: 3",
+            "actual": "So chu cai: 6\nSo chu so: 6\nSo ky tu dac biet: 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "Doi5hs#%tuyendeu18$",
+            "expected": "So chu cai: 13\nSo chu so: 3\nSo ky tu dac biet: 3",
+            "actual": "So chu cai: 13\nSo chu so: 3\nSo ky tu dac biet: 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "Hello World 2026!",
+            "expected": "So chu cai: 10\nSo chu so: 4\nSo ky tu dac biet: 3",
+            "actual": "So chu cai: 10\nSo chu so: 4\nSo ky tu dac biet: 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "123456",
+            "expected": "So chu cai: 0\nSo chu so: 6\nSo ky tu dac biet: 0",
+            "actual": "So chu cai: 0\nSo chu so: 6\nSo ky tu dac biet: 0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input()\nso= sum(1 for ch in s if ch.isdigit())\nchu= sum(1 for ch in s if ch.isalpha())\nkitudacbiet= len(s)-so-chu\nprint(\"So chu cai:\", chu)\nprint(\"So chu so:\", so)\nprint(\"So ky tu dac biet:\", kitudacbiet)"
+      },
       {
         "id": 1795952389613,
         "student": "Nguyễn Phú Lộc",
@@ -36412,7 +36457,7 @@
       "minh__Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nprint((sorted(Dayn,reverse = True)))\nprint(str(sorted(Dayn)))",
       "minh__Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nif sum(map(int,Dayn)) == int(Dayn[0])*len(Dayn): print(-1)\nelse:\n    if int(max(Dayn)) >= 0:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        if int(max(Dayn)) < 0: print(min(Dayn))\n        else: print(max(Dayn))\n    else:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        print(max(Dayn))",
       "loc__Bài 26. Lọc ký tự chữ và số của thí sinh": "s= input()\nx= \"\".join(ch for ch in s if s.isalnum())\nprint(len(x))\nprint(x)",
-      "loc__Bài 24. Phân loại ký tự trong chuỗi": "s= input()\nso= sum(1 for ch in s if ch.isdigit())\nchu= sum(1 for ch in s if ch.isalpha())\nkitudacbiet= len(s)-so-chu\nprint(\"số chữ cái là:\", chu,\"số chữ số là:\", so,\"số kí tự đặc biệt là:\", kitudacbiet)"
+      "loc__Bài 24. Phân loại ký tự trong chuỗi": "s= input()\nso= sum(1 for ch in s if ch.isdigit())\nchu= sum(1 for ch in s if ch.isalpha())\nkitudacbiet= len(s)-so-chu\nprint(\"So chu cai:\", chu)\nprint(\"So chu so:\", so)\nprint(\"So ky tu dac biet:\", kitudacbiet)"
     },
     "questionFlags": {
       "43": true
