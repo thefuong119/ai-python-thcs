@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T10:13:30.951Z",
+    "updatedAt": "2026-11-29T10:13:39.950Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
     "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 190,
+        "attempts": 191,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "17:13:30 29/11/2026"
+        "lastSubmit": "17:13:39 29/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795947219176,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy",
+        "assignmentId": 559,
+        "score": 10,
+        "timestamp": "17:13:39 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n5 9 2 9 7 4",
+            "expected": "7",
+            "actual": "7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n8 8 8 8",
+            "expected": "-1",
+            "actual": "-1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "5\n-10 -3 -7 -3 -1",
+            "expected": "-3",
+            "actual": "-3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "2\n12 20",
+            "expected": "12",
+            "actual": "12",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nif sum(map(int,Dayn)) == int(Dayn[0])*len(Dayn): print(-1)\nelse:\n    if int(max(Dayn)) >= 0:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        if int(max(Dayn)) < 0: print(min(Dayn))\n        else: print(max(Dayn))\n    else:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        print(max(Dayn))"
+      },
       {
         "id": 1795947210787,
         "student": "Lê Nguyễn Quang Minh",
@@ -32194,7 +32239,8 @@
         "549": true,
         "550": true,
         "551": true,
-        "557": true
+        "557": true,
+        "559": true
       },
       "hocsinh": {
         "1": true,
@@ -35964,6 +36010,45 @@
             "id": 4,
             "input": "5 -2\n4 -2 0 1 8",
             "expected": "2",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "559": {
+        "id": 559,
+        "title": "Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($2 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy tìm và in ra giá trị lớn thứ hai phân biệt trong dãy (tức là số lớn nhất nhưng nhỏ hơn giá trị lớn nhất của dãy). Nếu tất cả các phần tử trong dãy đều bằng nhau thì in ra -1.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nphan_biet = sorted(set(a), reverse=True)\nif len(phan_biet) < 2:\n print(-1)\nelse:\n print(phan_biet[1])",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n5 9 2 9 7 4",
+            "expected": "7",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n8 8 8 8",
+            "expected": "-1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "5\n-10 -3 -7 -3 -1",
+            "expected": "-3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "2\n12 20",
+            "expected": "12",
             "point": 2.5,
             "is_hidden": false
           }
