@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T08:09:12.511Z",
+    "updatedAt": "2026-11-29T08:09:33.590Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 182,
+        "attempts": 183,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "14:50:11 29/11/2026"
+        "lastSubmit": "15:09:33 29/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795939773411,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả",
+        "assignmentId": 476,
+        "score": 0,
+        "timestamp": "15:09:33 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n3 -4 0 -1 7",
+            "expected": "2\n3 0 0 0 7",
+            "actual": "3 0 0 0 7",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "3\n1 2 3",
+            "expected": "0\n1 2 3",
+            "actual": "1 2 3",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "4\n-5 -6 -7 -8",
+            "expected": "4\n0 0 0 0",
+            "actual": "0 0 0 0",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "2\n0 -1",
+            "expected": "1\n0 0",
+            "actual": "0 0",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nDayMoi = ''\nfor i in Dayn:\n    if int(i) < 0:\n        DayMoi += '0 '\n    else: DayMoi += i + ' '\nprint(DayMoi[:-1])"
+      },
       {
         "id": 1795938611531,
         "student": "Lê Nguyễn Quang Minh",
@@ -31806,6 +31851,7 @@
         "473": true,
         "474": true,
         "475": true,
+        "476": true,
         "492": true,
         "493": true,
         "494": true,
@@ -34434,6 +34480,45 @@
           }
         ]
       },
+      "476": {
+        "id": 476,
+        "title": "Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy đếm xem trong mảng có bao nhiêu số âm, sau đó thay thế tất cả các số âm đó bằng giá trị $0$. Dòng thứ nhất in ra số lượng phần tử âm đã thay thế; dòng thứ hai in ra mảng sau khi biến đổi, các phần tử cách nhau bởi dấu cách.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ndem = 0\nfor i in range(n):\n if a[i] < 0:\n a[i] = 0\n dem += 1\nprint(dem)\nprint(\" \".join(map(str, a)))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5\n3 -4 0 -1 7",
+            "expected": "2\n3 0 0 0 7",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "3\n1 2 3",
+            "expected": "0\n1 2 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "4\n-5 -6 -7 -8",
+            "expected": "4\n0 0 0 0",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "2\n0 -1",
+            "expected": "1\n0 0",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
       "492": {
         "id": 492,
         "title": "Bài 16 (Rẽ nhánh): Tính tiền điện sinh hoạt theo bậc thang",
@@ -35578,7 +35663,8 @@
       "minh__Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input()\ndef tong(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)\ndef average(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)/len(numbers)\nprint(tong(Dayn),f'{average(Dayn):.2f}')",
       "minh__Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nChan = 0\nLe = 0\nfor i in Dayn:\n    if int(i) % 2 == 0: Chan += 1\n    else: Le += 1\nprint(Chan,Le)",
       "minh__Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = ''\ny = 1\nif (int(max(Dayn)) < 0)and(int(min(Dayn)) < 0):\n    for i in Dayn:\n        if int(i) == int(min(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    print(min(Dayn),max(Dayn))\nelse:\n    for i in Dayn:\n        if int(i) == int(max(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    if (int(max(Dayn)) > 0)and(int(min(Dayn)) < 0):\n        Lon = max(Dayn)\n        Dayn.remove(max(Dayn))\n        print(Lon,max(Dayn))\n    else: print(max(Dayn),min(Dayn))\nprint(ViTri[:-1])",
-      "minh__Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = 1\nTong = 0\nDem = 0\nfor i in Dayn:\n    if ViTri % 2 == 0:\n        if int(i) % 2 == 1:\n            Tong += int(i)\n            Dem += 1\n    ViTri += 1\nif Dem == 0: print('0.00')\nelse: print(f'{Tong/Dem:.2f}')"
+      "minh__Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = 1\nTong = 0\nDem = 0\nfor i in Dayn:\n    if ViTri % 2 == 0:\n        if int(i) % 2 == 1:\n            Tong += int(i)\n            Dem += 1\n    ViTri += 1\nif Dem == 0: print('0.00')\nelse: print(f'{Tong/Dem:.2f}')",
+      "minh__Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nDayMoi = ''\nfor i in Dayn:\n    if int(i) < 0:\n        DayMoi += '0 '\n    else: DayMoi += i + ' '\nprint(DayMoi[:-1])"
     },
     "questionFlags": {
       "43": true
