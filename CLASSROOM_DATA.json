@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T08:25:13.116Z",
+    "updatedAt": "2026-11-29T08:25:19.646Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
     "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 187,
+        "attempts": 188,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "15:25:12 29/11/2026"
+        "lastSubmit": "15:25:19 29/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795940719499,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy",
+        "assignmentId": 557,
+        "score": 10,
+        "timestamp": "15:25:19 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7 5\n3 5 8 5 2 9 5",
+            "expected": "2 4 7",
+            "actual": "2 4 7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "5 10\n1 2 3 4 5",
+            "expected": "-1",
+            "actual": "-1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "4 7\n7 7 7 7",
+            "expected": "1 2 3 4",
+            "actual": "1 2 3 4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "5 -2\n4 -2 0 1 8",
+            "expected": "2",
+            "actual": "2",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nNhapVao = input()\nn = int(NhapVao.split()[0])\nX = int(NhapVao.split()[1])\nDayn = input().split()\nViTri = 1\nKetQua = ''\nfor i in Dayn:\n    if int(i) == X:\n        KetQua += str(ViTri) + ' '\n    ViTri += 1\nif KetQua == '': print(-1)\nelse: print(KetQua[:-1])"
+      },
       {
         "id": 1795940712965,
         "student": "Lê Nguyễn Quang Minh",
@@ -32057,7 +32102,8 @@
         "548": true,
         "549": true,
         "550": true,
-        "551": true
+        "551": true,
+        "557": true
       },
       "hocsinh": {
         "1": true,
@@ -35710,6 +35756,45 @@
             "id": 4,
             "input": "2\n0 -1",
             "expected": "1\n0 0",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "557": {
+        "id": 557,
+        "title": "Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập hai số nguyên $n$ và $X$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ (đánh chỉ số từ $1$ đến $n$). Sử dụng thuật toán tìm kiếm tuần tự để liệt kê tất cả các vị trí mà phần tử có giá trị bằng $X$ theo thứ tự tăng dần, cách nhau bởi dấu cách. Nếu không tìm thấy $X$ thì in ra -1.",
+        "templateCode": "n, x = map(int, input().split())\na = list(map(int, input().split()))\nvi_tri = []\nfor i in range(n):\n if a[i] == x:\n vi_tri.append(str(i + 1))\nif vi_tri:\n print(\" \".join(vi_tri))\nelse:\n print(-1)",
+        "tests": [
+          {
+            "id": 1,
+            "input": "7 5\n3 5 8 5 2 9 5",
+            "expected": "2 4 7",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "5 10\n1 2 3 4 5",
+            "expected": "-1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "4 7\n7 7 7 7",
+            "expected": "1 2 3 4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "5 -2\n4 -2 0 1 8",
+            "expected": "2",
             "point": 2.5,
             "is_hidden": false
           }
