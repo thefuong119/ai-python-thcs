@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T05:00:22.780Z",
+    "updatedAt": "2026-11-29T05:00:28.328Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
     "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 174,
+        "attempts": 175,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "12:00:22 29/11/2026"
+        "lastSubmit": "12:00:28 29/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795928428156,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng",
+        "assignmentId": 547,
+        "score": 10,
+        "timestamp": "12:00:28 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n2 4 6 8 10",
+            "expected": "30 6.00",
+            "actual": "30 6.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n1 2 3 5",
+            "expected": "11 2.75",
+            "actual": "11 2.75",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "1\n-7",
+            "expected": "-7 -7.00",
+            "actual": "-7 -7.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "3\n0 0 0",
+            "expected": "0 0.00",
+            "actual": "0 0.00",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input()\ndef tong(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)\ndef average(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)/len(numbers)\nprint(tong(Dayn),f'{average(Dayn):.2f}')"
+      },
       {
         "id": 1795928422592,
         "student": "Lê Nguyễn Quang Minh",
@@ -31462,7 +31507,8 @@
         "538": true,
         "539": true,
         "540": true,
-        "541": true
+        "541": true,
+        "547": true
       },
       "hocsinh": {
         "1": true,
@@ -34725,6 +34771,45 @@
             "id": 4,
             "input": "a1b2c3",
             "expected": "abc\n123",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "547": {
+        "id": 547,
+        "title": "Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ cách nhau bởi dấu cách. Hãy tính tổng các phần tử và trung bình cộng của mảng (làm tròn đến $2$ chữ số thập phân). In hai kết quả trên cùng một dòng, cách nhau bởi dấu cách.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ntong = sum(a)\ntb = tong / n\nprint(f\"{tong} {tb:.2f}\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5\n2 4 6 8 10",
+            "expected": "30 6.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n1 2 3 5",
+            "expected": "11 2.75",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "1\n-7",
+            "expected": "-7 -7.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "3\n0 0 0",
+            "expected": "0 0.00",
             "point": 2.5,
             "is_hidden": false
           }
