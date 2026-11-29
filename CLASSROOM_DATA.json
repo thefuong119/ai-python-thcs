@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T13:27:37.217Z",
+    "updatedAt": "2026-11-29T13:28:10.189Z",
     "updatedBy": "Nguyễn Phú Lộc",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Nguyễn Phú Lộc nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19937,10 +19937,10 @@
       {
         "student": "Nguyễn Phú Lộc",
         "username": "loc",
-        "attempts": 46,
+        "attempts": 47,
         "totalScore": 125,
         "highestScore": 10,
-        "lastSubmit": "20:00:04 29/11/2026"
+        "lastSubmit": "20:28:09 29/11/2026"
       },
       {
         "student": "Thầy Nguyễn Thế Phương",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795958889999,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 46 (Xử lý xâu): Đếm số lượng chữ cái và chữ số trong xâu",
+        "assignmentId": 462,
+        "score": 10,
+        "timestamp": "20:28:09 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Python3.11@2026",
+            "expected": "6 7",
+            "actual": "6 7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "HSG Tin Hoc 8",
+            "expected": "9 1",
+            "actual": "9 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "123456",
+            "expected": "0 6",
+            "actual": "0 6",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "!@#$%^&*()",
+            "expected": "0 0",
+            "actual": "0 0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input()\ndigits= 0\nalpha= 0\nfor ch in s:\n    if (\"a\"<= ch <= \"z\") or (\"A\" <= ch <= \"Z\"):\n        alpha+= 1\n    elif \"0\"<=ch<=\"9\":\n        digits+= 1\nprint(alpha, digits)"
+      },
       {
         "id": 1795957204023,
         "student": "Nguyễn Phú Lộc",
@@ -36504,7 +36549,7 @@
       "minh__Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nif sum(map(int,Dayn)) == int(Dayn[0])*len(Dayn): print(-1)\nelse:\n    if int(max(Dayn)) >= 0:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        if int(max(Dayn)) < 0: print(min(Dayn))\n        else: print(max(Dayn))\n    else:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        print(max(Dayn))",
       "loc__Bài 26. Lọc ký tự chữ và số của thí sinh": "s= input()\nx= \"\".join(ch for ch in s if s.isalnum())\nprint(len(x))\nprint(x)",
       "loc__Bài 24. Phân loại ký tự trong chuỗi": "s= input()\nso= sum(1 for ch in s if ch.isdigit())\nchu= sum(1 for ch in s if ch.isalpha())\nkitudacbiet= len(s)-so-chu\nprint(\"So chu cai:\", chu)\nprint(\"So chu so:\", so)\nprint(\"So ky tu dac biet:\", kitudacbiet)",
-      "loc__Bài 46 (Xử lý xâu): Đếm số lượng chữ cái và chữ số trong xâu": "s= input()\ndigits= 0\nalpha= 0\nfor ch in s:\n    if (\"a\"<= s <= \"z\") or (\"A\" <= s <= \"Z\"):\n        alpha+= 1\n    elif \"0\"<=s<=\"9\":\n        digits+= 1\nprint(alpha, digits)"
+      "loc__Bài 46 (Xử lý xâu): Đếm số lượng chữ cái và chữ số trong xâu": "s= input()\ndigits= 0\nalpha= 0\nfor ch in s:\n    if (\"a\"<= ch <= \"z\") or (\"A\" <= ch <= \"Z\"):\n        alpha+= 1\n    elif \"0\"<=ch<=\"9\":\n        digits+= 1\nprint(alpha, digits)"
     },
     "questionFlags": {
       "43": true
