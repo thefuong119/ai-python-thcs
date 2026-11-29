@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T05:15:26.948Z",
+    "updatedAt": "2026-11-29T05:18:06.003Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 175,
+        "attempts": 176,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "12:00:28 29/11/2026"
+        "lastSubmit": "12:18:05 29/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795929485840,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng",
+        "assignmentId": 473,
+        "score": 10,
+        "timestamp": "12:18:05 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n1 2 3 4 5 6",
+            "expected": "3 3",
+            "actual": "3 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n2 8 10 0",
+            "expected": "4 0",
+            "actual": "4 0",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "5\n-3 -1 5 7 9",
+            "expected": "0 5",
+            "actual": "0 5",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "3\n11 22 33",
+            "expected": "1 2",
+            "actual": "1 2",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nChan = 0\nLe = 0\nfor i in Dayn:\n    if int(i) % 2 == 0: Chan += 1\n    else: Le += 1\nprint(Chan,Le)"
+      },
       {
         "id": 1795928428156,
         "student": "Lê Nguyễn Quang Minh",
@@ -31488,6 +31533,7 @@
         "465": true,
         "466": true,
         "472": true,
+        "473": true,
         "492": true,
         "493": true,
         "494": true,
@@ -33996,6 +34042,45 @@
           }
         ]
       },
+      "473": {
+        "id": 473,
+        "title": "Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên cách nhau bởi dấu cách. Hãy đếm xem trong mảng có bao nhiêu số chẵn và bao nhiêu số lẻ. In ra hai số tìm được trên cùng một dòng, cách nhau bởi một dấu cách.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nchan = 0\nfor x in a:\n if x % 2 == 0:\n chan += 1\nle = n - chan\nprint(chan, le)",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n1 2 3 4 5 6",
+            "expected": "3 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n2 8 10 0",
+            "expected": "4 0",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "5\n-3 -1 5 7 9",
+            "expected": "0 5",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "3\n11 22 33",
+            "expected": "1 2",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
       "492": {
         "id": 492,
         "title": "Bài 16 (Rẽ nhánh): Tính tiền điện sinh hoạt theo bậc thang",
@@ -35020,7 +35105,8 @@
       "loc__Bài 16. Rút gọn tối đa dãy số": "s= input().strip()\ndigits= [int(ch) for ch in s ]\nwhile len(digits)> 1:\n    tong= sum(digits)\n    digits= [int(ch) for ch in str(tong) ]\nprint(digits[0])\n    ",
       "loc__Bài 21. Tách từ và tìm từ dài nhất": "s= input().strip()\nword= s.split()\nprint(len(word))\nif word:\n    max_word = max(word, key=len )\nprint(max_word)",
       "loc__Bài 22. Số cạnh tạo thành tam giác": "s, n= map(int, input().split())\nprint(2*min(s, n)-1)",
-      "minh__Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input()\ndef tong(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)\ndef average(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)/len(numbers)\nprint(tong(Dayn),f'{average(Dayn):.2f}')"
+      "minh__Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input()\ndef tong(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)\ndef average(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)/len(numbers)\nprint(tong(Dayn),f'{average(Dayn):.2f}')",
+      "minh__Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nChan = 0\nLe = 0\nfor i in Dayn:\n    if int(i) % 2 == 0: Chan += 1\n    else: Le += 1\nprint(Chan,Le)"
     },
     "questionFlags": {
       "43": true
