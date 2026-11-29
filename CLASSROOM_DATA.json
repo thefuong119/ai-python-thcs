@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T06:02:47.076Z",
+    "updatedAt": "2026-11-29T06:02:58.754Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
     "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 179,
+        "attempts": 180,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "13:02:46 29/11/2026"
+        "lastSubmit": "13:02:58 29/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795932178579,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất",
+        "assignmentId": 549,
+        "score": 10,
+        "timestamp": "13:02:58 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n4 9 2 9 1 9",
+            "expected": "9 1\n2 4 6",
+            "actual": "9 1\n2 4 6",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n-5 -2 -9 -2",
+            "expected": "-2 -9\n2 4",
+            "actual": "-2 -9\n2 4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 7 7",
+            "expected": "7 7\n1 2 3",
+            "actual": "7 7\n1 2 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n15",
+            "expected": "15 15\n1",
+            "actual": "15 15\n1",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = ''\ny = 1\nif (int(max(Dayn)) < 0)and(int(min(Dayn)) < 0):\n    for i in Dayn:\n        if int(i) == int(min(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    print(min(Dayn),max(Dayn))\nelse:\n    for i in Dayn:\n        if int(i) == int(max(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    if (int(max(Dayn)) > 0)and(int(min(Dayn)) < 0):\n        Lon = max(Dayn)\n        Dayn.remove(max(Dayn))\n        print(Lon,max(Dayn))\n    else: print(max(Dayn),min(Dayn))\nprint(ViTri[:-1])"
+      },
       {
         "id": 1795932166925,
         "student": "Lê Nguyễn Quang Minh",
@@ -31691,7 +31736,8 @@
         "540": true,
         "541": true,
         "547": true,
-        "548": true
+        "548": true,
+        "549": true
       },
       "hocsinh": {
         "1": true,
@@ -35110,6 +35156,45 @@
             "id": 4,
             "input": "3\n11 22 33",
             "expected": "1 2",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "549": {
+        "id": 549,
+        "title": "Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ (chỉ số đánh từ $1$ đến $n$). Dòng thứ nhất in ra giá trị lớn nhất và giá trị nhỏ nhất của mảng, cách nhau bởi dấu cách; dòng thứ hai in ra tất cả các vị trí (theo thứ tự tăng dần) mà phần tử đạt giá trị lớn nhất.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nmax_val = max(a)\nmin_val = min(a)\nvi_tri = [str(i + 1) for i in range(n) if a[i] == max_val]\nprint(max_val, min_val)\nprint(\" \".join(vi_tri))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n4 9 2 9 1 9",
+            "expected": "9 1\n2 4 6",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n-5 -2 -9 -2",
+            "expected": "-2 -9\n2 4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n7 7 7",
+            "expected": "7 7\n1 2 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "1\n15",
+            "expected": "15 15\n1",
             "point": 2.5,
             "is_hidden": false
           }
