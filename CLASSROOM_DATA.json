@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T08:36:15.646Z",
+    "updatedAt": "2026-11-29T08:45:22.667Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 188,
+        "attempts": 189,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "15:25:19 29/11/2026"
+        "lastSubmit": "15:45:22 29/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795941922474,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "assignmentId": 483,
+        "score": 0,
+        "timestamp": "15:45:22 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "actual": "['9', '7', '3', '20', '15']\n['15', '20', '3', '7', '9']",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "actual": "['10', '0', '-4', '-1']\n['-1', '-4', '0', '10']",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "actual": "['5', '5', '5']\n['5', '5', '5']",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "actual": "['42']\n['42']",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nprint((sorted(Dayn,reverse = True)))\nprint(str(sorted(Dayn)))"
+      },
       {
         "id": 1795940719499,
         "student": "Lê Nguyễn Quang Minh",
@@ -32078,6 +32123,7 @@
         "475": true,
         "476": true,
         "482": true,
+        "483": true,
         "492": true,
         "493": true,
         "494": true,
@@ -34786,6 +34832,45 @@
           }
         ]
       },
+      "483": {
+        "id": 483,
+        "title": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy sắp xếp dãy số đó theo thứ tự tăng dần và giảm dần. Dòng thứ nhất in ra dãy đã sắp xếp tăng dần; dòng thứ hai in ra dãy đã sắp xếp giảm dần (các số cách nhau bởi dấu cách).",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ntang = sorted(a)\ngiam = sorted(a, reverse=True)\nprint(\" \".join(map(str, tang)))\nprint(\" \".join(map(str, giam)))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
       "492": {
         "id": 492,
         "title": "Bài 16 (Rẽ nhánh): Tính tiền điện sinh hoạt theo bậc thang",
@@ -36010,7 +36095,8 @@
       "minh__Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = ''\ny = 1\nif (int(max(Dayn)) < 0)and(int(min(Dayn)) < 0):\n    for i in Dayn:\n        if int(i) == int(min(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    print(min(Dayn),max(Dayn))\nelse:\n    for i in Dayn:\n        if int(i) == int(max(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    if (int(max(Dayn)) > 0)and(int(min(Dayn)) < 0):\n        Lon = max(Dayn)\n        Dayn.remove(max(Dayn))\n        print(Lon,max(Dayn))\n    else: print(max(Dayn),min(Dayn))\nprint(ViTri[:-1])",
       "minh__Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = 1\nTong = 0\nDem = 0\nfor i in Dayn:\n    if ViTri % 2 == 0:\n        if int(i) % 2 == 1:\n            Tong += int(i)\n            Dem += 1\n    ViTri += 1\nif Dem == 0: print('0.00')\nelse: print(f'{Tong/Dem:.2f}')",
       "minh__Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nDayMoi = ''\nDem = 0\nfor i in Dayn:\n    if int(i) < 0:\n        DayMoi += '0 '\n        Dem += 1\n    else: DayMoi += i + ' '\nprint(Dem)\nprint(DayMoi[:-1])",
-      "minh__Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy": "# Viết mã Python của em ở đây...\nNhapVao = input()\nn = int(NhapVao.split()[0])\nX = int(NhapVao.split()[1])\nDayn = input().split()\nViTri = 1\nKetQua = ''\nfor i in Dayn:\n    if int(i) == X:\n        KetQua += str(ViTri) + ' '\n    ViTri += 1\nif KetQua == '': print(-1)\nelse: print(KetQua[:-1])"
+      "minh__Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy": "# Viết mã Python của em ở đây...\nNhapVao = input()\nn = int(NhapVao.split()[0])\nX = int(NhapVao.split()[1])\nDayn = input().split()\nViTri = 1\nKetQua = ''\nfor i in Dayn:\n    if int(i) == X:\n        KetQua += str(ViTri) + ' '\n    ViTri += 1\nif KetQua == '': print(-1)\nelse: print(KetQua[:-1])",
+      "minh__Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nprint((sorted(Dayn,reverse = True)))\nprint(str(sorted(Dayn)))"
     },
     "questionFlags": {
       "43": true
