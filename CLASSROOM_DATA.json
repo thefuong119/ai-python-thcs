@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T11:26:26.341Z",
+    "updatedAt": "2026-11-29T11:26:39.329Z",
     "updatedBy": "Nguyễn Phú Lộc",
     "action": "Học sinh Nguyễn Phú Lộc nộp bài"
   },
@@ -19937,10 +19937,10 @@
       {
         "student": "Nguyễn Phú Lộc",
         "username": "loc",
-        "attempts": 42,
+        "attempts": 43,
         "totalScore": 125,
         "highestScore": 10,
-        "lastSubmit": "18:26:26 29/11/2026"
+        "lastSubmit": "18:26:39 29/11/2026"
       },
       {
         "student": "Thầy Nguyễn Thế Phương",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795951599085,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 26. Lọc ký tự chữ và số của thí sinh",
+        "assignmentId": 34,
+        "score": 5,
+        "timestamp": "18:26:39 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "123abcABC",
+            "expected": "9\n123abcABC",
+            "actual": "9\n123abcABC",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "Tin @! Hoc:; Pro #&%2026",
+            "expected": "13\nTinHocPro2026",
+            "actual": "0",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "THCS, Thanh Dong - 2026!",
+            "expected": "17\nTHCSThanhDong2026",
+            "actual": "0",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "@#$$%^&*",
+            "expected": "0",
+            "actual": "0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input()\nx= \"\".join(ch for ch in s if s.isalnum())\nprint(len(x))\nprint(x)"
+      },
       {
         "id": 1795951586106,
         "student": "Nguyễn Phú Lộc",
@@ -36320,7 +36365,7 @@
       "minh__Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy": "# Viết mã Python của em ở đây...\nNhapVao = input()\nn = int(NhapVao.split()[0])\nX = int(NhapVao.split()[1])\nDayn = input().split()\nViTri = 1\nKetQua = ''\nfor i in Dayn:\n    if int(i) == X:\n        KetQua += str(ViTri) + ' '\n    ViTri += 1\nif KetQua == '': print(-1)\nelse: print(KetQua[:-1])",
       "minh__Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nprint((sorted(Dayn,reverse = True)))\nprint(str(sorted(Dayn)))",
       "minh__Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nif sum(map(int,Dayn)) == int(Dayn[0])*len(Dayn): print(-1)\nelse:\n    if int(max(Dayn)) >= 0:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        if int(max(Dayn)) < 0: print(min(Dayn))\n        else: print(max(Dayn))\n    else:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        print(max(Dayn))",
-      "loc__Bài 26. Lọc ký tự chữ và số của thí sinh": "s= input().lower()\nx= \"\".join(ch for ch in s if s.isalnum())\nprint(len(x))\nprint(x)"
+      "loc__Bài 26. Lọc ký tự chữ và số của thí sinh": "s= input()\nx= \"\".join(ch for ch in s if s.isalnum())\nprint(len(x))\nprint(x)"
     },
     "questionFlags": {
       "43": true
