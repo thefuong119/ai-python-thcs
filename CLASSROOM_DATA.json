@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T14:33:10.603Z",
+    "updatedAt": "2026-11-29T14:33:32.625Z",
     "updatedBy": "Nguyễn Phú Lộc",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Nguyễn Phú Lộc nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19937,10 +19937,10 @@
       {
         "student": "Nguyễn Phú Lộc",
         "username": "loc",
-        "attempts": 62,
+        "attempts": 63,
         "totalScore": 125,
         "highestScore": 10,
-        "lastSubmit": "21:03:50 29/11/2026"
+        "lastSubmit": "21:33:32 29/11/2026"
       },
       {
         "student": "Thầy Nguyễn Thế Phương",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795962812417,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 50 (Xử lý xâu): Tách riêng phần chữ cái và phần chữ số từ xâu hỗn hợp",
+        "assignmentId": 466,
+        "score": 10,
+        "timestamp": "21:33:32 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Tin8Hoc9Pro2026!",
+            "expected": "TinHocPro\n892026",
+            "actual": "TinHocPro\n892026",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "2026",
+            "expected": "NONE\n2026",
+            "actual": "NONE\n2026",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "Python",
+            "expected": "Python\nNONE",
+            "actual": "Python\nNONE",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "a1b2c3",
+            "expected": "abc\n123",
+            "actual": "abc\n123",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input()\ns1= \"\"\ns2= \"\"\nfor i in s:\n    if (\"a\"<=i<=\"z\") or (\"A\"<=i<=\"Z\"):\n        s1+= i\n    elif \"0\"<=i<=\"9\":\n        s2+= i\nprint(s1 if s1 else \"NONE\")\nprint(s2 if s2 else \"NONE\")"
+      },
       {
         "id": 1795961030644,
         "student": "Nguyễn Phú Lộc",
@@ -33104,7 +33149,8 @@
         "462": true,
         "463": true,
         "464": true,
-        "465": true
+        "465": true,
+        "466": true
       },
       "minh": {
         "1": true,
@@ -37229,7 +37275,8 @@
       "loc__Bài 46 (Xử lý xâu): Đếm số lượng chữ cái và chữ số trong xâu": "s= input()\ndigits= 0\nalpha= 0\nfor ch in s:\n    if (\"a\"<= ch <= \"z\") or (\"A\" <= ch <= \"Z\"):\n        alpha+= 1\n    elif \"0\"<=ch<=\"9\":\n        digits+= 1\nprint(alpha, digits)",
       "loc__Bài 47 (Xử lý xâu): Đếm số nguyên âm tiếng Anh trong xâu": "s= input()\nnguyen_am= \"AEIOUaeiou\"\ndem= 0\nfor i in nguyen_am:\n    if i in nguyen_am:\n        dem+= 1\nprint(dem)\n        ",
       "loc__Bài 48 (Xử lý xâu): Kiểm tra xâu đối xứng (Palindrome)": "s= input().strip()\nif s==s[::-1]:\n    print(\"Co\")\nelse:\n    print(\"Khong\")",
-      "loc__Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      "loc__Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))",
+      "loc__Bài 50 (Xử lý xâu): Tách riêng phần chữ cái và phần chữ số từ xâu hỗn hợp": "s= input()\ns1= \"\"\ns2= \"\"\nfor i in s:\n    if (\"a\"<=i<=\"z\") or (\"A\"<=i<=\"Z\"):\n        s1+= i\n    elif \"0\"<=i<=\"9\":\n        s2+= i\nprint(s1 if s1 else \"NONE\")\nprint(s2 if s2 else \"NONE\")"
     },
     "questionFlags": {
       "43": true
