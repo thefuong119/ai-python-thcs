@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T07:49:22.584Z",
+    "updatedAt": "2026-11-29T07:50:02.708Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 180,
+        "attempts": 181,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "13:02:58 29/11/2026"
+        "lastSubmit": "14:50:02 29/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795938602559,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn",
+        "assignmentId": 475,
+        "score": 10,
+        "timestamp": "14:50:02 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n10 3 8 5 6 7",
+            "expected": "5.00",
+            "actual": "5.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n1 2 3 4",
+            "expected": "0.00",
+            "actual": "0.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "5\n2 9 4 4 6",
+            "expected": "9.00",
+            "actual": "9.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "4\n0 3 0 6",
+            "expected": "3.00",
+            "actual": "3.00",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = 1\nTong = 0\nDem = 0\nfor i in Dayn:\n    if ViTri % 2 == 0:\n        if int(i) % 2 == 1:\n            Tong += int(i)\n            Dem += 1\n    ViTri += 1\nif Dem == 0: print('0.00')\nelse: print(f'{Tong/Dem:.2f}')"
+      },
       {
         "id": 1795932178579,
         "student": "Lê Nguyễn Quang Minh",
@@ -31715,6 +31760,7 @@
         "472": true,
         "473": true,
         "474": true,
+        "475": true,
         "492": true,
         "493": true,
         "494": true,
@@ -34303,6 +34349,45 @@
           }
         ]
       },
+      "475": {
+        "id": 475,
+        "title": "Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ (đánh chỉ số từ $1$ đến $n$). Hãy tính trung bình cộng của các số lẻ nằm ở vị trí chẵn (tức là chỉ số $i$ chia hết cho $2$ và $a_i$ là số lẻ). In kết quả làm tròn đến $2$ chữ số thập phân; nếu không có phần tử nào thỏa mãn thì in ra 0.00.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ntong = 0\ndem = 0\nfor i in range(1, n, 2):\n if a[i] % 2 != 0:\n tong += a[i]\n dem += 1\nif dem == 0:\n print(\"0.00\")\nelse:\n print(f\"{tong / dem:.2f}\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n10 3 8 5 6 7",
+            "expected": "5.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n1 2 3 4",
+            "expected": "0.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "5\n2 9 4 4 6",
+            "expected": "9.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "4\n0 3 0 6",
+            "expected": "3.00",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
       "492": {
         "id": 492,
         "title": "Bài 16 (Rẽ nhánh): Tính tiền điện sinh hoạt theo bậc thang",
@@ -35407,7 +35492,8 @@
       "loc__Bài 22. Số cạnh tạo thành tam giác": "s, n= map(int, input().split())\nprint(2*min(s, n)-1)",
       "minh__Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input()\ndef tong(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)\ndef average(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)/len(numbers)\nprint(tong(Dayn),f'{average(Dayn):.2f}')",
       "minh__Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nChan = 0\nLe = 0\nfor i in Dayn:\n    if int(i) % 2 == 0: Chan += 1\n    else: Le += 1\nprint(Chan,Le)",
-      "minh__Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = ''\ny = 1\nif (int(max(Dayn)) < 0)and(int(min(Dayn)) < 0):\n    for i in Dayn:\n        if int(i) == int(min(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    print(min(Dayn),max(Dayn))\nelse:\n    for i in Dayn:\n        if int(i) == int(max(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    if (int(max(Dayn)) > 0)and(int(min(Dayn)) < 0):\n        Lon = max(Dayn)\n        Dayn.remove(max(Dayn))\n        print(Lon,max(Dayn))\n    else: print(max(Dayn),min(Dayn))\nprint(ViTri[:-1])"
+      "minh__Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = ''\ny = 1\nif (int(max(Dayn)) < 0)and(int(min(Dayn)) < 0):\n    for i in Dayn:\n        if int(i) == int(min(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    print(min(Dayn),max(Dayn))\nelse:\n    for i in Dayn:\n        if int(i) == int(max(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    if (int(max(Dayn)) > 0)and(int(min(Dayn)) < 0):\n        Lon = max(Dayn)\n        Dayn.remove(max(Dayn))\n        print(Lon,max(Dayn))\n    else: print(max(Dayn),min(Dayn))\nprint(ViTri[:-1])",
+      "minh__Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = 1\nTong = 0\nDem = 0\nfor i in Dayn:\n    if ViTri % 2 == 0:\n        if int(i) % 2 == 1:\n            Tong += int(i)\n            Dem += 1\n    ViTri += 1\nif Dem == 0: print('0.00')\nelse: print(f'{Tong/Dem:.2f}')"
     },
     "questionFlags": {
       "43": true
