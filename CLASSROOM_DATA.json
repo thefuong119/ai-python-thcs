@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T14:02:27.542Z",
+    "updatedAt": "2026-11-29T14:03:45.637Z",
     "updatedBy": "Nguyễn Phú Lộc",
     "action": "Học sinh Nguyễn Phú Lộc nộp bài"
   },
@@ -19937,10 +19937,10 @@
       {
         "student": "Nguyễn Phú Lộc",
         "username": "loc",
-        "attempts": 58,
+        "attempts": 61,
         "totalScore": 125,
         "highestScore": 10,
-        "lastSubmit": "21:02:27 29/11/2026"
+        "lastSubmit": "21:02:28 29/11/2026"
       },
       {
         "student": "Thầy Nguyễn Thế Phương",
@@ -20530,6 +20530,141 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795960948197,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:28 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960947964,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:27 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960947737,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:27 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
       {
         "id": 1795960947367,
         "student": "Nguyễn Phú Lộc",
