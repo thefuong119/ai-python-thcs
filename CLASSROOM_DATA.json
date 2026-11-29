@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-29T13:47:38.570Z",
+    "updatedAt": "2026-11-29T13:51:57.024Z",
     "updatedBy": "Nguyễn Phú Lộc",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Nguyễn Phú Lộc nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19937,10 +19937,10 @@
       {
         "student": "Nguyễn Phú Lộc",
         "username": "loc",
-        "attempts": 48,
+        "attempts": 49,
         "totalScore": 125,
         "highestScore": 10,
-        "lastSubmit": "20:47:28 29/11/2026"
+        "lastSubmit": "20:51:56 29/11/2026"
       },
       {
         "student": "Thầy Nguyễn Thế Phương",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1795960316751,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 48 (Xử lý xâu): Kiểm tra xâu đối xứng (Palindrome)",
+        "assignmentId": 464,
+        "score": 10,
+        "timestamp": "20:51:56 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "radar",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "python",
+            "expected": "Khong",
+            "actual": "Khong",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "abba",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "a",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input().strip()\nif s==s[::-1]:\n    print(\"Co\")\nelse:\n    print(\"Khong\")"
+      },
       {
         "id": 1795960048025,
         "student": "Nguyễn Phú Lộc",
@@ -32472,7 +32517,8 @@
         "32": true,
         "34": true,
         "462": true,
-        "463": true
+        "463": true,
+        "464": true
       },
       "minh": {
         "1": true,
@@ -36595,7 +36641,8 @@
       "loc__Bài 26. Lọc ký tự chữ và số của thí sinh": "s= input()\nx= \"\".join(ch for ch in s if s.isalnum())\nprint(len(x))\nprint(x)",
       "loc__Bài 24. Phân loại ký tự trong chuỗi": "s= input()\nso= sum(1 for ch in s if ch.isdigit())\nchu= sum(1 for ch in s if ch.isalpha())\nkitudacbiet= len(s)-so-chu\nprint(\"So chu cai:\", chu)\nprint(\"So chu so:\", so)\nprint(\"So ky tu dac biet:\", kitudacbiet)",
       "loc__Bài 46 (Xử lý xâu): Đếm số lượng chữ cái và chữ số trong xâu": "s= input()\ndigits= 0\nalpha= 0\nfor ch in s:\n    if (\"a\"<= ch <= \"z\") or (\"A\" <= ch <= \"Z\"):\n        alpha+= 1\n    elif \"0\"<=ch<=\"9\":\n        digits+= 1\nprint(alpha, digits)",
-      "loc__Bài 47 (Xử lý xâu): Đếm số nguyên âm tiếng Anh trong xâu": "s= input()\nnguyen_am= \"AEIOUaeiou\"\ndem= 0\nfor i in nguyen_am:\n    if i in nguyen_am:\n        dem+= 1\nprint(dem)\n        "
+      "loc__Bài 47 (Xử lý xâu): Đếm số nguyên âm tiếng Anh trong xâu": "s= input()\nnguyen_am= \"AEIOUaeiou\"\ndem= 0\nfor i in nguyen_am:\n    if i in nguyen_am:\n        dem+= 1\nprint(dem)\n        ",
+      "loc__Bài 48 (Xử lý xâu): Kiểm tra xâu đối xứng (Palindrome)": "s= input().strip()\nif s==s[::-1]:\n    print(\"Co\")\nelse:\n    print(\"Khong\")"
     },
     "questionFlags": {
       "43": true
