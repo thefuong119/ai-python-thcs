@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-30T15:05:05.896Z",
+    "updatedAt": "2026-11-30T15:05:11.624Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
     "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 201,
+        "attempts": 202,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "22:05:05 30/11/2026"
+        "lastSubmit": "22:05:11 30/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796051111475,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "assignmentId": 561,
+        "score": 10,
+        "timestamp": "22:05:11 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "actual": "2 4 6 8\n9 3 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "actual": "2 4 6 8\nNONE",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "actual": "NONE\n7 5 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
+            "actual": "0 4\n-1 -3",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nDayChan = sorted([i for i in Dayn if i % 2 == 0])\nDayLe = sorted([y for y in Dayn if y % 2 == 1],reverse = True)\nif DayChan == []:\n    print('NONE')\n    print(' '.join(map(str,DayLe)))\nelif DayLe == []:\n    print(' '.join(map(str,DayChan)))\n    print('NONE')\nelse:\n    print(' '.join(map(str,DayChan)))\n    print(' '.join(map(str,DayLe)))"
+      },
       {
         "id": 1796051105759,
         "student": "Lê Nguyễn Quang Minh",
@@ -33717,7 +33762,8 @@
         "551": true,
         "557": true,
         "558": true,
-        "559": true
+        "559": true,
+        "561": true
       },
       "hocsinh": {
         "1": true,
@@ -37604,6 +37650,45 @@
             "id": 4,
             "input": "2\n12 20",
             "expected": "12",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "561": {
+        "id": 561,
+        "title": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy tách các phần tử chẵn sắp xếp theo thứ tự tăng dần và tách các phần tử lẻ sắp xếp theo thứ tự giảm dần. Dòng thứ nhất in ra các số chẵn tăng dần (nếu không có in ra NONE); dòng thứ hai in ra các số lẻ giảm dần (nếu không có in ra NONE).",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nchan = sorted([x for x in a if x % 2 == 0])\nle = sorted([x for x in a if x % 2 != 0], reverse=True)\nprint(\" \".join(map(str, chan)) if chan else \"NONE\")\nprint(\" \".join(map(str, le)) if le else \"NONE\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
             "point": 2.5,
             "is_hidden": false
           }
