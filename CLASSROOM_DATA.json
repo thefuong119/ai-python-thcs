@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-30T13:06:31.948Z",
+    "updatedAt": "2026-11-30T13:06:35.806Z",
     "updatedBy": "Nguyễn Thế Phương",
     "action": "Nộp dữ liệu thủ công"
   },
@@ -20,7 +20,7 @@
         "email": "",
         "role": "admin",
         "status": "active",
-        "loginCount": 47,
+        "loginCount": 46,
         "_hasPassword": true,
         "password": null
       },
@@ -270,15 +270,7 @@
       }
     ],
     "studentSubmissions": [],
-    "loginLogs": [
-      {
-        "time": "20:06:23 30/11/2026",
-        "name": "Nguyễn Thế Phương",
-        "identifier": "086081006094",
-        "role": "admin",
-        "result": "Thành công"
-      }
-    ],
+    "loginLogs": [],
     "studentFlags": {},
     "flaggedAssignmentsCache": {},
     "testSets": [],
