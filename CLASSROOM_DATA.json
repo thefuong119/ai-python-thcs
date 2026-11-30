@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-30T15:04:55.419Z",
+    "updatedAt": "2026-11-30T15:05:05.896Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
     "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 200,
+        "attempts": 201,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "22:04:55 30/11/2026"
+        "lastSubmit": "22:05:05 30/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796051105759,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "assignmentId": 558,
+        "score": 10,
+        "timestamp": "22:05:05 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "actual": "3 7 9 15 20\n20 15 9 7 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "actual": "-4 -1 0 10\n10 0 -1 -4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "actual": "5 5 5\n5 5 5",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "actual": "42\n42",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nprint(' '.join(map(str,sorted(Dayn))))\nprint(' '.join(map(str,sorted(Dayn,reverse = True))))"
+      },
       {
         "id": 1796051095264,
         "student": "Lê Nguyễn Quang Minh",
@@ -33671,6 +33716,7 @@
         "550": true,
         "551": true,
         "557": true,
+        "558": true,
         "559": true
       },
       "hocsinh": {
@@ -37480,6 +37526,45 @@
             "id": 4,
             "input": "5 -2\n4 -2 0 1 8",
             "expected": "2",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "558": {
+        "id": 558,
+        "title": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy sắp xếp dãy số đó theo thứ tự tăng dần và giảm dần. Dòng thứ nhất in ra dãy đã sắp xếp tăng dần; dòng thứ hai in ra dãy đã sắp xếp giảm dần (các số cách nhau bởi dấu cách).",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ntang = sorted(a)\ngiam = sorted(a, reverse=True)\nprint(\" \".join(map(str, tang)))\nprint(\" \".join(map(str, giam)))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
             "point": 2.5,
             "is_hidden": false
           }
