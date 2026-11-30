@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-30T14:49:05.362Z",
+    "updatedAt": "2026-11-30T14:53:10.592Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 196,
+        "attempts": 197,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "21:48:55 30/11/2026"
+        "lastSubmit": "21:53:10 30/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796050390444,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất",
+        "assignmentId": 474,
+        "score": 10,
+        "timestamp": "21:53:10 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n4 9 2 9 1 9",
+            "expected": "9 1\n2 4 6",
+            "actual": "9 1\n2 4 6",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n-5 -2 -9 -2",
+            "expected": "-2 -9\n2 4",
+            "actual": "-2 -9\n2 4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 7 7",
+            "expected": "7 7\n1 2 3",
+            "actual": "7 7\n1 2 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n15",
+            "expected": "15 15\n1",
+            "actual": "15 15\n1",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nViTri = ''\ny = 1\nfor i in Dayn:\n    if int(i) == int(max(Dayn)):\n        ViTri = ViTri + str(y) + ' '\n    y += 1\nprint(max(Dayn),min(Dayn))\nprint(ViTri[:-1])"
+      },
       {
         "id": 1796050135852,
         "student": "Lê Nguyễn Quang Minh",
@@ -37511,7 +37556,7 @@
       "loc__Bài 22. Số cạnh tạo thành tam giác": "s, n= map(int, input().split())\nprint(2*min(s, n)-1)",
       "minh__Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input()\ndef tong(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)\ndef average(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)/len(numbers)\nprint(tong(Dayn),f'{average(Dayn):.2f}')",
       "minh__Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nChan = 0\nLe = 0\nfor i in Dayn:\n    if int(i) % 2 == 0: Chan += 1\n    else: Le += 1\nprint(Chan,Le)",
-      "minh__Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = ''\ny = 1\nif (int(max(Dayn)) < 0)and(int(min(Dayn)) < 0):\n    for i in Dayn:\n        if int(i) == int(min(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    print(min(Dayn),max(Dayn))\nelse:\n    for i in Dayn:\n        if int(i) == int(max(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    if (int(max(Dayn)) > 0)and(int(min(Dayn)) < 0):\n        Lon = max(Dayn)\n        Dayn.remove(max(Dayn))\n        print(Lon,max(Dayn))\n    else: print(max(Dayn),min(Dayn))\nprint(ViTri[:-1])",
+      "minh__Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nViTri = ''\ny = 1\nfor i in Dayn:\n    if int(i) == int(max(Dayn)):\n        ViTri = ViTri + str(y) + ' '\n    y += 1\nprint(max(Dayn),min(Dayn))\nprint(ViTri[:-1])",
       "minh__Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = 1\nTong = 0\nDem = 0\nfor i in Dayn:\n    if ViTri % 2 == 0:\n        if int(i) % 2 == 1:\n            Tong += int(i)\n            Dem += 1\n    ViTri += 1\nif Dem == 0: print('0.00')\nelse: print(f'{Tong/Dem:.2f}')",
       "minh__Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nDayMoi = ''\nDem = 0\nfor i in Dayn:\n    if int(i) < 0:\n        DayMoi += '0 '\n        Dem += 1\n    else: DayMoi += i + ' '\nprint(Dem)\nprint(DayMoi[:-1])",
       "minh__Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy": "# Viết mã Python của em ở đây...\nNhapVao = input()\nn = int(NhapVao.split()[0])\nX = int(NhapVao.split()[1])\nDayn = input().split()\nViTri = 1\nKetQua = ''\nfor i in Dayn:\n    if int(i) == X:\n        KetQua += str(ViTri) + ' '\n    ViTri += 1\nif KetQua == '': print(-1)\nelse: print(KetQua[:-1])",
