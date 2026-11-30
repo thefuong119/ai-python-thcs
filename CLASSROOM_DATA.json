@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-30T15:01:51.548Z",
+    "updatedAt": "2026-11-30T15:02:39.763Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 198,
+        "attempts": 199,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "21:56:59 30/11/2026"
+        "lastSubmit": "22:02:39 30/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796050959613,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "assignmentId": 486,
+        "score": 5,
+        "timestamp": "22:02:39 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "actual": "2 4 6 8\n9 3 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "actual": "2 4 6 8",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "actual": "7 5 1",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
+            "actual": "0 4\n-1 -3",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nDayChan = sorted([i for i in Dayn if i % 2 == 0])\nDayLe = sorted([y for y in Dayn if y % 2 == 1],reverse = True)\nprint(' '.join(map(str,DayChan)))\nprint(' '.join(map(str,DayLe)))"
+      },
       {
         "id": 1796050619556,
         "student": "Lê Nguyễn Quang Minh",
@@ -33554,6 +33599,7 @@
         "482": true,
         "483": true,
         "484": true,
+        "486": true,
         "492": true,
         "493": true,
         "494": true,
@@ -36341,6 +36387,45 @@
           }
         ]
       },
+      "486": {
+        "id": 486,
+        "title": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy tách các phần tử chẵn sắp xếp theo thứ tự tăng dần và tách các phần tử lẻ sắp xếp theo thứ tự giảm dần. Dòng thứ nhất in ra các số chẵn tăng dần (nếu không có in ra NONE); dòng thứ hai in ra các số lẻ giảm dần (nếu không có in ra NONE).",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nchan = sorted([x for x in a if x % 2 == 0])\nle = sorted([x for x in a if x % 2 != 0], reverse=True)\nprint(\" \".join(map(str, chan)) if chan else \"NONE\")\nprint(\" \".join(map(str, le)) if le else \"NONE\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
       "492": {
         "id": 492,
         "title": "Bài 16 (Rẽ nhánh): Tính tiền điện sinh hoạt theo bậc thang",
@@ -37613,7 +37698,8 @@
       "loc__Bài 47 (Xử lý xâu): Đếm số nguyên âm tiếng Anh trong xâu": "s= input()\nnguyen_am= \"AEIOUaeiou\"\ndem= 0\nfor i in nguyen_am:\n    if i in nguyen_am:\n        dem+= 1\nprint(dem)\n        ",
       "loc__Bài 48 (Xử lý xâu): Kiểm tra xâu đối xứng (Palindrome)": "s= input().strip()\nif s==s[::-1]:\n    print(\"Co\")\nelse:\n    print(\"Khong\")",
       "loc__Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))",
-      "loc__Bài 50 (Xử lý xâu): Tách riêng phần chữ cái và phần chữ số từ xâu hỗn hợp": "s= input()\ns1= \"\"\ns2= \"\"\nfor i in s:\n    if (\"a\"<=i<=\"z\") or (\"A\"<=i<=\"Z\"):\n        s1+= i\n    elif \"0\"<=i<=\"9\":\n        s2+= i\nprint(s1 if s1 else \"NONE\")\nprint(s2 if s2 else \"NONE\")"
+      "loc__Bài 50 (Xử lý xâu): Tách riêng phần chữ cái và phần chữ số từ xâu hỗn hợp": "s= input()\ns1= \"\"\ns2= \"\"\nfor i in s:\n    if (\"a\"<=i<=\"z\") or (\"A\"<=i<=\"Z\"):\n        s1+= i\n    elif \"0\"<=i<=\"9\":\n        s2+= i\nprint(s1 if s1 else \"NONE\")\nprint(s2 if s2 else \"NONE\")",
+      "minh__Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nDayChan = sorted([i for i in Dayn if i % 2 == 0])\nDayLe = sorted([y for y in Dayn if y % 2 == 1],reverse = True)\nprint(' '.join(map(str,DayChan)))\nprint(' '.join(map(str,DayLe)))"
     },
     "questionFlags": {
       "43": true
