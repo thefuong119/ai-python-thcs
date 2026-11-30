@@ -1,7 +1,7 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-30T15:05:11.624Z",
+    "updatedAt": "2026-11-30T15:05:20.311Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
     "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 202,
+        "attempts": 203,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "22:05:11 30/11/2026"
+        "lastSubmit": "22:05:12 30/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20530,6 +20530,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796051112098,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "assignmentId": 561,
+        "score": 10,
+        "timestamp": "22:05:12 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "actual": "2 4 6 8\n9 3 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "actual": "2 4 6 8\nNONE",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "actual": "NONE\n7 5 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
+            "actual": "0 4\n-1 -3",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nDayChan = sorted([i for i in Dayn if i % 2 == 0])\nDayLe = sorted([y for y in Dayn if y % 2 == 1],reverse = True)\nif DayChan == []:\n    print('NONE')\n    print(' '.join(map(str,DayLe)))\nelif DayLe == []:\n    print(' '.join(map(str,DayChan)))\n    print('NONE')\nelse:\n    print(' '.join(map(str,DayChan)))\n    print(' '.join(map(str,DayLe)))"
+      },
       {
         "id": 1796051111475,
         "student": "Lê Nguyễn Quang Minh",
