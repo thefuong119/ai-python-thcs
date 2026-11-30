@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-30T13:07:45.599Z",
+    "updatedAt": "2026-11-30T13:09:58.860Z",
     "updatedBy": "Nguyễn Thế Phương",
-    "action": "Nạp 416 bài tập"
+    "action": "Admin áp dụng phân quyền cho Giáo viên"
   },
   "data": {
     "registeredUsers": [
