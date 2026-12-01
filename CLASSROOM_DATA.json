@@ -1,8 +1,8 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-11-30T15:05:24.686Z",
-    "updatedBy": "Lê Nguyễn Quang Minh",
+    "updatedAt": "2026-12-01T12:52:14.987Z",
+    "updatedBy": "Khách",
     "action": "Ẩn trang - Đồng bộ tự động"
   },
   "data": {
@@ -32805,6 +32805,13 @@
       }
     ],
     "loginLogs": [
+      {
+        "time": "19:52:11 1/12/2026",
+        "name": "trần lê phúc khang",
+        "identifier": "trần lê phúc khang",
+        "role": "student",
+        "result": "Reset pw"
+      },
       {
         "time": "21:23:41 30/11/2026",
         "name": "Lê Nguyễn Quang Minh",
