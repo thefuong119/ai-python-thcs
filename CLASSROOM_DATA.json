@@ -1,8 +1,8 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-01T12:52:14.987Z",
-    "updatedBy": "Khách",
+    "updatedAt": "2026-12-01T12:58:21.265Z",
+    "updatedBy": "Trần Lê Phúc Khang",
     "action": "Ẩn trang - Đồng bộ tự động"
   },
   "data": {
@@ -85,7 +85,7 @@
         "status": "active",
         "firstLogin": "2026-10-22 09:15",
         "lastLogin": "2026-10-25 08:42",
-        "loginCount": 3,
+        "loginCount": 4,
         "_hasPassword": true,
         "passwordHash": "2163b766c2ba53b6e45996281cd4e2c016cbb21c1a9376c2567a1dc98134417f",
         "cccd": "",
@@ -32805,6 +32805,13 @@
       }
     ],
     "loginLogs": [
+      {
+        "time": "19:52:53 1/12/2026",
+        "name": "Trần Lê Phúc Khang",
+        "identifier": "khang",
+        "role": "student",
+        "result": "Thành công"
+      },
       {
         "time": "19:52:11 1/12/2026",
         "name": "trần lê phúc khang",
