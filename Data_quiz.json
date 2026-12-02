@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-02T11:11:37.728Z",
+    "updatedAt": "2026-12-02T11:12:00.896Z",
     "updatedBy": "Giáo viên Demo",
     "count": 110,
-    "action": "Lưu đề trắc nghiệm: KIỂM TRA TRẮC NGHIỆM LỚP 9 - 02/12/2026"
+    "action": "Lưu đề trắc nghiệm: KIỂM TRA TRẮC NGHIỆM LỚP 8 - 02/12/2026"
   },
   "quizData": [
     {
@@ -1995,6 +1995,27 @@
         66
       ],
       "createdAt": "18:11:37 2/12/2026",
+      "createdBy": "Giáo viên Demo",
+      "active": true
+    },
+    {
+      "id": 11,
+      "title": "KIỂM TRA TRẮC NGHIỆM LỚP 8 - 02/12/2026",
+      "grade": "8",
+      "difficulty": "easy",
+      "questionIds": [
+        81,
+        84,
+        87,
+        12,
+        83,
+        6,
+        39,
+        56,
+        73,
+        58
+      ],
+      "createdAt": "18:12:00 2/12/2026",
       "createdBy": "Giáo viên Demo",
       "active": true
     }
