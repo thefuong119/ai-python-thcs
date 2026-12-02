@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-02T14:00:25.858Z",
+    "updatedAt": "2026-12-02T14:01:07.756Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 203,
+        "attempts": 204,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "22:05:12 30/11/2026"
+        "lastSubmit": "21:01:07 2/12/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20537,6 +20537,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796220067660,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 78 (Số học): Kiểm tra cặp số bạn bè (Amicable Numbers)",
+        "assignmentId": 569,
+        "score": 10,
+        "timestamp": "21:01:07 2/12/2026",
+        "date": "2026-12-02",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "220 284",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "1184 1210",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "6 6",
+            "expected": "Khong",
+            "actual": "Khong",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "100 200",
+            "expected": "Khong",
+            "actual": "Khong",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nNhapVao = input()\na = int(NhapVao.split()[0])\nb = int(NhapVao.split()[1])\nif a == b: print('Khong')\nelse:\n    TongUoca = 0\n    TongUocb = 0\n    for i in range(1,a//2+1):\n        if a % i == 0:\n            TongUoca += i\n    for j in range(1,b//2+1):\n        if b % j == 0:\n            TongUocb += j\n    if (TongUoca == b)and(TongUocb == a): print('Co')\n    else: print('Khong')"
+      },
       {
         "id": 1796142766166,
         "student": "Nguyễn Phú Lộc",
@@ -34086,7 +34131,8 @@
         "557": true,
         "558": true,
         "559": true,
-        "561": true
+        "561": true,
+        "569": true
       },
       "hocsinh": {
         "1": true,
@@ -38058,6 +38104,45 @@
             "is_hidden": false
           }
         ]
+      },
+      "569": {
+        "id": 569,
+        "title": "Bài 78 (Số học): Kiểm tra cặp số bạn bè (Amicable Numbers)",
+        "classLevel": "8",
+        "difficulty": "medium",
+        "timeLimit": 2,
+        "description": "Hai số nguyên dương phân biệt $a$ và $b$ được gọi là một cặp số bạn bè nếu tổng các ước nguyên dương nhỏ hơn $a$ của $a$ bằng đúng $b$, đồng thời tổng các ước nguyên dương nhỏ hơn $b$ của $b$ bằng đúng $a$ (ví dụ $220$ và $284$). Nhập hai số nguyên dương $a$ và $b$ trên cùng một dòng. Nếu chúng là cặp số bạn bè thì in ra Co, ngược lại in ra Khong.",
+        "templateCode": "def tong_uoc_thuc_su(x):\n if x <= 1:\n return 0\n s = 1\n for i in range(2, int(x ** 0.5) + 1):\n if x % i == 0:\n s += i\n if i != x // i:\n s += x // i\n return s\n\na, b = map(int, input().split())\nif a != b and tong_uoc_thuc_su(a) == b and tong_uoc_thuc_su(b) == a:\n print(\"Co\")\nelse:\n print(\"Khong\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "220 284",
+            "expected": "Co",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "1184 1210",
+            "expected": "Co",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "6 6",
+            "expected": "Khong",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "100 200",
+            "expected": "Khong",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
       }
     },
     "testSets": [
@@ -38311,7 +38396,8 @@
       "khang__Bài 4. Mật mã kép": "import math\n\n\ndef is_prime(n: int) -> bool:\n  if n < 2:\n    return False\n  if n in (2, 3):\n    return True\n  if n % 2 == 0 or n % 3 == 0:\n    return False\n  limit = math.isqrt(n)\n  d = 5\n  while d <= limit:\n    if n % d == 0 or n % (d + 2) == 0:\n      return False\n    d += 6\n  return True\n\n\ndef is_square(n: int) -> bool:\n  if n < 0:\n    return False\n  r = math.isqrt(n)\n  return r * r == n\n\n\ns = input().strip()\nnums = []\ncur = []\n\n# 1. Tách các số nguyên xuất hiện trong xâu s\nfor ch in s:\n  if ch.isdigit():\n    cur.append(ch)\n  else:\n    if cur:\n      nums.append(int(\"\".join(cur)))\n      cur = []\nif cur:\n  nums.append(int(\"\".join(cur)))\n\n# 2. Tìm số nguyên tố lớn nhất và số chính phương lớn nhất\nmax_prime = None\nmax_square = None\n\nfor x in nums:\n  if is_prime(x) and (max_prime is None or x > max_prime):\n    max_prime = x\n  if is_square(x) and (max_square is None or x > max_square):\n    max_square = x\n\n# 3. Nếu thiếu một trong hai số thì in xâu rỗng\nif max_prime is None or max_square is None:\n  print(\"\")\nelse:\n  digits_prime = set(str(max_prime))\n  digits_square = set(str(max_square))\n  common_sorted = sorted(digits_prime & digits_square)\n  print(\"\".join(common_sorted))",
       "loc__Bài 25. Tổng n số lẻ đầu tiên": "n= int(input().strip())\ns= n*n\nprint(s)",
       "loc__Bài 27. Đồng hồ điện tử sau 1 giây": "h, p, s = map(int, input().split())\ns += 1\nif s == 60:\n    s = 0\n    p += 1\n    if p == 60:\n        p = 0\n        h = (h + 1) % 24\nprint(h, p, s)",
-      "loc__Bài 28. Tính cước taxi": "# Tính tiền điện\nkm= int(input().strip())\nif km<= 0:\n    tien= 0\nelif km<= 5:\n    tien= 5000+ (km-1)*4500\nelse:\n    tien= 5000+ 4*4500 + (km-5)*3500\nif km>120:\n    tien*= 0.9\n    \ntien= round(float(tien), 2)\nif tien % 1 == 0:\n    print(int(tien))\nelse:\n    print(tien)"
+      "loc__Bài 28. Tính cước taxi": "# Tính tiền điện\nkm= int(input().strip())\nif km<= 0:\n    tien= 0\nelif km<= 5:\n    tien= 5000+ (km-1)*4500\nelse:\n    tien= 5000+ 4*4500 + (km-5)*3500\nif km>120:\n    tien*= 0.9\n    \ntien= round(float(tien), 2)\nif tien % 1 == 0:\n    print(int(tien))\nelse:\n    print(tien)",
+      "minh__Bài 78 (Số học): Kiểm tra cặp số bạn bè (Amicable Numbers)": "# Viết mã Python của em ở đây...\nNhapVao = input()\na = int(NhapVao.split()[0])\nb = int(NhapVao.split()[1])\nif a == b: print('Khong')\nelse:\n    TongUoca = 0\n    TongUocb = 0\n    for i in range(1,a//2+1):\n        if a % i == 0:\n            TongUoca += i\n    for j in range(1,b//2+1):\n        if b % j == 0:\n            TongUocb += j\n    if (TongUoca == b)and(TongUocb == a): print('Co')\n    else: print('Khong')"
     },
     "questionFlags": {
       "43": true,
