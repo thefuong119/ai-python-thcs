@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-02T11:12:04.677Z",
+    "updatedAt": "2026-12-02T11:12:39.883Z",
     "updatedBy": "Giáo viên Demo",
-    "action": "Lưu đề trắc nghiệm: KIỂM TRA TRẮC NGHIỆM LỚP 8 - 02/12/2026"
+    "action": "Tạo bài kiểm tra: Đề kiểm tra ngẫu nhiên - 2/12/2026"
   },
   "data": {
     "registeredUsers": [
@@ -38168,6 +38168,20 @@
         ],
         "createdAt": "19:01:15 13/11/2026",
         "createdBy": "Nguyễn Thế Phương",
+        "active": true
+      },
+      {
+        "id": 1796209959832,
+        "title": "Đề kiểm tra ngẫu nhiên - 2/12/2026",
+        "grade": "8",
+        "allowSampleCode": true,
+        "questionIds": [
+          486,
+          472,
+          594
+        ],
+        "createdAt": "18:12:39 2/12/2026",
+        "createdBy": "Giáo viên Demo",
         "active": true
       }
     ],
