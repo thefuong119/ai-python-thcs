@@ -1,8 +1,8 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-02T13:32:26.317Z",
-    "updatedBy": "Khách",
+    "updatedAt": "2026-12-02T13:32:59.199Z",
+    "updatedBy": "Lê Nguyễn Quang Minh",
     "action": "Ẩn trang - Đồng bộ tự động"
   },
   "data": {
@@ -85,7 +85,7 @@
         "status": "active",
         "firstLogin": "2026-10-22 09:15",
         "lastLogin": "2026-10-25 08:42",
-        "loginCount": 3,
+        "loginCount": 5,
         "_hasPassword": true,
         "passwordHash": "2163b766c2ba53b6e45996281cd4e2c016cbb21c1a9376c2567a1dc98134417f",
         "cccd": "",
@@ -146,7 +146,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 22,
+        "loginCount": 27,
         "_hasPassword": true,
         "passwordHash": "c0b2d4bafa0165dad3d29c61687eae696cb29c040ae316dffa5d57d8a07900d2",
         "password": null
@@ -187,7 +187,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 24,
+        "loginCount": 27,
         "_hasPassword": true,
         "contact": "0987654321",
         "passwordHash": "0d6f033917533d32f84a3cc81c4b0f38d015f54f02ba12665def9828123a0de0",
@@ -19937,10 +19937,10 @@
       {
         "student": "Nguyễn Phú Lộc",
         "username": "loc",
-        "attempts": 41,
+        "attempts": 66,
         "totalScore": 125,
         "highestScore": 10,
-        "lastSubmit": "22:59:09 28/11/2026"
+        "lastSubmit": "23:32:46 1/12/2026"
       },
       {
         "student": "Thầy Nguyễn Thế Phương",
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 173,
+        "attempts": 203,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "19:56:58 28/11/2026"
+        "lastSubmit": "22:05:12 30/11/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20015,6 +20015,13 @@
         "attempts": 1,
         "highestScore": 0,
         "lastSubmit": "08:11:40 22/11/2026"
+      },
+      {
+        "student": "Trần Lê Phúc Khang",
+        "username": "khang",
+        "attempts": 2,
+        "highestScore": 10,
+        "lastSubmit": "20:39:34 1/12/2026"
       }
     ],
     "lectures": [
@@ -20530,6 +20537,2571 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796142766166,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 28. Tính cước taxi",
+        "assignmentId": 37,
+        "score": 10,
+        "timestamp": "23:32:46 1/12/2026",
+        "date": "2026-12-01",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "130",
+            "expected": "414450",
+            "actual": "414450",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "121",
+            "expected": "386100",
+            "actual": "386100",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "4",
+            "expected": "18500",
+            "actual": "18500",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "10",
+            "expected": "40500",
+            "actual": "40500",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Tính tiền điện\nkm= int(input().strip())\nif km<= 0:\n    tien= 0\nelif km<= 5:\n    tien= 5000+ (km-1)*4500\nelse:\n    tien= 5000+ 4*4500 + (km-5)*3500\nif km>120:\n    tien*= 0.9\n    \ntien= round(float(tien), 2)\nif tien % 1 == 0:\n    print(int(tien))\nelse:\n    print(tien)"
+      },
+      {
+        "id": 1796138153083,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 27. Đồng hồ điện tử sau 1 giây",
+        "assignmentId": 36,
+        "score": 10,
+        "timestamp": "22:15:53 1/12/2026",
+        "date": "2026-12-01",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "8 30 0",
+            "expected": "8 30 1",
+            "actual": "8 30 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "12 59 59",
+            "expected": "13 0 0",
+            "actual": "13 0 0",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "23 59 59",
+            "expected": "0 0 0",
+            "actual": "0 0 0",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "15 45 30",
+            "expected": "15 45 31",
+            "actual": "15 45 31",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "h, p, s = map(int, input().split())\ns += 1\nif s == 60:\n    s = 0\n    p += 1\n    if p == 60:\n        p = 0\n        h = (h + 1) % 24\nprint(h, p, s)"
+      },
+      {
+        "id": 1796136801488,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 25. Tổng n số lẻ đầu tiên",
+        "assignmentId": 33,
+        "score": 10,
+        "timestamp": "21:53:21 1/12/2026",
+        "date": "2026-12-01",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "3",
+            "expected": "9",
+            "actual": "9",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "6",
+            "expected": "36",
+            "actual": "36",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "100",
+            "expected": "10000",
+            "actual": "10000",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1000000",
+            "expected": "1000000000000",
+            "actual": "1000000000000",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "n= int(input().strip())\ns= n*n\nprint(s)"
+      },
+      {
+        "id": 1796132374940,
+        "student": "Trần Lê Phúc Khang",
+        "username": "khang",
+        "assignmentTitle": "Bài 4. Mật mã kép",
+        "assignmentId": 15,
+        "score": 10,
+        "timestamp": "20:39:34 1/12/2026",
+        "date": "2026-12-01",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "A7H2269LE1936K65537Q23R3025",
+            "expected": "35",
+            "actual": "35",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "ABC16XYZ17",
+            "expected": "1",
+            "actual": "1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "M99N25P13",
+            "expected": "",
+            "actual": "",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "CODE4K9M25T79",
+            "expected": "",
+            "actual": "",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "import math\n\n\ndef is_prime(n: int) -> bool:\n  if n < 2:\n    return False\n  if n in (2, 3):\n    return True\n  if n % 2 == 0 or n % 3 == 0:\n    return False\n  limit = math.isqrt(n)\n  d = 5\n  while d <= limit:\n    if n % d == 0 or n % (d + 2) == 0:\n      return False\n    d += 6\n  return True\n\n\ndef is_square(n: int) -> bool:\n  if n < 0:\n    return False\n  r = math.isqrt(n)\n  return r * r == n\n\n\ns = input().strip()\nnums = []\ncur = []\n\n# 1. Tách các số nguyên xuất hiện trong xâu s\nfor ch in s:\n  if ch.isdigit():\n    cur.append(ch)\n  else:\n    if cur:\n      nums.append(int(\"\".join(cur)))\n      cur = []\nif cur:\n  nums.append(int(\"\".join(cur)))\n\n# 2. Tìm số nguyên tố lớn nhất và số chính phương lớn nhất\nmax_prime = None\nmax_square = None\n\nfor x in nums:\n  if is_prime(x) and (max_prime is None or x > max_prime):\n    max_prime = x\n  if is_square(x) and (max_square is None or x > max_square):\n    max_square = x\n\n# 3. Nếu thiếu một trong hai số thì in xâu rỗng\nif max_prime is None or max_square is None:\n  print(\"\")\nelse:\n  digits_prime = set(str(max_prime))\n  digits_square = set(str(max_square))\n  common_sorted = sorted(digits_prime & digits_square)\n  print(\"\".join(common_sorted))"
+      },
+      {
+        "id": 1796131767080,
+        "student": "Trần Lê Phúc Khang",
+        "username": "khang",
+        "assignmentTitle": "Bài 4. Mật mã kép",
+        "assignmentId": 15,
+        "score": 0,
+        "timestamp": "20:29:27 1/12/2026",
+        "date": "2026-12-01",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "A7H2269LE1936K65537Q23R3025",
+            "expected": "35",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "ABC16XYZ17",
+            "expected": "1",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "M99N25P13",
+            "expected": "",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "CODE4K9M25T79",
+            "expected": "",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "s = input()\na = ''\nb=[]\n\nfor i in s:\n    if i.isdigit():\n        a = ''.join(i)\n    else:\n        b.append(a)\n        a = ''\n\nb.sort()\nb.resever()\nd =[]\ne=[]\nfor i in b:\n    if int(i)**0.5 % 1 == 0:\n        for j in i:\n            d.appent(j)\nfor i in b:\n    giatri = True\n    for j in range(1,int(i) // 2):\n        if int(i) % j==0:\n            giatri = False\n    if giatri:\n        for k in i:\n            e.appent(k)\n        break\nset_e = set(e)\nketqua =[]\nfor i in d :\n    if i in set_e:\n        ketqua.appent(i)\nketqua = set ketqua\n\nprint(''.join(i for i in ketqua))"
+      },
+      {
+        "id": 1796051112098,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "assignmentId": 561,
+        "score": 10,
+        "timestamp": "22:05:12 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "actual": "2 4 6 8\n9 3 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "actual": "2 4 6 8\nNONE",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "actual": "NONE\n7 5 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
+            "actual": "0 4\n-1 -3",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nDayChan = sorted([i for i in Dayn if i % 2 == 0])\nDayLe = sorted([y for y in Dayn if y % 2 == 1],reverse = True)\nif DayChan == []:\n    print('NONE')\n    print(' '.join(map(str,DayLe)))\nelif DayLe == []:\n    print(' '.join(map(str,DayChan)))\n    print('NONE')\nelse:\n    print(' '.join(map(str,DayChan)))\n    print(' '.join(map(str,DayLe)))"
+      },
+      {
+        "id": 1796051111475,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "assignmentId": 561,
+        "score": 10,
+        "timestamp": "22:05:11 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "actual": "2 4 6 8\n9 3 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "actual": "2 4 6 8\nNONE",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "actual": "NONE\n7 5 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
+            "actual": "0 4\n-1 -3",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nDayChan = sorted([i for i in Dayn if i % 2 == 0])\nDayLe = sorted([y for y in Dayn if y % 2 == 1],reverse = True)\nif DayChan == []:\n    print('NONE')\n    print(' '.join(map(str,DayLe)))\nelif DayLe == []:\n    print(' '.join(map(str,DayChan)))\n    print('NONE')\nelse:\n    print(' '.join(map(str,DayChan)))\n    print(' '.join(map(str,DayLe)))"
+      },
+      {
+        "id": 1796051105759,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "assignmentId": 558,
+        "score": 10,
+        "timestamp": "22:05:05 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "actual": "3 7 9 15 20\n20 15 9 7 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "actual": "-4 -1 0 10\n10 0 -1 -4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "actual": "5 5 5\n5 5 5",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "actual": "42\n42",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nprint(' '.join(map(str,sorted(Dayn))))\nprint(' '.join(map(str,sorted(Dayn,reverse = True))))"
+      },
+      {
+        "id": 1796051095264,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "assignmentId": 486,
+        "score": 10,
+        "timestamp": "22:04:55 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "actual": "2 4 6 8\n9 3 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "actual": "2 4 6 8\nNONE",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "actual": "NONE\n7 5 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
+            "actual": "0 4\n-1 -3",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nDayChan = sorted([i for i in Dayn if i % 2 == 0])\nDayLe = sorted([y for y in Dayn if y % 2 == 1],reverse = True)\nif DayChan == []:\n    print('NONE')\n    print(' '.join(map(str,DayLe)))\nelif DayLe == []:\n    print(' '.join(map(str,DayChan)))\n    print('NONE')\nelse:\n    print(' '.join(map(str,DayChan)))\n    print(' '.join(map(str,DayLe)))"
+      },
+      {
+        "id": 1796050959613,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "assignmentId": 486,
+        "score": 5,
+        "timestamp": "22:02:39 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "actual": "2 4 6 8\n9 3 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "actual": "2 4 6 8",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "actual": "7 5 1",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
+            "actual": "0 4\n-1 -3",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nDayChan = sorted([i for i in Dayn if i % 2 == 0])\nDayLe = sorted([y for y in Dayn if y % 2 == 1],reverse = True)\nprint(' '.join(map(str,DayChan)))\nprint(' '.join(map(str,DayLe)))"
+      },
+      {
+        "id": 1796050619556,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy",
+        "assignmentId": 484,
+        "score": 10,
+        "timestamp": "21:56:59 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n5 9 2 9 7 4",
+            "expected": "7",
+            "actual": "7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n8 8 8 8",
+            "expected": "-1",
+            "actual": "-1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "5\n-10 -3 -7 -3 -1",
+            "expected": "-3",
+            "actual": "-3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "2\n12 20",
+            "expected": "12",
+            "actual": "12",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nif sum(Dayn) == int(Dayn[0])*len(Dayn):\n    print(-1)\nelse:\n    Dayn = list(set(Dayn))\n    Dayn.remove(max(Dayn))\n    print(max(Dayn))"
+      },
+      {
+        "id": 1796050390444,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất",
+        "assignmentId": 474,
+        "score": 10,
+        "timestamp": "21:53:10 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n4 9 2 9 1 9",
+            "expected": "9 1\n2 4 6",
+            "actual": "9 1\n2 4 6",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n-5 -2 -9 -2",
+            "expected": "-2 -9\n2 4",
+            "actual": "-2 -9\n2 4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 7 7",
+            "expected": "7 7\n1 2 3",
+            "actual": "7 7\n1 2 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n15",
+            "expected": "15 15\n1",
+            "actual": "15 15\n1",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nViTri = ''\ny = 1\nfor i in Dayn:\n    if int(i) == int(max(Dayn)):\n        ViTri = ViTri + str(y) + ' '\n    y += 1\nprint(max(Dayn),min(Dayn))\nprint(ViTri[:-1])"
+      },
+      {
+        "id": 1796050135852,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "assignmentId": 483,
+        "score": 10,
+        "timestamp": "21:48:55 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "actual": "3 7 9 15 20\n20 15 9 7 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "actual": "-4 -1 0 10\n10 0 -1 -4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "actual": "5 5 5\n5 5 5",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "actual": "42\n42",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nprint(' '.join(map(str,sorted(Dayn))))\nprint(' '.join(map(str,sorted(Dayn,reverse = True))))"
+      },
+      {
+        "id": 1796050049988,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "assignmentId": 483,
+        "score": 5,
+        "timestamp": "21:47:29 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "actual": "20 15 9 7 3\n3 7 9 15 20",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "actual": "10 0 -1 -4\n-4 -1 0 10",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "actual": "5 5 5\n5 5 5",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "actual": "42\n42",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nprint(' '.join(map(str,sorted(Dayn,reverse = True))))\nprint(' '.join(map(str,sorted(Dayn))))"
+      },
+      {
+        "id": 1796050039461,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "assignmentId": 483,
+        "score": 0,
+        "timestamp": "21:47:19 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": ""
+      },
+      {
+        "id": 1796049926225,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "assignmentId": 483,
+        "score": 10,
+        "timestamp": "21:45:26 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "actual": "3 7 9 15 20\n20 15 9 7 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "actual": "-4 -1 0 10\n10 0 -1 -4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "actual": "5 5 5\n5 5 5",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "actual": "42\n42",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "n = int(input())\na = list(map(int, input().split()))\ntang = sorted(a)\ngiam = sorted(a, reverse=True)\nprint(\" \".join(map(str, tang)))\nprint(\" \".join(map(str, giam)))"
+      },
+      {
+        "id": 1796049643031,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "assignmentId": 483,
+        "score": 5,
+        "timestamp": "21:40:43 30/11/2026",
+        "date": "2026-11-30",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "actual": "9 7 3 20 15\n15 20 3 7 9",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "actual": "10 0 -4 -1\n-1 -4 0 10",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "actual": "5 5 5\n5 5 5",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "actual": "42\n42",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nprint(' '.join(map(str,sorted(Dayn,reverse = True))))\nprint(' '.join(map(str,sorted(Dayn))))"
+      },
+      {
+        "id": 1795962812417,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 50 (Xử lý xâu): Tách riêng phần chữ cái và phần chữ số từ xâu hỗn hợp",
+        "assignmentId": 466,
+        "score": 10,
+        "timestamp": "21:33:32 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Tin8Hoc9Pro2026!",
+            "expected": "TinHocPro\n892026",
+            "actual": "TinHocPro\n892026",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "2026",
+            "expected": "NONE\n2026",
+            "actual": "NONE\n2026",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "Python",
+            "expected": "Python\nNONE",
+            "actual": "Python\nNONE",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "a1b2c3",
+            "expected": "abc\n123",
+            "actual": "abc\n123",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input()\ns1= \"\"\ns2= \"\"\nfor i in s:\n    if (\"a\"<=i<=\"z\") or (\"A\"<=i<=\"Z\"):\n        s1+= i\n    elif \"0\"<=i<=\"9\":\n        s2+= i\nprint(s1 if s1 else \"NONE\")\nprint(s2 if s2 else \"NONE\")"
+      },
+      {
+        "id": 1795961030644,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:03:50 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960948197,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:28 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960947964,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:27 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960947737,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:27 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960947367,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:27 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960946828,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:26 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960946503,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:26 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960946115,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:26 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960945477,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:25 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960945126,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:25 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960944628,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:24 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960944227,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:24 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960924915,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu",
+        "assignmentId": 465,
+        "score": 0,
+        "timestamp": "21:02:04 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Chao mung cac ban",
+            "expected": "4\nChao mung cac ban",
+            "actual": "4 Chao mung cac ban",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Python",
+            "expected": "1\nPython",
+            "actual": "1 Python",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Thi HSG Tin hoc",
+            "expected": "4\nThi HSG Tin hoc",
+            "actual": "4 Thi HSG Tin hoc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "a b c",
+            "expected": "3\na b c",
+            "actual": "3 a b c",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))"
+      },
+      {
+        "id": 1795960316751,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 48 (Xử lý xâu): Kiểm tra xâu đối xứng (Palindrome)",
+        "assignmentId": 464,
+        "score": 10,
+        "timestamp": "20:51:56 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "radar",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "python",
+            "expected": "Khong",
+            "actual": "Khong",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "abba",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "a",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input().strip()\nif s==s[::-1]:\n    print(\"Co\")\nelse:\n    print(\"Khong\")"
+      },
+      {
+        "id": 1795960048025,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 47 (Xử lý xâu): Đếm số nguyên âm tiếng Anh trong xâu",
+        "assignmentId": 463,
+        "score": 2.5,
+        "timestamp": "20:47:28 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Lap trinh Python",
+            "expected": "3",
+            "actual": "10",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "AEIOU aeiou",
+            "expected": "10",
+            "actual": "10",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "BCDFG",
+            "expected": "0",
+            "actual": "10",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "Hoc sinh gioi Tin hoc",
+            "expected": "7",
+            "actual": "10",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "s= input()\nnguyen_am= \"AEIOUaeiou\"\ndem= 0\nfor i in nguyen_am:\n    if i in nguyen_am:\n        dem+= 1\nprint(dem)\n        "
+      },
+      {
+        "id": 1795958889999,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 46 (Xử lý xâu): Đếm số lượng chữ cái và chữ số trong xâu",
+        "assignmentId": 462,
+        "score": 10,
+        "timestamp": "20:28:09 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Python3.11@2026",
+            "expected": "6 7",
+            "actual": "6 7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "HSG Tin Hoc 8",
+            "expected": "9 1",
+            "actual": "9 1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "123456",
+            "expected": "0 6",
+            "actual": "0 6",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "!@#$%^&*()",
+            "expected": "0 0",
+            "actual": "0 0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input()\ndigits= 0\nalpha= 0\nfor ch in s:\n    if (\"a\"<= ch <= \"z\") or (\"A\" <= ch <= \"Z\"):\n        alpha+= 1\n    elif \"0\"<=ch<=\"9\":\n        digits+= 1\nprint(alpha, digits)"
+      },
+      {
+        "id": 1795957204023,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 46 (Xử lý xâu): Đếm số lượng chữ cái và chữ số trong xâu",
+        "assignmentId": 462,
+        "score": 5,
+        "timestamp": "20:00:04 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Python3.11@2026",
+            "expected": "6 7",
+            "actual": "15 0",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "HSG Tin Hoc 8",
+            "expected": "9 1",
+            "actual": "13 0",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "123456",
+            "expected": "0 6",
+            "actual": "0 6",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "!@#$%^&*()",
+            "expected": "0 0",
+            "actual": "0 0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input()\ndigits= 0\nalpha= 0\nfor ch in s:\n    if (\"a\"<= s <= \"z\") or (\"A\" <= s <= \"Z\"):\n        alpha+= 1\n    elif \"0\"<=s<=\"9\":\n        digits+= 1\nprint(alpha, digits)"
+      },
+      {
+        "id": 1795952502211,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 24. Phân loại ký tự trong chuỗi",
+        "assignmentId": 32,
+        "score": 10,
+        "timestamp": "18:41:42 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Mvc2@26pro$%911",
+            "expected": "So chu cai: 6\nSo chu so: 6\nSo ky tu dac biet: 3",
+            "actual": "So chu cai: 6\nSo chu so: 6\nSo ky tu dac biet: 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "Doi5hs#%tuyendeu18$",
+            "expected": "So chu cai: 13\nSo chu so: 3\nSo ky tu dac biet: 3",
+            "actual": "So chu cai: 13\nSo chu so: 3\nSo ky tu dac biet: 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "Hello World 2026!",
+            "expected": "So chu cai: 10\nSo chu so: 4\nSo ky tu dac biet: 3",
+            "actual": "So chu cai: 10\nSo chu so: 4\nSo ky tu dac biet: 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "123456",
+            "expected": "So chu cai: 0\nSo chu so: 6\nSo ky tu dac biet: 0",
+            "actual": "So chu cai: 0\nSo chu so: 6\nSo ky tu dac biet: 0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input()\nso= sum(1 for ch in s if ch.isdigit())\nchu= sum(1 for ch in s if ch.isalpha())\nkitudacbiet= len(s)-so-chu\nprint(\"So chu cai:\", chu)\nprint(\"So chu so:\", so)\nprint(\"So ky tu dac biet:\", kitudacbiet)"
+      },
+      {
+        "id": 1795952389613,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 24. Phân loại ký tự trong chuỗi",
+        "assignmentId": 32,
+        "score": 0,
+        "timestamp": "18:39:49 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "Mvc2@26pro$%911",
+            "expected": "So chu cai: 6\nSo chu so: 6\nSo ky tu dac biet: 3",
+            "actual": "số chữ cái là: 6 số chữ số là: 6 số kí tự đặc biệt là: 3",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Doi5hs#%tuyendeu18$",
+            "expected": "So chu cai: 13\nSo chu so: 3\nSo ky tu dac biet: 3",
+            "actual": "số chữ cái là: 13 số chữ số là: 3 số kí tự đặc biệt là: 3",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "Hello World 2026!",
+            "expected": "So chu cai: 10\nSo chu so: 4\nSo ky tu dac biet: 3",
+            "actual": "số chữ cái là: 10 số chữ số là: 4 số kí tự đặc biệt là: 3",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "123456",
+            "expected": "So chu cai: 0\nSo chu so: 6\nSo ky tu dac biet: 0",
+            "actual": "số chữ cái là: 0 số chữ số là: 6 số kí tự đặc biệt là: 0",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "s= input()\nso= sum(1 for ch in s if ch.isdigit())\nchu= sum(1 for ch in s if ch.isalpha())\nkitudacbiet= len(s)-so-chu\nprint(\"số chữ cái là:\", chu,\"số chữ số là:\", so,\"số kí tự đặc biệt là:\", kitudacbiet)"
+      },
+      {
+        "id": 1795951599085,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 26. Lọc ký tự chữ và số của thí sinh",
+        "assignmentId": 34,
+        "score": 5,
+        "timestamp": "18:26:39 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "123abcABC",
+            "expected": "9\n123abcABC",
+            "actual": "9\n123abcABC",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "Tin @! Hoc:; Pro #&%2026",
+            "expected": "13\nTinHocPro2026",
+            "actual": "0",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "THCS, Thanh Dong - 2026!",
+            "expected": "17\nTHCSThanhDong2026",
+            "actual": "0",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "@#$$%^&*",
+            "expected": "0",
+            "actual": "0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input()\nx= \"\".join(ch for ch in s if s.isalnum())\nprint(len(x))\nprint(x)"
+      },
+      {
+        "id": 1795951586106,
+        "student": "Nguyễn Phú Lộc",
+        "username": "loc",
+        "assignmentTitle": "Bài 26. Lọc ký tự chữ và số của thí sinh",
+        "assignmentId": 34,
+        "score": 2.5,
+        "timestamp": "18:26:26 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "123abcABC",
+            "expected": "9\n123abcABC",
+            "actual": "9\n123abcabc",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "Tin @! Hoc:; Pro #&%2026",
+            "expected": "13\nTinHocPro2026",
+            "actual": "0",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "THCS, Thanh Dong - 2026!",
+            "expected": "17\nTHCSThanhDong2026",
+            "actual": "0",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "@#$$%^&*",
+            "expected": "0",
+            "actual": "0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "s= input().lower()\nx= \"\".join(ch for ch in s if s.isalnum())\nprint(len(x))\nprint(x)"
+      },
+      {
+        "id": 1795947219176,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy",
+        "assignmentId": 559,
+        "score": 10,
+        "timestamp": "17:13:39 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n5 9 2 9 7 4",
+            "expected": "7",
+            "actual": "7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n8 8 8 8",
+            "expected": "-1",
+            "actual": "-1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "5\n-10 -3 -7 -3 -1",
+            "expected": "-3",
+            "actual": "-3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "2\n12 20",
+            "expected": "12",
+            "actual": "12",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nif sum(map(int,Dayn)) == int(Dayn[0])*len(Dayn): print(-1)\nelse:\n    if int(max(Dayn)) >= 0:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        if int(max(Dayn)) < 0: print(min(Dayn))\n        else: print(max(Dayn))\n    else:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        print(max(Dayn))"
+      },
+      {
+        "id": 1795947210787,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy",
+        "assignmentId": 484,
+        "score": 10,
+        "timestamp": "17:13:30 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n5 9 2 9 7 4",
+            "expected": "7",
+            "actual": "7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n8 8 8 8",
+            "expected": "-1",
+            "actual": "-1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "5\n-10 -3 -7 -3 -1",
+            "expected": "-3",
+            "actual": "-3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "2\n12 20",
+            "expected": "12",
+            "actual": "12",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nif sum(map(int,Dayn)) == int(Dayn[0])*len(Dayn): print(-1)\nelse:\n    if int(max(Dayn)) >= 0:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        if int(max(Dayn)) < 0: print(min(Dayn))\n        else: print(max(Dayn))\n    else:\n        Dayn = list(set(map(int,Dayn)))\n        Dayn.remove(max(Dayn))\n        print(max(Dayn))"
+      },
+      {
+        "id": 1795941922474,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "assignmentId": 483,
+        "score": 0,
+        "timestamp": "15:45:22 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "actual": "['9', '7', '3', '20', '15']\n['15', '20', '3', '7', '9']",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "actual": "['10', '0', '-4', '-1']\n['-1', '-4', '0', '10']",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "actual": "['5', '5', '5']\n['5', '5', '5']",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "actual": "['42']\n['42']",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nprint((sorted(Dayn,reverse = True)))\nprint(str(sorted(Dayn)))"
+      },
+      {
+        "id": 1795940719499,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy",
+        "assignmentId": 557,
+        "score": 10,
+        "timestamp": "15:25:19 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7 5\n3 5 8 5 2 9 5",
+            "expected": "2 4 7",
+            "actual": "2 4 7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "5 10\n1 2 3 4 5",
+            "expected": "-1",
+            "actual": "-1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "4 7\n7 7 7 7",
+            "expected": "1 2 3 4",
+            "actual": "1 2 3 4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "5 -2\n4 -2 0 1 8",
+            "expected": "2",
+            "actual": "2",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nNhapVao = input()\nn = int(NhapVao.split()[0])\nX = int(NhapVao.split()[1])\nDayn = input().split()\nViTri = 1\nKetQua = ''\nfor i in Dayn:\n    if int(i) == X:\n        KetQua += str(ViTri) + ' '\n    ViTri += 1\nif KetQua == '': print(-1)\nelse: print(KetQua[:-1])"
+      },
+      {
+        "id": 1795940712965,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy",
+        "assignmentId": 482,
+        "score": 10,
+        "timestamp": "15:25:12 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7 5\n3 5 8 5 2 9 5",
+            "expected": "2 4 7",
+            "actual": "2 4 7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "5 10\n1 2 3 4 5",
+            "expected": "-1",
+            "actual": "-1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "4 7\n7 7 7 7",
+            "expected": "1 2 3 4",
+            "actual": "1 2 3 4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "5 -2\n4 -2 0 1 8",
+            "expected": "2",
+            "actual": "2",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nNhapVao = input()\nn = int(NhapVao.split()[0])\nX = int(NhapVao.split()[1])\nDayn = input().split()\nViTri = 1\nKetQua = ''\nfor i in Dayn:\n    if int(i) == X:\n        KetQua += str(ViTri) + ' '\n    ViTri += 1\nif KetQua == '': print(-1)\nelse: print(KetQua[:-1])"
+      },
+      {
+        "id": 1795939853702,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả",
+        "assignmentId": 551,
+        "score": 10,
+        "timestamp": "15:10:53 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n3 -4 0 -1 7",
+            "expected": "2\n3 0 0 0 7",
+            "actual": "2\n3 0 0 0 7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "3\n1 2 3",
+            "expected": "0\n1 2 3",
+            "actual": "0\n1 2 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "4\n-5 -6 -7 -8",
+            "expected": "4\n0 0 0 0",
+            "actual": "4\n0 0 0 0",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "2\n0 -1",
+            "expected": "1\n0 0",
+            "actual": "1\n0 0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nDayMoi = ''\nDem = 0\nfor i in Dayn:\n    if int(i) < 0:\n        DayMoi += '0 '\n        Dem += 1\n    else: DayMoi += i + ' '\nprint(Dem)\nprint(DayMoi[:-1])"
+      },
+      {
+        "id": 1795939835401,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả",
+        "assignmentId": 551,
+        "score": 10,
+        "timestamp": "15:10:35 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n3 -4 0 -1 7",
+            "expected": "2\n3 0 0 0 7",
+            "actual": "2\n3 0 0 0 7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "3\n1 2 3",
+            "expected": "0\n1 2 3",
+            "actual": "0\n1 2 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "4\n-5 -6 -7 -8",
+            "expected": "4\n0 0 0 0",
+            "actual": "4\n0 0 0 0",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "2\n0 -1",
+            "expected": "1\n0 0",
+            "actual": "1\n0 0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nDayMoi = ''\nDem = 0\nfor i in Dayn:\n    if int(i) < 0:\n        DayMoi += '0 '\n        Dem += 1\n    else: DayMoi += i + ' '\nprint(Dem)\nprint(DayMoi[:-1])"
+      },
+      {
+        "id": 1795939825585,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả",
+        "assignmentId": 476,
+        "score": 10,
+        "timestamp": "15:10:25 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n3 -4 0 -1 7",
+            "expected": "2\n3 0 0 0 7",
+            "actual": "2\n3 0 0 0 7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "3\n1 2 3",
+            "expected": "0\n1 2 3",
+            "actual": "0\n1 2 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "4\n-5 -6 -7 -8",
+            "expected": "4\n0 0 0 0",
+            "actual": "4\n0 0 0 0",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "2\n0 -1",
+            "expected": "1\n0 0",
+            "actual": "1\n0 0",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nDayMoi = ''\nDem = 0\nfor i in Dayn:\n    if int(i) < 0:\n        DayMoi += '0 '\n        Dem += 1\n    else: DayMoi += i + ' '\nprint(Dem)\nprint(DayMoi[:-1])"
+      },
+      {
+        "id": 1795939773411,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả",
+        "assignmentId": 476,
+        "score": 0,
+        "timestamp": "15:09:33 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n3 -4 0 -1 7",
+            "expected": "2\n3 0 0 0 7",
+            "actual": "3 0 0 0 7",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "3\n1 2 3",
+            "expected": "0\n1 2 3",
+            "actual": "1 2 3",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "4\n-5 -6 -7 -8",
+            "expected": "4\n0 0 0 0",
+            "actual": "0 0 0 0",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "2\n0 -1",
+            "expected": "1\n0 0",
+            "actual": "0 0",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nDayMoi = ''\nfor i in Dayn:\n    if int(i) < 0:\n        DayMoi += '0 '\n    else: DayMoi += i + ' '\nprint(DayMoi[:-1])"
+      },
+      {
+        "id": 1795938611531,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn",
+        "assignmentId": 550,
+        "score": 10,
+        "timestamp": "14:50:11 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n10 3 8 5 6 7",
+            "expected": "5.00",
+            "actual": "5.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n1 2 3 4",
+            "expected": "0.00",
+            "actual": "0.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "5\n2 9 4 4 6",
+            "expected": "9.00",
+            "actual": "9.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "4\n0 3 0 6",
+            "expected": "3.00",
+            "actual": "3.00",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = 1\nTong = 0\nDem = 0\nfor i in Dayn:\n    if ViTri % 2 == 0:\n        if int(i) % 2 == 1:\n            Tong += int(i)\n            Dem += 1\n    ViTri += 1\nif Dem == 0: print('0.00')\nelse: print(f'{Tong/Dem:.2f}')"
+      },
+      {
+        "id": 1795938602559,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn",
+        "assignmentId": 475,
+        "score": 10,
+        "timestamp": "14:50:02 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n10 3 8 5 6 7",
+            "expected": "5.00",
+            "actual": "5.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n1 2 3 4",
+            "expected": "0.00",
+            "actual": "0.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "5\n2 9 4 4 6",
+            "expected": "9.00",
+            "actual": "9.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "4\n0 3 0 6",
+            "expected": "3.00",
+            "actual": "3.00",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = 1\nTong = 0\nDem = 0\nfor i in Dayn:\n    if ViTri % 2 == 0:\n        if int(i) % 2 == 1:\n            Tong += int(i)\n            Dem += 1\n    ViTri += 1\nif Dem == 0: print('0.00')\nelse: print(f'{Tong/Dem:.2f}')"
+      },
+      {
+        "id": 1795932178579,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất",
+        "assignmentId": 549,
+        "score": 10,
+        "timestamp": "13:02:58 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n4 9 2 9 1 9",
+            "expected": "9 1\n2 4 6",
+            "actual": "9 1\n2 4 6",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n-5 -2 -9 -2",
+            "expected": "-2 -9\n2 4",
+            "actual": "-2 -9\n2 4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 7 7",
+            "expected": "7 7\n1 2 3",
+            "actual": "7 7\n1 2 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n15",
+            "expected": "15 15\n1",
+            "actual": "15 15\n1",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = ''\ny = 1\nif (int(max(Dayn)) < 0)and(int(min(Dayn)) < 0):\n    for i in Dayn:\n        if int(i) == int(min(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    print(min(Dayn),max(Dayn))\nelse:\n    for i in Dayn:\n        if int(i) == int(max(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    if (int(max(Dayn)) > 0)and(int(min(Dayn)) < 0):\n        Lon = max(Dayn)\n        Dayn.remove(max(Dayn))\n        print(Lon,max(Dayn))\n    else: print(max(Dayn),min(Dayn))\nprint(ViTri[:-1])"
+      },
+      {
+        "id": 1795932166925,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất",
+        "assignmentId": 474,
+        "score": 10,
+        "timestamp": "13:02:46 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n4 9 2 9 1 9",
+            "expected": "9 1\n2 4 6",
+            "actual": "9 1\n2 4 6",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n-5 -2 -9 -2",
+            "expected": "-2 -9\n2 4",
+            "actual": "-2 -9\n2 4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 7 7",
+            "expected": "7 7\n1 2 3",
+            "actual": "7 7\n1 2 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n15",
+            "expected": "15 15\n1",
+            "actual": "15 15\n1",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = ''\ny = 1\nif (int(max(Dayn)) < 0)and(int(min(Dayn)) < 0):\n    for i in Dayn:\n        if int(i) == int(min(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    print(min(Dayn),max(Dayn))\nelse:\n    for i in Dayn:\n        if int(i) == int(max(Dayn)):\n            ViTri = ViTri + str(y) + ' '\n        y += 1\n    if (int(max(Dayn)) > 0)and(int(min(Dayn)) < 0):\n        Lon = max(Dayn)\n        Dayn.remove(max(Dayn))\n        print(Lon,max(Dayn))\n    else: print(max(Dayn),min(Dayn))\nprint(ViTri[:-1])"
+      },
+      {
+        "id": 1795930078189,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất",
+        "assignmentId": 474,
+        "score": 7.5,
+        "timestamp": "12:27:58 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n4 9 2 9 1 9",
+            "expected": "9 1\n2 4 6",
+            "actual": "9 1\n2 4 6",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n-5 -2 -9 -2",
+            "expected": "-2 -9\n2 4",
+            "actual": "-9 -2\n3",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "3\n7 7 7",
+            "expected": "7 7\n1 2 3",
+            "actual": "7 7\n1 2 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1\n15",
+            "expected": "15 15\n1",
+            "actual": "15 15\n1",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = ''\ny = 1\nfor i in Dayn:\n    if int(i) == int(max(Dayn)):\n        ViTri = ViTri + str(y) + ' '\n    y += 1\nprint(max(Dayn),min(Dayn))\nprint(ViTri[:-1])"
+      },
+      {
+        "id": 1795929491114,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng",
+        "assignmentId": 548,
+        "score": 10,
+        "timestamp": "12:18:11 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n1 2 3 4 5 6",
+            "expected": "3 3",
+            "actual": "3 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n2 8 10 0",
+            "expected": "4 0",
+            "actual": "4 0",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "5\n-3 -1 5 7 9",
+            "expected": "0 5",
+            "actual": "0 5",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "3\n11 22 33",
+            "expected": "1 2",
+            "actual": "1 2",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nChan = 0\nLe = 0\nfor i in Dayn:\n    if int(i) % 2 == 0: Chan += 1\n    else: Le += 1\nprint(Chan,Le)"
+      },
+      {
+        "id": 1795929485840,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng",
+        "assignmentId": 473,
+        "score": 10,
+        "timestamp": "12:18:05 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6\n1 2 3 4 5 6",
+            "expected": "3 3",
+            "actual": "3 3",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n2 8 10 0",
+            "expected": "4 0",
+            "actual": "4 0",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "5\n-3 -1 5 7 9",
+            "expected": "0 5",
+            "actual": "0 5",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "3\n11 22 33",
+            "expected": "1 2",
+            "actual": "1 2",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nChan = 0\nLe = 0\nfor i in Dayn:\n    if int(i) % 2 == 0: Chan += 1\n    else: Le += 1\nprint(Chan,Le)"
+      },
+      {
+        "id": 1795928428156,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng",
+        "assignmentId": 547,
+        "score": 10,
+        "timestamp": "12:00:28 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n2 4 6 8 10",
+            "expected": "30 6.00",
+            "actual": "30 6.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n1 2 3 5",
+            "expected": "11 2.75",
+            "actual": "11 2.75",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "1\n-7",
+            "expected": "-7 -7.00",
+            "actual": "-7 -7.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "3\n0 0 0",
+            "expected": "0 0.00",
+            "actual": "0 0.00",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input()\ndef tong(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)\ndef average(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)/len(numbers)\nprint(tong(Dayn),f'{average(Dayn):.2f}')"
+      },
+      {
+        "id": 1795928422592,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng",
+        "assignmentId": 472,
+        "score": 10,
+        "timestamp": "12:00:22 29/11/2026",
+        "date": "2026-11-29",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5\n2 4 6 8 10",
+            "expected": "30 6.00",
+            "actual": "30 6.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "4\n1 2 3 5",
+            "expected": "11 2.75",
+            "actual": "11 2.75",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "1\n-7",
+            "expected": "-7 -7.00",
+            "actual": "-7 -7.00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "3\n0 0 0",
+            "expected": "0 0.00",
+            "actual": "0 0.00",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input()\ndef tong(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)\ndef average(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)/len(numbers)\nprint(tong(Dayn),f'{average(Dayn):.2f}')"
+      },
       {
         "id": 1795881549683,
         "student": "Nguyễn Phú Lộc",
@@ -30466,6 +33038,83 @@
     ],
     "loginLogs": [
       {
+        "time": "20:32:37 2/12/2026",
+        "name": "Lê Nguyễn Quang Minh",
+        "identifier": "minh",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "23:19:29 1/12/2026",
+        "name": "Nguyễn Phú Lộc",
+        "identifier": "loc",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "21:50:04 1/12/2026",
+        "name": "Nguyễn Phú Lộc",
+        "identifier": "loc",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "20:38:58 1/12/2026",
+        "name": "Trần Lê Phúc Khang",
+        "identifier": "khang",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "19:52:53 1/12/2026",
+        "name": "Trần Lê Phúc Khang",
+        "identifier": "khang",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "19:52:11 1/12/2026",
+        "name": "trần lê phúc khang",
+        "identifier": "trần lê phúc khang",
+        "role": "student",
+        "result": "Reset pw"
+      },
+      {
+        "time": "21:23:41 30/11/2026",
+        "name": "Lê Nguyễn Quang Minh",
+        "identifier": "minh",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "19:59:34 30/11/2026",
+        "name": "Nguyễn Phú Lộc",
+        "identifier": "loc",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "17:52:14 30/11/2026",
+        "name": "Nguyễn Phú Lộc",
+        "identifier": "loc",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "18:08:23 29/11/2026",
+        "name": "Nguyễn Phú Lộc",
+        "identifier": "loc",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "10:13:01 29/11/2026",
+        "name": "Lê Nguyễn Quang Minh",
+        "identifier": "minh",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
         "time": "09:44:57 29/11/2026",
         "name": "Lê Nguyễn Quang Minh",
         "identifier": "minh",
@@ -31326,7 +33975,21 @@
         "5": true,
         "6": true,
         "7": true,
-        "20": true
+        "8": true,
+        "20": true,
+        "21": true,
+        "29": true,
+        "30": true,
+        "32": true,
+        "33": true,
+        "34": true,
+        "36": true,
+        "37": true,
+        "462": true,
+        "463": true,
+        "464": true,
+        "465": true,
+        "466": true
       },
       "minh": {
         "1": true,
@@ -31386,6 +34049,15 @@
         "464": true,
         "465": true,
         "466": true,
+        "472": true,
+        "473": true,
+        "474": true,
+        "475": true,
+        "476": true,
+        "482": true,
+        "483": true,
+        "484": true,
+        "486": true,
         "492": true,
         "493": true,
         "494": true,
@@ -31405,14 +34077,24 @@
         "538": true,
         "539": true,
         "540": true,
-        "541": true
+        "541": true,
+        "547": true,
+        "548": true,
+        "549": true,
+        "550": true,
+        "551": true,
+        "557": true,
+        "558": true,
+        "559": true,
+        "561": true
       },
       "hocsinh": {
         "1": true,
         "27": true,
         "28": true,
         "394": true,
-        "395": true
+        "395": true,
+        "471": true
       },
       "han": {
         "43": true
@@ -31440,6 +34122,9 @@
       },
       "bao": {
         "12": true
+      },
+      "khang": {
+        "15": true
       }
     },
     "flaggedAssignmentsCache": {
@@ -31882,6 +34567,45 @@
             "id": 4,
             "input": "999999937",
             "expected": "NO",
+            "point": 2.5,
+            "is_hidden": true
+          }
+        ]
+      },
+      "15": {
+        "id": 15,
+        "title": "Bài 4. Mật mã kép",
+        "classLevel": "9",
+        "difficulty": "hard",
+        "timeLimit": 2,
+        "description": "Cho một xâu mật mã gồm các ký tự và các con số. Mật mã kép nằm trong xâu là các chữ số chung được sắp xếp tăng dần của số nguyên tố lớn nhất và số chính phương lớn nhất có trong xâu. Nếu không tồn tại số nguyên tố hoặc số chính phương, hoặc chúng không có chữ số chung thì in ra xâu rỗng.\n\n- Dữ liệu vào: Một chuỗi ký tự S chứa chữ cái và số (|S| <= 1000).\n- Dữ liệu ra: In ra chuỗi mật mã kép tìm được.",
+        "templateCode": "import math\nimport re\n\n\ndef is_prime(n):\n    if n < 2:\n        return False\n    if n in (2, 3):\n        return True\n    if n % 2 == 0 or n % 3 == 0:\n        return False\n    i = 5\n    while i * i <= n:\n        if n % i == 0 or n % (i + 2) == 0:\n            return False\n        i += 6\n    return True\n\n\ndef is_square(n):\n    if n < 0:\n        return False\n    r = math.isqrt(n)\n    return r * r == n\n\n\ns = input().strip()\nnumbers = list(map(int, re.findall(r\"\\d+\", s)))\n\nprimes = [n for n in numbers if is_prime(n)]\nsquares = [n for n in numbers if is_square(n)]\n\nif primes and squares:\n    max_p = max(primes)\n    max_sq = max(squares)\n    common_digits = sorted(set(str(max_p)) & set(str(max_sq)))\n    print(\"\".join(common_digits))\nelse:\n    print(\"\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "A7H2269LE1936K65537Q23R3025",
+            "expected": "35",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "ABC16XYZ17",
+            "expected": "1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "M99N25P13",
+            "expected": "",
+            "point": 2.5,
+            "is_hidden": true
+          },
+          {
+            "id": 4,
+            "input": "CODE4K9M25T79",
+            "expected": "",
             "point": 2.5,
             "is_hidden": true
           }
@@ -33814,6 +36538,396 @@
           }
         ]
       },
+      "471": {
+        "id": 471,
+        "title": "Bài 55 (Xử lý xâu): Kiểm tra hai xâu đảo chữ (Anagram)",
+        "classLevel": "9",
+        "difficulty": "medium",
+        "timeLimit": 2,
+        "description": "Hai xâu được gọi là đảo chữ (Anagram) của nhau nếu sau khi loại bỏ dấu cách và không phân biệt chữ hoa hay chữ thường, xâu này có thể thu được bằng cách hoán đổi vị trí các ký tự của xâu kia (ví dụ \"Listen\" và \"Silent\"). Nhập hai xâu $S_1$ và $S_2$ trên hai dòng. Nếu hai xâu là đảo chữ của nhau thì in ra Co, ngược lại in ra Khong.",
+        "templateCode": "s1 = input().replace(\" \", \"\").lower()\ns2 = input().replace(\" \", \"\").lower()\nif sorted(s1) == sorted(s2):\n print(\"Co\")\nelse:\n print(\"Khong\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "Listen\nSilent",
+            "expected": "Co",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "Dormitory\nDirty room",
+            "expected": "Co",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "Hello\nWorld",
+            "expected": "Khong",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "aab\nabb",
+            "expected": "Khong",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "472": {
+        "id": 472,
+        "title": "Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ cách nhau bởi dấu cách. Hãy tính tổng các phần tử và trung bình cộng của mảng (làm tròn đến $2$ chữ số thập phân). In hai kết quả trên cùng một dòng, cách nhau bởi dấu cách.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ntong = sum(a)\ntb = tong / n\nprint(f\"{tong} {tb:.2f}\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5\n2 4 6 8 10",
+            "expected": "30 6.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n1 2 3 5",
+            "expected": "11 2.75",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "1\n-7",
+            "expected": "-7 -7.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "3\n0 0 0",
+            "expected": "0 0.00",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "473": {
+        "id": 473,
+        "title": "Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên cách nhau bởi dấu cách. Hãy đếm xem trong mảng có bao nhiêu số chẵn và bao nhiêu số lẻ. In ra hai số tìm được trên cùng một dòng, cách nhau bởi một dấu cách.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nchan = 0\nfor x in a:\n if x % 2 == 0:\n chan += 1\nle = n - chan\nprint(chan, le)",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n1 2 3 4 5 6",
+            "expected": "3 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n2 8 10 0",
+            "expected": "4 0",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "5\n-3 -1 5 7 9",
+            "expected": "0 5",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "3\n11 22 33",
+            "expected": "1 2",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "474": {
+        "id": 474,
+        "title": "Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ (chỉ số đánh từ $1$ đến $n$). Dòng thứ nhất in ra giá trị lớn nhất và giá trị nhỏ nhất của mảng, cách nhau bởi dấu cách; dòng thứ hai in ra tất cả các vị trí (theo thứ tự tăng dần) mà phần tử đạt giá trị lớn nhất.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nmax_val = max(a)\nmin_val = min(a)\nvi_tri = [str(i + 1) for i in range(n) if a[i] == max_val]\nprint(max_val, min_val)\nprint(\" \".join(vi_tri))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n4 9 2 9 1 9",
+            "expected": "9 1\n2 4 6",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n-5 -2 -9 -2",
+            "expected": "-2 -9\n2 4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n7 7 7",
+            "expected": "7 7\n1 2 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "1\n15",
+            "expected": "15 15\n1",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "475": {
+        "id": 475,
+        "title": "Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ (đánh chỉ số từ $1$ đến $n$). Hãy tính trung bình cộng của các số lẻ nằm ở vị trí chẵn (tức là chỉ số $i$ chia hết cho $2$ và $a_i$ là số lẻ). In kết quả làm tròn đến $2$ chữ số thập phân; nếu không có phần tử nào thỏa mãn thì in ra 0.00.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ntong = 0\ndem = 0\nfor i in range(1, n, 2):\n if a[i] % 2 != 0:\n tong += a[i]\n dem += 1\nif dem == 0:\n print(\"0.00\")\nelse:\n print(f\"{tong / dem:.2f}\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n10 3 8 5 6 7",
+            "expected": "5.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n1 2 3 4",
+            "expected": "0.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "5\n2 9 4 4 6",
+            "expected": "9.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "4\n0 3 0 6",
+            "expected": "3.00",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "476": {
+        "id": 476,
+        "title": "Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy đếm xem trong mảng có bao nhiêu số âm, sau đó thay thế tất cả các số âm đó bằng giá trị $0$. Dòng thứ nhất in ra số lượng phần tử âm đã thay thế; dòng thứ hai in ra mảng sau khi biến đổi, các phần tử cách nhau bởi dấu cách.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ndem = 0\nfor i in range(n):\n if a[i] < 0:\n a[i] = 0\n dem += 1\nprint(dem)\nprint(\" \".join(map(str, a)))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5\n3 -4 0 -1 7",
+            "expected": "2\n3 0 0 0 7",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "3\n1 2 3",
+            "expected": "0\n1 2 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "4\n-5 -6 -7 -8",
+            "expected": "4\n0 0 0 0",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "2\n0 -1",
+            "expected": "1\n0 0",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "482": {
+        "id": 482,
+        "title": "Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập hai số nguyên $n$ và $X$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ (đánh chỉ số từ $1$ đến $n$). Sử dụng thuật toán tìm kiếm tuần tự để liệt kê tất cả các vị trí mà phần tử có giá trị bằng $X$ theo thứ tự tăng dần, cách nhau bởi dấu cách. Nếu không tìm thấy $X$ thì in ra -1.",
+        "templateCode": "n, x = map(int, input().split())\na = list(map(int, input().split()))\nvi_tri = []\nfor i in range(n):\n if a[i] == x:\n vi_tri.append(str(i + 1))\nif vi_tri:\n print(\" \".join(vi_tri))\nelse:\n print(-1)",
+        "tests": [
+          {
+            "id": 1,
+            "input": "7 5\n3 5 8 5 2 9 5",
+            "expected": "2 4 7",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "5 10\n1 2 3 4 5",
+            "expected": "-1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "4 7\n7 7 7 7",
+            "expected": "1 2 3 4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "5 -2\n4 -2 0 1 8",
+            "expected": "2",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "483": {
+        "id": 483,
+        "title": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy sắp xếp dãy số đó theo thứ tự tăng dần và giảm dần. Dòng thứ nhất in ra dãy đã sắp xếp tăng dần; dòng thứ hai in ra dãy đã sắp xếp giảm dần (các số cách nhau bởi dấu cách).",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ntang = sorted(a)\ngiam = sorted(a, reverse=True)\nprint(\" \".join(map(str, tang)))\nprint(\" \".join(map(str, giam)))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "484": {
+        "id": 484,
+        "title": "Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($2 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy tìm và in ra giá trị lớn thứ hai phân biệt trong dãy (tức là số lớn nhất nhưng nhỏ hơn giá trị lớn nhất của dãy). Nếu tất cả các phần tử trong dãy đều bằng nhau thì in ra -1.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nphan_biet = sorted(set(a), reverse=True)\nif len(phan_biet) < 2:\n print(-1)\nelse:\n print(phan_biet[1])",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n5 9 2 9 7 4",
+            "expected": "7",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n8 8 8 8",
+            "expected": "-1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "5\n-10 -3 -7 -3 -1",
+            "expected": "-3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "2\n12 20",
+            "expected": "12",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "486": {
+        "id": 486,
+        "title": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy tách các phần tử chẵn sắp xếp theo thứ tự tăng dần và tách các phần tử lẻ sắp xếp theo thứ tự giảm dần. Dòng thứ nhất in ra các số chẵn tăng dần (nếu không có in ra NONE); dòng thứ hai in ra các số lẻ giảm dần (nếu không có in ra NONE).",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nchan = sorted([x for x in a if x % 2 == 0])\nle = sorted([x for x in a if x % 2 != 0], reverse=True)\nprint(\" \".join(map(str, chan)) if chan else \"NONE\")\nprint(\" \".join(map(str, le)) if le else \"NONE\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
       "492": {
         "id": 492,
         "title": "Bài 16 (Rẽ nhánh): Tính tiền điện sinh hoạt theo bậc thang",
@@ -34593,6 +37707,357 @@
             "is_hidden": false
           }
         ]
+      },
+      "547": {
+        "id": 547,
+        "title": "Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ cách nhau bởi dấu cách. Hãy tính tổng các phần tử và trung bình cộng của mảng (làm tròn đến $2$ chữ số thập phân). In hai kết quả trên cùng một dòng, cách nhau bởi dấu cách.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ntong = sum(a)\ntb = tong / n\nprint(f\"{tong} {tb:.2f}\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5\n2 4 6 8 10",
+            "expected": "30 6.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n1 2 3 5",
+            "expected": "11 2.75",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "1\n-7",
+            "expected": "-7 -7.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "3\n0 0 0",
+            "expected": "0 0.00",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "548": {
+        "id": 548,
+        "title": "Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên cách nhau bởi dấu cách. Hãy đếm xem trong mảng có bao nhiêu số chẵn và bao nhiêu số lẻ. In ra hai số tìm được trên cùng một dòng, cách nhau bởi một dấu cách.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nchan = 0\nfor x in a:\n if x % 2 == 0:\n chan += 1\nle = n - chan\nprint(chan, le)",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n1 2 3 4 5 6",
+            "expected": "3 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n2 8 10 0",
+            "expected": "4 0",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "5\n-3 -1 5 7 9",
+            "expected": "0 5",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "3\n11 22 33",
+            "expected": "1 2",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "549": {
+        "id": 549,
+        "title": "Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ (chỉ số đánh từ $1$ đến $n$). Dòng thứ nhất in ra giá trị lớn nhất và giá trị nhỏ nhất của mảng, cách nhau bởi dấu cách; dòng thứ hai in ra tất cả các vị trí (theo thứ tự tăng dần) mà phần tử đạt giá trị lớn nhất.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nmax_val = max(a)\nmin_val = min(a)\nvi_tri = [str(i + 1) for i in range(n) if a[i] == max_val]\nprint(max_val, min_val)\nprint(\" \".join(vi_tri))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n4 9 2 9 1 9",
+            "expected": "9 1\n2 4 6",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n-5 -2 -9 -2",
+            "expected": "-2 -9\n2 4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n7 7 7",
+            "expected": "7 7\n1 2 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "1\n15",
+            "expected": "15 15\n1",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "550": {
+        "id": 550,
+        "title": "Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ (đánh chỉ số từ $1$ đến $n$). Hãy tính trung bình cộng của các số lẻ nằm ở vị trí chẵn (tức là chỉ số $i$ chia hết cho $2$ và $a_i$ là số lẻ). In kết quả làm tròn đến $2$ chữ số thập phân; nếu không có phần tử nào thỏa mãn thì in ra 0.00.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ntong = 0\ndem = 0\nfor i in range(1, n, 2):\n if a[i] % 2 != 0:\n tong += a[i]\n dem += 1\nif dem == 0:\n print(\"0.00\")\nelse:\n print(f\"{tong / dem:.2f}\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n10 3 8 5 6 7",
+            "expected": "5.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n1 2 3 4",
+            "expected": "0.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "5\n2 9 4 4 6",
+            "expected": "9.00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "4\n0 3 0 6",
+            "expected": "3.00",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "551": {
+        "id": 551,
+        "title": "Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy đếm xem trong mảng có bao nhiêu số âm, sau đó thay thế tất cả các số âm đó bằng giá trị $0$. Dòng thứ nhất in ra số lượng phần tử âm đã thay thế; dòng thứ hai in ra mảng sau khi biến đổi, các phần tử cách nhau bởi dấu cách.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ndem = 0\nfor i in range(n):\n if a[i] < 0:\n a[i] = 0\n dem += 1\nprint(dem)\nprint(\" \".join(map(str, a)))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5\n3 -4 0 -1 7",
+            "expected": "2\n3 0 0 0 7",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "3\n1 2 3",
+            "expected": "0\n1 2 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "4\n-5 -6 -7 -8",
+            "expected": "4\n0 0 0 0",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "2\n0 -1",
+            "expected": "1\n0 0",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "557": {
+        "id": 557,
+        "title": "Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập hai số nguyên $n$ và $X$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên $a_1, a_2, \\dots, a_n$ (đánh chỉ số từ $1$ đến $n$). Sử dụng thuật toán tìm kiếm tuần tự để liệt kê tất cả các vị trí mà phần tử có giá trị bằng $X$ theo thứ tự tăng dần, cách nhau bởi dấu cách. Nếu không tìm thấy $X$ thì in ra -1.",
+        "templateCode": "n, x = map(int, input().split())\na = list(map(int, input().split()))\nvi_tri = []\nfor i in range(n):\n if a[i] == x:\n vi_tri.append(str(i + 1))\nif vi_tri:\n print(\" \".join(vi_tri))\nelse:\n print(-1)",
+        "tests": [
+          {
+            "id": 1,
+            "input": "7 5\n3 5 8 5 2 9 5",
+            "expected": "2 4 7",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "5 10\n1 2 3 4 5",
+            "expected": "-1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "4 7\n7 7 7 7",
+            "expected": "1 2 3 4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "5 -2\n4 -2 0 1 8",
+            "expected": "2",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "558": {
+        "id": 558,
+        "title": "Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy sắp xếp dãy số đó theo thứ tự tăng dần và giảm dần. Dòng thứ nhất in ra dãy đã sắp xếp tăng dần; dòng thứ hai in ra dãy đã sắp xếp giảm dần (các số cách nhau bởi dấu cách).",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\ntang = sorted(a)\ngiam = sorted(a, reverse=True)\nprint(\" \".join(map(str, tang)))\nprint(\" \".join(map(str, giam)))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5\n15 3 9 20 7",
+            "expected": "3 7 9 15 20\n20 15 9 7 3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n-4 10 -1 0",
+            "expected": "-4 -1 0 10\n10 0 -1 -4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n5 5 5",
+            "expected": "5 5 5\n5 5 5",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "1\n42",
+            "expected": "42\n42",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "559": {
+        "id": 559,
+        "title": "Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($2 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy tìm và in ra giá trị lớn thứ hai phân biệt trong dãy (tức là số lớn nhất nhưng nhỏ hơn giá trị lớn nhất của dãy). Nếu tất cả các phần tử trong dãy đều bằng nhau thì in ra -1.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nphan_biet = sorted(set(a), reverse=True)\nif len(phan_biet) < 2:\n print(-1)\nelse:\n print(phan_biet[1])",
+        "tests": [
+          {
+            "id": 1,
+            "input": "6\n5 9 2 9 7 4",
+            "expected": "7",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n8 8 8 8",
+            "expected": "-1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "5\n-10 -3 -7 -3 -1",
+            "expected": "-3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "2\n12 20",
+            "expected": "12",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
+      },
+      "561": {
+        "id": 561,
+        "title": "Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ",
+        "classLevel": "8",
+        "difficulty": "easy",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 1000$). Dòng thứ hai nhập $n$ số nguyên. Hãy tách các phần tử chẵn sắp xếp theo thứ tự tăng dần và tách các phần tử lẻ sắp xếp theo thứ tự giảm dần. Dòng thứ nhất in ra các số chẵn tăng dần (nếu không có in ra NONE); dòng thứ hai in ra các số lẻ giảm dần (nếu không có in ra NONE).",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nchan = sorted([x for x in a if x % 2 == 0])\nle = sorted([x for x in a if x % 2 != 0], reverse=True)\nprint(\" \".join(map(str, chan)) if chan else \"NONE\")\nprint(\" \".join(map(str, le)) if le else \"NONE\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "7\n8 3 2 9 4 1 6",
+            "expected": "2 4 6 8\n9 3 1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4\n2 6 4 8",
+            "expected": "2 4 6 8\nNONE",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3\n7 1 5",
+            "expected": "NONE\n7 5 1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "4\n0 -3 4 -1",
+            "expected": "0 4\n-1 -3",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
       }
     },
     "testSets": [
@@ -34711,6 +38176,34 @@
         "createdAt": "19:01:15 13/11/2026",
         "createdBy": "Nguyễn Thế Phương",
         "active": true
+      },
+      {
+        "id": 1796209959832,
+        "title": "ĐỀ KIỂM TRA LỚP 8 - 02/12/2026",
+        "grade": "8",
+        "allowSampleCode": false,
+        "questionIds": [
+          472,
+          486,
+          594
+        ],
+        "createdAt": "18:12:39 2/12/2026",
+        "createdBy": "Giáo viên Demo",
+        "active": true
+      },
+      {
+        "id": 1796210032086,
+        "title": "ĐỀ KIỂM TRA LỚP 9 - 02/12/2026",
+        "grade": "9",
+        "allowSampleCode": false,
+        "questionIds": [
+          257,
+          372,
+          170
+        ],
+        "createdAt": "18:13:52 2/12/2026",
+        "createdBy": "Giáo viên Demo",
+        "active": true
       }
     ],
     "studentCodeCache": {
@@ -34798,10 +38291,31 @@
       "hocsinh__Bài 55 (Xử lý xâu): Kiểm tra hai xâu đảo chữ (Anagram)": "s1 = input().replace(\" \", \"\").lower()\ns2 = input().replace(\" \", \"\").lower()\nif sorted(s1) == sorted(s2):\n    print(\"Co\")\nelse:\n    print(\"Khong\")",
       "loc__Bài 16. Rút gọn tối đa dãy số": "s= input().strip()\ndigits= [int(ch) for ch in s ]\nwhile len(digits)> 1:\n    tong= sum(digits)\n    digits= [int(ch) for ch in str(tong) ]\nprint(digits[0])\n    ",
       "loc__Bài 21. Tách từ và tìm từ dài nhất": "s= input().strip()\nword= s.split()\nprint(len(word))\nif word:\n    max_word = max(word, key=len )\nprint(max_word)",
-      "loc__Bài 22. Số cạnh tạo thành tam giác": "s, n= map(int, input().split())\nprint(2*min(s, n)-1)"
+      "loc__Bài 22. Số cạnh tạo thành tam giác": "s, n= map(int, input().split())\nprint(2*min(s, n)-1)",
+      "minh__Bài 56 (Xử lý mảng): Tính tổng và trung bình cộng các phần tử của mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input()\ndef tong(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)\ndef average(s):\n    numbers = list(map(int,s.split()))\n    return sum(numbers)/len(numbers)\nprint(tong(Dayn),f'{average(Dayn):.2f}')",
+      "minh__Bài 57 (Xử lý mảng): Đếm số phần tử chẵn và số phần tử lẻ trong mảng": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nChan = 0\nLe = 0\nfor i in Dayn:\n    if int(i) % 2 == 0: Chan += 1\n    else: Le += 1\nprint(Chan,Le)",
+      "minh__Bài 58 (Xử lý mảng): Tìm giá trị lớn nhất, nhỏ nhất và các vị trí đạt giá trị lớn nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nViTri = ''\ny = 1\nfor i in Dayn:\n    if int(i) == int(max(Dayn)):\n        ViTri = ViTri + str(y) + ' '\n    y += 1\nprint(max(Dayn),min(Dayn))\nprint(ViTri[:-1])",
+      "minh__Bài 59 (Xử lý mảng): Tính trung bình cộng các số lẻ ở vị trí chẵn": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nViTri = 1\nTong = 0\nDem = 0\nfor i in Dayn:\n    if ViTri % 2 == 0:\n        if int(i) % 2 == 1:\n            Tong += int(i)\n            Dem += 1\n    ViTri += 1\nif Dem == 0: print('0.00')\nelse: print(f'{Tong/Dem:.2f}')",
+      "minh__Bài 60 (Xử lý mảng): Thay thế các phần tử âm bằng 0 và in mảng kết quả": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = input().split()\nDayMoi = ''\nDem = 0\nfor i in Dayn:\n    if int(i) < 0:\n        DayMoi += '0 '\n        Dem += 1\n    else: DayMoi += i + ' '\nprint(Dem)\nprint(DayMoi[:-1])",
+      "minh__Bài 66 (Tìm kiếm, sắp xếp): Tìm kiếm tuần tự tất cả vị trí của X trong dãy": "# Viết mã Python của em ở đây...\nNhapVao = input()\nn = int(NhapVao.split()[0])\nX = int(NhapVao.split()[1])\nDayn = input().split()\nViTri = 1\nKetQua = ''\nfor i in Dayn:\n    if int(i) == X:\n        KetQua += str(ViTri) + ' '\n    ViTri += 1\nif KetQua == '': print(-1)\nelse: print(KetQua[:-1])",
+      "minh__Bài 67 (Tìm kiếm, sắp xếp): Sắp xếp dãy số nguyên tăng dần và giảm dần": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nprint(' '.join(map(str,sorted(Dayn))))\nprint(' '.join(map(str,sorted(Dayn,reverse = True))))",
+      "minh__Bài 68 (Tìm kiếm, sắp xếp): Tìm giá trị lớn thứ hai (phân biệt) trong dãy": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nif sum(Dayn) == int(Dayn[0])*len(Dayn):\n    print(-1)\nelse:\n    Dayn = list(set(Dayn))\n    Dayn.remove(max(Dayn))\n    print(max(Dayn))",
+      "loc__Bài 26. Lọc ký tự chữ và số của thí sinh": "s= input()\nx= \"\".join(ch for ch in s if s.isalnum())\nprint(len(x))\nprint(x)",
+      "loc__Bài 24. Phân loại ký tự trong chuỗi": "s= input()\nso= sum(1 for ch in s if ch.isdigit())\nchu= sum(1 for ch in s if ch.isalpha())\nkitudacbiet= len(s)-so-chu\nprint(\"So chu cai:\", chu)\nprint(\"So chu so:\", so)\nprint(\"So ky tu dac biet:\", kitudacbiet)",
+      "loc__Bài 46 (Xử lý xâu): Đếm số lượng chữ cái và chữ số trong xâu": "s= input()\ndigits= 0\nalpha= 0\nfor ch in s:\n    if (\"a\"<= ch <= \"z\") or (\"A\" <= ch <= \"Z\"):\n        alpha+= 1\n    elif \"0\"<=ch<=\"9\":\n        digits+= 1\nprint(alpha, digits)",
+      "loc__Bài 47 (Xử lý xâu): Đếm số nguyên âm tiếng Anh trong xâu": "s= input()\nnguyen_am= \"AEIOUaeiou\"\ndem= 0\nfor i in nguyen_am:\n    if i in nguyen_am:\n        dem+= 1\nprint(dem)\n        ",
+      "loc__Bài 48 (Xử lý xâu): Kiểm tra xâu đối xứng (Palindrome)": "s= input().strip()\nif s==s[::-1]:\n    print(\"Co\")\nelse:\n    print(\"Khong\")",
+      "loc__Bài 49 (Xử lý xâu): Chuẩn hóa khoảng trắng và đếm số từ trong câu": "# Viết mã Python của em ở đây...\ns= input().split()\ns1= str(len(s))\nprint(s1, \" \".join(s))",
+      "loc__Bài 50 (Xử lý xâu): Tách riêng phần chữ cái và phần chữ số từ xâu hỗn hợp": "s= input()\ns1= \"\"\ns2= \"\"\nfor i in s:\n    if (\"a\"<=i<=\"z\") or (\"A\"<=i<=\"Z\"):\n        s1+= i\n    elif \"0\"<=i<=\"9\":\n        s2+= i\nprint(s1 if s1 else \"NONE\")\nprint(s2 if s2 else \"NONE\")",
+      "minh__Bài 70 (Tìm kiếm, sắp xếp): Liệt kê và sắp xếp riêng các phần tử chẵn và lẻ": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = list(map(int,input().split()))\nDayChan = sorted([i for i in Dayn if i % 2 == 0])\nDayLe = sorted([y for y in Dayn if y % 2 == 1],reverse = True)\nif DayChan == []:\n    print('NONE')\n    print(' '.join(map(str,DayLe)))\nelif DayLe == []:\n    print(' '.join(map(str,DayChan)))\n    print('NONE')\nelse:\n    print(' '.join(map(str,DayChan)))\n    print(' '.join(map(str,DayLe)))",
+      "khang__Bài 4. Mật mã kép": "import math\n\n\ndef is_prime(n: int) -> bool:\n  if n < 2:\n    return False\n  if n in (2, 3):\n    return True\n  if n % 2 == 0 or n % 3 == 0:\n    return False\n  limit = math.isqrt(n)\n  d = 5\n  while d <= limit:\n    if n % d == 0 or n % (d + 2) == 0:\n      return False\n    d += 6\n  return True\n\n\ndef is_square(n: int) -> bool:\n  if n < 0:\n    return False\n  r = math.isqrt(n)\n  return r * r == n\n\n\ns = input().strip()\nnums = []\ncur = []\n\n# 1. Tách các số nguyên xuất hiện trong xâu s\nfor ch in s:\n  if ch.isdigit():\n    cur.append(ch)\n  else:\n    if cur:\n      nums.append(int(\"\".join(cur)))\n      cur = []\nif cur:\n  nums.append(int(\"\".join(cur)))\n\n# 2. Tìm số nguyên tố lớn nhất và số chính phương lớn nhất\nmax_prime = None\nmax_square = None\n\nfor x in nums:\n  if is_prime(x) and (max_prime is None or x > max_prime):\n    max_prime = x\n  if is_square(x) and (max_square is None or x > max_square):\n    max_square = x\n\n# 3. Nếu thiếu một trong hai số thì in xâu rỗng\nif max_prime is None or max_square is None:\n  print(\"\")\nelse:\n  digits_prime = set(str(max_prime))\n  digits_square = set(str(max_square))\n  common_sorted = sorted(digits_prime & digits_square)\n  print(\"\".join(common_sorted))",
+      "loc__Bài 25. Tổng n số lẻ đầu tiên": "n= int(input().strip())\ns= n*n\nprint(s)",
+      "loc__Bài 27. Đồng hồ điện tử sau 1 giây": "h, p, s = map(int, input().split())\ns += 1\nif s == 60:\n    s = 0\n    p += 1\n    if p == 60:\n        p = 0\n        h = (h + 1) % 24\nprint(h, p, s)",
+      "loc__Bài 28. Tính cước taxi": "# Tính tiền điện\nkm= int(input().strip())\nif km<= 0:\n    tien= 0\nelif km<= 5:\n    tien= 5000+ (km-1)*4500\nelse:\n    tien= 5000+ 4*4500 + (km-5)*3500\nif km>120:\n    tien*= 0.9\n    \ntien= round(float(tien), 2)\nif tien % 1 == 0:\n    print(int(tien))\nelse:\n    print(tien)"
     },
     "questionFlags": {
-      "43": true
+      "43": true,
+      "486": true
     },
     "systemPermissions": {
       "teacherCanAdd": true,
@@ -36876,6 +40390,48 @@
         ],
         "createdAt": "19:24:28 16/11/2026",
         "createdBy": "Nguyễn Thế Phương",
+        "active": true
+      },
+      {
+        "id": 10,
+        "title": "KIỂM TRA TRẮC NGHIỆM LỚP 9 - 02/12/2026",
+        "grade": "9",
+        "difficulty": "medium",
+        "questionIds": [
+          106,
+          96,
+          37,
+          40,
+          36,
+          110,
+          75,
+          59,
+          93,
+          66
+        ],
+        "createdAt": "18:11:37 2/12/2026",
+        "createdBy": "Giáo viên Demo",
+        "active": true
+      },
+      {
+        "id": 11,
+        "title": "KIỂM TRA TRẮC NGHIỆM LỚP 8 - 02/12/2026",
+        "grade": "8",
+        "difficulty": "easy",
+        "questionIds": [
+          81,
+          84,
+          87,
+          12,
+          83,
+          6,
+          39,
+          56,
+          73,
+          58
+        ],
+        "createdAt": "18:12:00 2/12/2026",
+        "createdBy": "Giáo viên Demo",
         "active": true
       }
     ],
