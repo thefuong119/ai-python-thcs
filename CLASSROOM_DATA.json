@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-02T11:12:39.883Z",
+    "updatedAt": "2026-12-02T11:13:21.345Z",
     "updatedBy": "Giáo viên Demo",
-    "action": "Tạo bài kiểm tra: Đề kiểm tra ngẫu nhiên - 2/12/2026"
+    "action": "Sửa đề thi: ĐỀ KIỂM TRA LỚP 8 - 02/12/2026"
   },
   "data": {
     "registeredUsers": [
@@ -38172,12 +38172,12 @@
       },
       {
         "id": 1796209959832,
-        "title": "Đề kiểm tra ngẫu nhiên - 2/12/2026",
+        "title": "ĐỀ KIỂM TRA LỚP 8 - 02/12/2026",
         "grade": "8",
-        "allowSampleCode": true,
+        "allowSampleCode": false,
         "questionIds": [
-          486,
           472,
+          486,
           594
         ],
         "createdAt": "18:12:39 2/12/2026",
@@ -38293,7 +38293,8 @@
       "loc__Bài 28. Tính cước taxi": "# Tính tiền điện\nkm= int(input().strip())\nif km<= 0:\n    tien= 0\nelif km<= 5:\n    tien= 5000+ (km-1)*4500\nelse:\n    tien= 5000+ 4*4500 + (km-5)*3500\nif km>120:\n    tien*= 0.9\n    \ntien= round(float(tien), 2)\nif tien % 1 == 0:\n    print(int(tien))\nelse:\n    print(tien)"
     },
     "questionFlags": {
-      "43": true
+      "43": true,
+      "486": true
     },
     "systemPermissions": {
       "teacherCanAdd": true,
