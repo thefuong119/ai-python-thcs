@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updatedAt": "2026-11-16T12:24:28.976Z",
-    "updatedBy": "Nguyễn Thế Phương",
+    "updatedAt": "2026-12-02T11:11:37.728Z",
+    "updatedBy": "Giáo viên Demo",
     "count": 110,
-    "action": "Lưu đề trắc nghiệm: KIỂM TRA TRẮC NGHIỆM LỚP 9 - 16/11/2026"
+    "action": "Lưu đề trắc nghiệm: KIỂM TRA TRẮC NGHIỆM LỚP 9 - 02/12/2026"
   },
   "quizData": [
     {
@@ -1975,6 +1975,27 @@
       ],
       "createdAt": "19:24:28 16/11/2026",
       "createdBy": "Nguyễn Thế Phương",
+      "active": true
+    },
+    {
+      "id": 10,
+      "title": "KIỂM TRA TRẮC NGHIỆM LỚP 9 - 02/12/2026",
+      "grade": "9",
+      "difficulty": "medium",
+      "questionIds": [
+        106,
+        96,
+        37,
+        40,
+        36,
+        110,
+        75,
+        59,
+        93,
+        66
+      ],
+      "createdAt": "18:11:37 2/12/2026",
+      "createdBy": "Giáo viên Demo",
       "active": true
     }
   ]
