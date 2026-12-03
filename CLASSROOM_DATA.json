@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-02T14:09:23.509Z",
-    "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "updatedAt": "2026-12-03T13:27:35.248Z",
+    "updatedBy": "Phan Trọng Khương",
+    "action": "Học sinh Phan Trọng Khương nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -166,7 +166,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 2,
+        "loginCount": 3,
         "_hasPassword": true,
         "passwordHash": "47a19a442d65afb4ca931fc9c8337258346df053b536e75cd69af07719c60b94",
         "cccd": "",
@@ -19991,9 +19991,9 @@
       {
         "student": "Phan Trọng Khương",
         "username": "trongkhuong8a4",
-        "attempts": 13,
+        "attempts": 14,
         "highestScore": 10,
-        "lastSubmit": "20:36:03 27/11/2026"
+        "lastSubmit": "20:27:34 3/12/2026"
       },
       {
         "student": "Phan TRọng Khương",
@@ -20537,6 +20537,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796304454995,
+        "student": "Phan Trọng Khương",
+        "username": "khuong",
+        "assignmentTitle": "Bài 20. Kiểm tra số hoàn hảo",
+        "assignmentId": 28,
+        "score": 10,
+        "timestamp": "20:27:34 3/12/2026",
+        "date": "2026-12-03",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "6",
+            "expected": "YES",
+            "actual": "YES",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "7",
+            "expected": "NO",
+            "actual": "NO",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "28",
+            "expected": "YES",
+            "actual": "YES",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "496",
+            "expected": "YES",
+            "actual": "YES",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "n = int(input().strip())\n\nif n <= 1:\n    print(\"NO\")\nelse:\n    tong_uoc = 1\n    i = 2\n\n    while i * i <= n:\n        if n % i == 0:\n            tong_uoc += i\n\n            if i * i != n:\n                tong_uoc += n // i\n\n        i += 1\n\n    if tong_uoc == n:\n        print(\"YES\")\n    else:\n        print(\"NO\")"
+      },
       {
         "id": 1796220067660,
         "student": "Lê Nguyễn Quang Minh",
@@ -33083,6 +33128,13 @@
     ],
     "loginLogs": [
       {
+        "time": "20:21:05 3/12/2026",
+        "name": "Phan Trọng Khương",
+        "identifier": "khuong",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
         "time": "20:32:37 2/12/2026",
         "name": "Lê Nguyễn Quang Minh",
         "identifier": "minh",
@@ -34162,6 +34214,7 @@
         "1": true
       },
       "khuong": {
+        "28": true,
         "34": true,
         "37": true,
         "44": true
@@ -38397,7 +38450,8 @@
       "loc__Bài 25. Tổng n số lẻ đầu tiên": "n= int(input().strip())\ns= n*n\nprint(s)",
       "loc__Bài 27. Đồng hồ điện tử sau 1 giây": "h, p, s = map(int, input().split())\ns += 1\nif s == 60:\n    s = 0\n    p += 1\n    if p == 60:\n        p = 0\n        h = (h + 1) % 24\nprint(h, p, s)",
       "loc__Bài 28. Tính cước taxi": "# Tính tiền điện\nkm= int(input().strip())\nif km<= 0:\n    tien= 0\nelif km<= 5:\n    tien= 5000+ (km-1)*4500\nelse:\n    tien= 5000+ 4*4500 + (km-5)*3500\nif km>120:\n    tien*= 0.9\n    \ntien= round(float(tien), 2)\nif tien % 1 == 0:\n    print(int(tien))\nelse:\n    print(tien)",
-      "minh__Bài 78 (Số học): Kiểm tra cặp số bạn bè (Amicable Numbers)": "# Viết mã Python của em ở đây...\nNhapVao = input()\na = int(NhapVao.split()[0])\nb = int(NhapVao.split()[1])\nif a == b: print('Khong')\nelse:\n    TongUoca = 0\n    TongUocb = 0\n    for i in range(1,a//2+1):\n        if a % i == 0:\n            TongUoca += i\n    for j in range(1,b//2+1):\n        if b % j == 0:\n            TongUocb += j\n    if (TongUoca == b)and(TongUocb == a): print('Co')\n    else: print('Khong')"
+      "minh__Bài 78 (Số học): Kiểm tra cặp số bạn bè (Amicable Numbers)": "# Viết mã Python của em ở đây...\nNhapVao = input()\na = int(NhapVao.split()[0])\nb = int(NhapVao.split()[1])\nif a == b: print('Khong')\nelse:\n    TongUoca = 0\n    TongUocb = 0\n    for i in range(1,a//2+1):\n        if a % i == 0:\n            TongUoca += i\n    for j in range(1,b//2+1):\n        if b % j == 0:\n            TongUocb += j\n    if (TongUoca == b)and(TongUocb == a): print('Co')\n    else: print('Khong')",
+      "khuong__Bài 20. Kiểm tra số hoàn hảo": "n = int(input().strip())\n\nif n <= 1:\n    print(\"NO\")\nelse:\n    tong_uoc = 1\n    i = 2\n\n    while i * i <= n:\n        if n % i == 0:\n            tong_uoc += i\n\n            if i * i != n:\n                tong_uoc += n // i\n\n        i += 1\n\n    if tong_uoc == n:\n        print(\"YES\")\n    else:\n        print(\"NO\")"
     },
     "questionFlags": {
       "43": true,
@@ -38409,18 +38463,6 @@
       "teacherCanDelete": false,
       "teacherCanPushServer": true,
       "teacherCanLoadServer": false,
-      "teacherCanAddLectures": true,
-      "teacherCanEditLectures": true,
-      "teacherCanDeleteLectures": false,
-      "teacherCanAddAssignments": true,
-      "teacherCanEditAssignments": true,
-      "teacherCanDeleteAssignments": false,
-      "teacherCanAddQuiz": true,
-      "teacherCanEditQuiz": true,
-      "teacherCanDeleteQuiz": false,
-      "teacherCanReplyMessages": true,
-      "teacherCanDeleteMessages": false,
-      "teacherCanViewLogs": true,
       "lectures": {
         "add": true,
         "edit": true,
@@ -38443,12 +38485,21 @@
       "logs": {
         "delete": true
       },
+      "teacherCanAddLectures": true,
+      "teacherCanEditLectures": true,
+      "teacherCanDeleteLectures": false,
       "teacherCanViewLectures": true,
+      "teacherCanAddAssignments": true,
+      "teacherCanEditAssignments": true,
+      "teacherCanDeleteAssignments": false,
       "teacherCanViewAssignments": true,
       "teacherCanAddTests": true,
       "teacherCanEditTests": true,
       "teacherCanDeleteTests": false,
       "teacherCanViewTests": true,
+      "teacherCanAddQuiz": true,
+      "teacherCanEditQuiz": true,
+      "teacherCanDeleteQuiz": false,
       "teacherCanViewQuiz": true,
       "teacherCanAddSubmissions": true,
       "teacherCanEditSubmissions": true,
@@ -38461,9 +38512,12 @@
       "teacherCanAddLogs": true,
       "teacherCanEditLogs": true,
       "teacherCanDeleteLogs": false,
+      "teacherCanViewLogs": true,
       "teacherCanAddMessages": true,
       "teacherCanEditMessages": true,
-      "teacherCanViewMessages": true
+      "teacherCanDeleteMessages": false,
+      "teacherCanViewMessages": true,
+      "teacherCanReplyMessages": true
     },
     "studentMessages": [
       {
