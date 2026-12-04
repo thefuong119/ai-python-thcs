@@ -1,8 +1,8 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-04T03:44:45.597Z",
-    "updatedBy": "Nguyễn Phú Lộc",
+    "updatedAt": "2026-12-04T08:26:16.227Z",
+    "updatedBy": "Bùi Hoàng Gia Bảo",
     "action": "Ẩn trang - Đồng bộ tự động"
   },
   "data": {
@@ -275,7 +275,7 @@
         "phone": "Zalo cá nhân",
         "role": "student",
         "status": "active",
-        "loginCount": 1,
+        "loginCount": 2,
         "_hasPassword": true,
         "contact": "Zalo cá nhân",
         "passwordHash": "c434cdd0781e76d8b094d8fd12286d1ffbfac48021e312a78fbc2da2e15eb651",
@@ -33127,6 +33127,13 @@
       }
     ],
     "loginLogs": [
+      {
+        "time": "15:25:40 4/12/2026",
+        "name": "Bùi Hoàng Gia Bảo",
+        "identifier": "bao",
+        "role": "student",
+        "result": "Thành công"
+      },
       {
         "time": "09:33:32 4/12/2026",
         "name": "Nguyễn Phú Lộc",
