@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-05T03:50:24.097Z",
+    "updatedAt": "2026-12-05T13:35:34.318Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "HS Lê Nguyễn Quang Minh nộp bài trắc nghiệm"
   },
   "data": {
     "registeredUsers": [
@@ -187,7 +187,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 28,
+        "loginCount": 29,
         "_hasPassword": true,
         "contact": "0987654321",
         "passwordHash": "0d6f033917533d32f84a3cc81c4b0f38d015f54f02ba12665def9828123a0de0",
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 205,
+        "attempts": 206,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "10:50:11 5/12/2026"
+        "lastSubmit": "20:35:34 5/12/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -33128,6 +33128,20 @@
     ],
     "loginLogs": [
       {
+        "time": "20:35:34 5/12/2026",
+        "name": "Lê Nguyễn Quang Minh",
+        "identifier": "minh",
+        "role": "student",
+        "result": "Trắc nghiệm 10.0/10"
+      },
+      {
+        "time": "20:34:46 5/12/2026",
+        "name": "Lê Nguyễn Quang Minh",
+        "identifier": "minh",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
         "time": "10:50:11 5/12/2026",
         "name": "Lê Nguyễn Quang Minh",
         "identifier": "minh",
@@ -40618,6 +40632,164 @@
       }
     ],
     "quizSubmissions": [
+      {
+        "id": 1796477734191,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "className": "8A8",
+        "quizTitle": "KIỂM TRA TRẮC NGHIỆM LỚP 8 - 02/12/2026",
+        "testId": 11,
+        "testTitle": "KIỂM TRA TRẮC NGHIỆM LỚP 8 - 02/12/2026",
+        "totalQuestions": 10,
+        "correctCount": 10,
+        "score": 10,
+        "answers": [
+          {
+            "questionId": 81,
+            "question": "Trong Python, kiểu dữ liệu nào dùng để lưu một dãy các phần tử có thứ tự và có thể thay đổi?",
+            "options": [
+              "Tuple",
+              "List",
+              "Set",
+              "Dictionary"
+            ],
+            "correctAnswer": "B",
+            "userAnswer": "B",
+            "isCorrect": true,
+            "explanation": "List là cấu trúc dữ liệu cho phép lưu trữ tuần tự, lập chỉ mục và có thể thay đổi (mutable)."
+          },
+          {
+            "questionId": 84,
+            "question": "Kết quả của chương trình sau là gì? \na = [5,7,9]\na.append(11)\nprint(a)",
+            "options": [
+              "[5,7,9]",
+              "[11,5,7,9]",
+              "[5,7,9,11]",
+              "[5,7,11]"
+            ],
+            "correctAnswer": "C",
+            "userAnswer": "C",
+            "isCorrect": true,
+            "explanation": "append() thêm một phần tử vào cuối list."
+          },
+          {
+            "questionId": 87,
+            "question": "Kết quả của chương trình sau là gì? \na=[2,4,6,8]\nprint(len(a))",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "8"
+            ],
+            "correctAnswer": "C",
+            "userAnswer": "C",
+            "isCorrect": true,
+            "explanation": "Hàm len() trả về số phần tử của list, ở đây là 4."
+          },
+          {
+            "questionId": 12,
+            "question": "Kết quả của chương trình sau là gì? \nfor i in range(3):\n    print(i, end=' ')",
+            "options": [
+              "1 2 3",
+              "0 1 2",
+              "0 1 2 3",
+              "1 2"
+            ],
+            "correctAnswer": "B",
+            "userAnswer": "B",
+            "isCorrect": true,
+            "explanation": "Hàm range(3) tạo dãy số bắt đầu từ 0 đến 2 (không bao gồm 3)."
+          },
+          {
+            "questionId": 83,
+            "question": "Cho list a = [10,20,30,40], giá trị của a[2] là:",
+            "options": [
+              "10",
+              "20",
+              "30",
+              "40"
+            ],
+            "correctAnswer": "C",
+            "userAnswer": "C",
+            "isCorrect": true,
+            "explanation": "Chỉ số mảng bắt đầu từ 0. a[0]=10, a[1]=20, a[2]=30."
+          },
+          {
+            "questionId": 6,
+            "question": "Kết quả của chương trình sau là gì? x = 10\nif x >= 10:\n    print('Dat')\nelse:\n    print('Khong dat')",
+            "options": [
+              "Dat",
+              "Khong dat",
+              "10",
+              "Lỗi"
+            ],
+            "correctAnswer": "A",
+            "userAnswer": "A",
+            "isCorrect": true,
+            "explanation": "10 >= 10 là True, nên in ra 'Dat'."
+          },
+          {
+            "questionId": 39,
+            "question": "Kết quả của chương trình sau là gì? \ns = 'python'\nprint(s.upper())",
+            "options": [
+              "Python",
+              "PYTHON",
+              "python",
+              "PyThOn"
+            ],
+            "correctAnswer": "B",
+            "userAnswer": "B",
+            "isCorrect": true,
+            "explanation": "Hàm upper() chuyển đổi tất cả các ký tự thành chữ in hoa."
+          },
+          {
+            "questionId": 56,
+            "question": "Kết quả của chương trình sau là gì? \na = (3,6,9)\nprint(max(a))",
+            "options": [
+              "3",
+              "6",
+              "9",
+              "Lỗi chương trình"
+            ],
+            "correctAnswer": "C",
+            "userAnswer": "C",
+            "isCorrect": true,
+            "explanation": "Hàm max() trả về phần tử lớn nhất trong tuple."
+          },
+          {
+            "questionId": 73,
+            "question": "Kết quả của chương trình sau là gì? \na=[5,8,3,7,2]\nprint(min(a))",
+            "options": [
+              "8",
+              "2",
+              "3",
+              "5"
+            ],
+            "correctAnswer": "B",
+            "userAnswer": "B",
+            "isCorrect": true,
+            "explanation": "min(a) tìm phần tử nhỏ nhất, là 2."
+          },
+          {
+            "questionId": 58,
+            "question": "Chương trình sau sẽ thực hiện công việc gì? \na = (1,2,3)\nfor x in a:\n    print(x,end=' ')",
+            "options": [
+              "In các phần tử của tuple",
+              "In chỉ số của tuple",
+              "In tổng các phần tử",
+              "Báo lỗi"
+            ],
+            "correctAnswer": "A",
+            "userAnswer": "A",
+            "isCorrect": true,
+            "explanation": "Vòng lặp for duyệt qua từng phần tử của tuple và in chúng ra."
+          }
+        ],
+        "timestamp": "20:35:34 5/12/2026",
+        "date": "2026-12-05",
+        "startedAt": 1796477697231,
+        "duration": 37
+      },
       {
         "id": 1796442611432,
         "student": "Lê Nguyễn Quang Minh",
