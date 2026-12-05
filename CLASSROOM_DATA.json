@@ -1,8 +1,8 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-04T16:09:54.305Z",
-    "updatedBy": "Nguyễn Thế Phương",
+    "updatedAt": "2026-12-05T03:48:40.533Z",
+    "updatedBy": "Lê Nguyễn Quang Minh",
     "action": "Ẩn trang - Đồng bộ tự động"
   },
   "data": {
@@ -187,7 +187,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 27,
+        "loginCount": 28,
         "_hasPassword": true,
         "contact": "0987654321",
         "passwordHash": "0d6f033917533d32f84a3cc81c4b0f38d015f54f02ba12665def9828123a0de0",
@@ -33127,6 +33127,13 @@
       }
     ],
     "loginLogs": [
+      {
+        "time": "10:47:34 5/12/2026",
+        "name": "Lê Nguyễn Quang Minh",
+        "identifier": "minh",
+        "role": "student",
+        "result": "Thành công"
+      },
       {
         "time": "23:07:31 4/12/2026",
         "name": "Nguyễn Thế Phương",
