@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-05T14:32:02.163Z",
+    "updatedAt": "2026-12-05T14:32:43.806Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 210,
+        "attempts": 211,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "21:27:04 5/12/2026"
+        "lastSubmit": "21:32:43 5/12/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20537,6 +20537,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796481163622,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 87 (Mảng đánh dấu): Đếm số lượng giá trị phân biệt trong dãy",
+        "assignmentId": 578,
+        "score": 10,
+        "timestamp": "21:32:43 5/12/2026",
+        "date": "2026-12-05",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "7\n4 2 4 5 2 7 4",
+            "expected": "4",
+            "actual": "4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "5\n8 8 8 8 8",
+            "expected": "1",
+            "actual": "1",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "4\n-1 0 1 2",
+            "expected": "4",
+            "actual": "4",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "6\n10 20 10 30 20 10",
+            "expected": "3",
+            "actual": "3",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = set(map(int,input().split()))\nprint(len(Dayn))"
+      },
       {
         "id": 1796480824761,
         "student": "Lê Nguyễn Quang Minh",
@@ -34422,7 +34467,8 @@
         "561": true,
         "569": true,
         "571": true,
-        "577": true
+        "577": true,
+        "578": true
       },
       "hocsinh": {
         "1": true,
@@ -38512,6 +38558,45 @@
             "is_hidden": false
           }
         ]
+      },
+      "578": {
+        "id": 578,
+        "title": "Bài 87 (Mảng đánh dấu): Đếm số lượng giá trị phân biệt trong dãy",
+        "classLevel": "8",
+        "difficulty": "medium",
+        "timeLimit": 2,
+        "description": "Dòng đầu tiên nhập số nguyên dương $n$ ($1 \\le n \\le 100000$). Dòng thứ hai nhập $n$ số nguyên. Hãy đếm xem trong dãy có bao nhiêu giá trị khác nhau và in ra kết quả.",
+        "templateCode": "n = int(input())\na = list(map(int, input().split()))\nprint(len(set(a)))",
+        "tests": [
+          {
+            "id": 1,
+            "input": "7\n4 2 4 5 2 7 4",
+            "expected": "4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "5\n8 8 8 8 8",
+            "expected": "1",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "4\n-1 0 1 2",
+            "expected": "4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "6\n10 20 10 30 20 10",
+            "expected": "3",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
       }
     },
     "testSets": [
@@ -38769,7 +38854,8 @@
       "minh__Bài 78 (Số học): Kiểm tra cặp số bạn bè (Amicable Numbers)": "# Viết mã Python của em ở đây...\nNhapVao = input()\na = int(NhapVao.split()[0])\nb = int(NhapVao.split()[1])\nif a == b: print('Khong')\nelse:\n    TongUoca = 0\n    TongUocb = 0\n    for i in range(1,a//2+1):\n        if a % i == 0:\n            TongUoca += i\n    for j in range(1,b//2+1):\n        if b % j == 0:\n            TongUocb += j\n    if (TongUoca == b)and(TongUocb == a): print('Co')\n    else: print('Khong')",
       "khuong__Bài 20. Kiểm tra số hoàn hảo": "n = int(input().strip())\n\nif n <= 1:\n    print(\"NO\")\nelse:\n    tong_uoc = 1\n    i = 2\n\n    while i * i <= n:\n        if n % i == 0:\n            tong_uoc += i\n\n            if i * i != n:\n                tong_uoc += n // i\n\n        i += 1\n\n    if tong_uoc == n:\n        print(\"YES\")\n    else:\n        print(\"NO\")",
       "minh__Bài 80 (Số học): Chuyển đổi số nguyên dương sang số La Mã": "# Viết mã Python của em ở đây...\nn = int(input())\nXet = n//1000\nLaMa = Xet*'M'\nXet = n%1000//100\nif Xet == 9: LaMa += 'CM'\nelif Xet >= 5: LaMa += 'D'+(Xet-5)*'C'\nelif Xet == 4: LaMa += 'CD'\nelse: LaMa += Xet*'C'\nXet = n%100//10\nif Xet == 9: LaMa += 'XC'\nelif Xet >= 5: LaMa += 'L'+(Xet-5)*'X'\nelif Xet == 4: LaMa += 'XL'\nelse: LaMa += Xet*'X'\nXet = n%10\nif Xet == 9: LaMa += 'IX'\nelif Xet >= 5: LaMa += 'V'+(Xet-5)*'I'\nelif Xet == 4: LaMa += 'IV'\nelse: LaMa += Xet*'I'\nprint(LaMa)",
-      "minh__Bài 86 (Tập hợp & Mảng): Tìm giao của hai dãy số nguyên": "# Viết mã Python của em ở đây...\nn, m = map(int,input().split())\nDayn = set(map(int,input().split()))\nDaym = set(map(int,input().split()))\nKetQua = sorted(Dayn & Daym)\nif KetQua == []:\n    print(\"NONE\")\nelse:\n    print(' '.join(map(str,KetQua)))"
+      "minh__Bài 86 (Tập hợp & Mảng): Tìm giao của hai dãy số nguyên": "# Viết mã Python của em ở đây...\nn, m = map(int,input().split())\nDayn = set(map(int,input().split()))\nDaym = set(map(int,input().split()))\nKetQua = sorted(Dayn & Daym)\nif KetQua == []:\n    print(\"NONE\")\nelse:\n    print(' '.join(map(str,KetQua)))",
+      "minh__Bài 87 (Mảng đánh dấu): Đếm số lượng giá trị phân biệt trong dãy": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = set(map(int,input().split()))\nprint(len(Dayn))"
     },
     "questionFlags": {
       "43": true,
