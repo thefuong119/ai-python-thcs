@@ -1,8 +1,8 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-06T04:59:39.605Z",
-    "updatedBy": "Khách",
+    "updatedAt": "2026-12-06T05:03:12.816Z",
+    "updatedBy": "Nguyễn Phú Lộc",
     "action": "Ẩn trang - Đồng bộ tự động"
   },
   "data": {
@@ -146,7 +146,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 31,
+        "loginCount": 32,
         "_hasPassword": true,
         "passwordHash": "c0b2d4bafa0165dad3d29c61687eae696cb29c040ae316dffa5d57d8a07900d2",
         "password": null
@@ -33397,6 +33397,20 @@
       }
     ],
     "loginLogs": [
+      {
+        "time": "12:03:10 6/12/2026",
+        "name": "Nguyễn Phú Lộc",
+        "identifier": "loc",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "12:03:02 6/12/2026",
+        "name": "Nguyễn Phú Lộc",
+        "identifier": "loc",
+        "role": "student",
+        "result": "Reset pw"
+      },
       {
         "time": "09:53:10 6/12/2026",
         "name": "Nguyễn Phú Lộc",
