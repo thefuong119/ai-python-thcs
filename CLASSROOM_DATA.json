@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-07T13:56:18.214Z",
+    "updatedAt": "2026-12-07T13:58:36.897Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 213,
+        "attempts": 214,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "20:52:08 7/12/2026"
+        "lastSubmit": "20:58:36 7/12/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20537,6 +20537,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796651916718,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 94 (Tham lam): Bài toán đổi tiền với số lượng tờ tiền ít nhất",
+        "assignmentId": 585,
+        "score": 10,
+        "timestamp": "20:58:36 7/12/2026",
+        "date": "2026-12-07",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "783",
+            "expected": "7",
+            "actual": "7",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "1000",
+            "expected": "2",
+            "actual": "2",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "99",
+            "expected": "6",
+            "actual": "6",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "1",
+            "expected": "1",
+            "actual": "1",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\nto = n//500\nn %= 500\nto += n//200\nn %= 200\nto += n//100\nn %= 100\nto += n//50\nn %= 50\nto += n//20\nn %= 20\nto += n//10\nn %= 10\nto += n//5\nn %= 5\nto += n//2\nn %= 2\nto += n\nprint(to)"
+      },
       {
         "id": 1796651528868,
         "student": "Lê Nguyễn Quang Minh",
@@ -34647,7 +34692,8 @@
         "577": true,
         "578": true,
         "582": true,
-        "583": true
+        "583": true,
+        "585": true
       },
       "hocsinh": {
         "1": true,
@@ -38854,6 +38900,45 @@
             "is_hidden": false
           }
         ]
+      },
+      "585": {
+        "id": 585,
+        "title": "Bài 94 (Tham lam): Bài toán đổi tiền với số lượng tờ tiền ít nhất",
+        "classLevel": "8",
+        "difficulty": "medium",
+        "timeLimit": 2,
+        "description": "Hệ thống tiền tệ có các mệnh giá: $500, 200, 100, 50, 20, 10, 5, 2, 1$ (nghìn đồng). Nhập vào một số nguyên dương $N$ ($1 \\le N \\le 10^9$) là số tiền cần đổi. Sử dụng chiến lược tham lam để tìm và in ra số lượng tờ tiền ít nhất cần dùng để đổi đúng số tiền $N$.",
+        "templateCode": "n = int(input())\nmenh_gia = [500, 200, 100, 50, 20, 10, 5, 2, 1]\nso_to = 0\nfor mg in menh_gia:\n so_to += n // mg\n n %= mg\nprint(so_to)",
+        "tests": [
+          {
+            "id": 1,
+            "input": "783",
+            "expected": "7",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "1000",
+            "expected": "2",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "99",
+            "expected": "6",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "1",
+            "expected": "1",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
       }
     },
     "testSets": [
@@ -39114,7 +39199,8 @@
       "minh__Bài 86 (Tập hợp & Mảng): Tìm giao của hai dãy số nguyên": "# Viết mã Python của em ở đây...\nn, m = map(int,input().split())\nDayn = set(map(int,input().split()))\nDaym = set(map(int,input().split()))\nKetQua = sorted(Dayn & Daym)\nif KetQua == []:\n    print(\"NONE\")\nelse:\n    print(' '.join(map(str,KetQua)))",
       "minh__Bài 87 (Mảng đánh dấu): Đếm số lượng giá trị phân biệt trong dãy": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = set(map(int,input().split()))\nprint(len(Dayn))",
       "minh__Bài 91 (Xử lý xâu): Đếm số từ phân biệt trong câu": "# Viết mã Python của em ở đây...\nS = set(map(str,input().upper().split()))\nprint(len(S))",
-      "minh__Bài 92 (Xử lý xâu): Kiểm tra câu Pangram": "# Viết mã Python của em ở đây...\nS = set(input().upper())\nflag = 0\nfor i in range(65,91):\n    if str(chr(i)) not in S:\n        flag = 1\n        break\nif flag == 0: print('Co')\nelse: print('Khong')"
+      "minh__Bài 92 (Xử lý xâu): Kiểm tra câu Pangram": "# Viết mã Python của em ở đây...\nS = set(input().upper())\nflag = 0\nfor i in range(65,91):\n    if str(chr(i)) not in S:\n        flag = 1\n        break\nif flag == 0: print('Co')\nelse: print('Khong')",
+      "minh__Bài 94 (Tham lam): Bài toán đổi tiền với số lượng tờ tiền ít nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nto = n//500\nn %= 500\nto += n//200\nn %= 200\nto += n//100\nn %= 100\nto += n//50\nn %= 50\nto += n//20\nn %= 20\nto += n//10\nn %= 10\nto += n//5\nn %= 5\nto += n//2\nn %= 2\nto += n\nprint(to)"
     },
     "questionFlags": {
       "43": true,
