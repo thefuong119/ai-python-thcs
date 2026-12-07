@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-07T14:22:34.335Z",
+    "updatedAt": "2026-12-07T14:24:28.022Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 214,
+        "attempts": 215,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "20:58:36 7/12/2026"
+        "lastSubmit": "21:24:27 7/12/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20537,6 +20537,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796653467858,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 96 (Tham lam & Sắp xếp): Mua được nhiều món quà nhất với ngân sách S",
+        "assignmentId": 587,
+        "score": 0,
+        "timestamp": "21:24:27 7/12/2026",
+        "date": "2026-12-07",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "5 100\n40 20 50 10 30",
+            "expected": "4",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 2,
+            "input": "4 10\n20 30 40 50",
+            "expected": "0",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 3,
+            "input": "3 500\n100 150 200",
+            "expected": "3",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          },
+          {
+            "testId": 4,
+            "input": "6 50\n15 15 15 15 15 15",
+            "expected": "3",
+            "actual": "",
+            "passed": false,
+            "points": 0
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nn = int(input())\ns = int(input())\ngia = sorted(input().split())\nqua = 0\nfor i in gia:\n    s -= int(i)\n    if s == 0:\n        qua += 1\n        break\n    elif s < 0:\n        break\n    qua += 1\nprint(qua)"
+      },
       {
         "id": 1796651916718,
         "student": "Lê Nguyễn Quang Minh",
@@ -34693,7 +34738,8 @@
         "578": true,
         "582": true,
         "583": true,
-        "585": true
+        "585": true,
+        "587": true
       },
       "hocsinh": {
         "1": true,
@@ -38939,6 +38985,45 @@
             "is_hidden": false
           }
         ]
+      },
+      "587": {
+        "id": 587,
+        "title": "Bài 96 (Tham lam & Sắp xếp): Mua được nhiều món quà nhất với ngân sách S",
+        "classLevel": "8",
+        "difficulty": "medium",
+        "timeLimit": 2,
+        "description": "Trong cửa hàng có $n$ món quà lưu niệm với giá tiền lần lượt là $p_1, p_2, \\dots, p_n$. Bạn có tổng số tiền là $S$. Dòng đầu tiên nhập hai số nguyên dương $n$ và $S$ ($1 \\le n \\le 10000$). Dòng thứ hai nhập $n$ số nguyên dương $p_1, p_2, \\dots, p_n$. Hãy tìm và in ra số lượng món quà nhiều nhất mà bạn có thể mua được.",
+        "templateCode": "n, s = map(int, input().split())\np = sorted(map(int, input().split()))\ndem = 0\nfor gia in p:\n if s >= gia:\n s -= gia\n dem += 1\n else:\n break\nprint(dem)",
+        "tests": [
+          {
+            "id": 1,
+            "input": "5 100\n40 20 50 10 30",
+            "expected": "4",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "4 10\n20 30 40 50",
+            "expected": "0",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "3 500\n100 150 200",
+            "expected": "3",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "6 50\n15 15 15 15 15 15",
+            "expected": "3",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
       }
     },
     "testSets": [
@@ -39200,7 +39285,8 @@
       "minh__Bài 87 (Mảng đánh dấu): Đếm số lượng giá trị phân biệt trong dãy": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = set(map(int,input().split()))\nprint(len(Dayn))",
       "minh__Bài 91 (Xử lý xâu): Đếm số từ phân biệt trong câu": "# Viết mã Python của em ở đây...\nS = set(map(str,input().upper().split()))\nprint(len(S))",
       "minh__Bài 92 (Xử lý xâu): Kiểm tra câu Pangram": "# Viết mã Python của em ở đây...\nS = set(input().upper())\nflag = 0\nfor i in range(65,91):\n    if str(chr(i)) not in S:\n        flag = 1\n        break\nif flag == 0: print('Co')\nelse: print('Khong')",
-      "minh__Bài 94 (Tham lam): Bài toán đổi tiền với số lượng tờ tiền ít nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nto = n//500\nn %= 500\nto += n//200\nn %= 200\nto += n//100\nn %= 100\nto += n//50\nn %= 50\nto += n//20\nn %= 20\nto += n//10\nn %= 10\nto += n//5\nn %= 5\nto += n//2\nn %= 2\nto += n\nprint(to)"
+      "minh__Bài 94 (Tham lam): Bài toán đổi tiền với số lượng tờ tiền ít nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nto = n//500\nn %= 500\nto += n//200\nn %= 200\nto += n//100\nn %= 100\nto += n//50\nn %= 50\nto += n//20\nn %= 20\nto += n//10\nn %= 10\nto += n//5\nn %= 5\nto += n//2\nn %= 2\nto += n\nprint(to)",
+      "minh__Bài 96 (Tham lam & Sắp xếp): Mua được nhiều món quà nhất với ngân sách S": "# Viết mã Python của em ở đây...\nn = int(input())\ns = int(input())\ngia = sorted(input().split())\nqua = 0\nfor i in gia:\n    s -= int(i)\n    if s == 0:\n        qua += 1\n        break\n    elif s < 0:\n        break\n    qua += 1\nprint(qua)"
     },
     "questionFlags": {
       "43": true,
