@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-07T13:50:08.419Z",
+    "updatedAt": "2026-12-07T13:52:09.049Z",
     "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "action": "Học sinh Lê Nguyễn Quang Minh nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -19953,10 +19953,10 @@
       {
         "student": "Lê Nguyễn Quang Minh",
         "username": "minh",
-        "attempts": 212,
+        "attempts": 213,
         "totalScore": 60,
         "highestScore": 10,
-        "lastSubmit": "21:36:56 5/12/2026"
+        "lastSubmit": "20:52:08 7/12/2026"
       },
       {
         "student": "Trần Thị Trúc Mai",
@@ -20537,6 +20537,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796651528868,
+        "student": "Lê Nguyễn Quang Minh",
+        "username": "minh",
+        "assignmentTitle": "Bài 92 (Xử lý xâu): Kiểm tra câu Pangram",
+        "assignmentId": 583,
+        "score": 10,
+        "timestamp": "20:52:08 7/12/2026",
+        "date": "2026-12-07",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "The quick brown fox jumps over the lazy dog",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "Pack my box with five dozen liquor jugs",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "Lap trinh Python rat thu vi",
+            "expected": "Khong",
+            "actual": "Khong",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "abcdefghijklmnopqrstuvwxyz",
+            "expected": "Co",
+            "actual": "Co",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "# Viết mã Python của em ở đây...\nS = set(input().upper())\nflag = 0\nfor i in range(65,91):\n    if str(chr(i)) not in S:\n        flag = 1\n        break\nif flag == 0: print('Co')\nelse: print('Khong')"
+      },
       {
         "id": 1796545872015,
         "student": "Trần Lê Phúc Khang",
@@ -34601,7 +34646,8 @@
         "571": true,
         "577": true,
         "578": true,
-        "582": true
+        "582": true,
+        "583": true
       },
       "hocsinh": {
         "1": true,
@@ -38769,6 +38815,45 @@
             "is_hidden": false
           }
         ]
+      },
+      "583": {
+        "id": 583,
+        "title": "Bài 92 (Xử lý xâu): Kiểm tra câu Pangram",
+        "classLevel": "8",
+        "difficulty": "medium",
+        "timeLimit": 2,
+        "description": "Một câu được gọi là Pangram nếu nó chứa đầy đủ cả $26$ chữ cái tiếng Anh (từ 'a' đến 'z', không phân biệt chữ hoa hay chữ thường). Nhập vào một xâu ký tự $S$. Nếu $S$ là câu Pangram thì in ra Co, ngược lại in ra Khong.",
+        "templateCode": "s = input().lower()\nchu_cai = {ch for ch in s if 'a' <= ch <= 'z'}\nprint(\"Co\" if len(chu_cai) == 26 else \"Khong\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "The quick brown fox jumps over the lazy dog",
+            "expected": "Co",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "Pack my box with five dozen liquor jugs",
+            "expected": "Co",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "Lap trinh Python rat thu vi",
+            "expected": "Khong",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "abcdefghijklmnopqrstuvwxyz",
+            "expected": "Co",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
       }
     },
     "testSets": [
@@ -39028,7 +39113,8 @@
       "minh__Bài 80 (Số học): Chuyển đổi số nguyên dương sang số La Mã": "# Viết mã Python của em ở đây...\nn = int(input())\nXet = n//1000\nLaMa = Xet*'M'\nXet = n%1000//100\nif Xet == 9: LaMa += 'CM'\nelif Xet >= 5: LaMa += 'D'+(Xet-5)*'C'\nelif Xet == 4: LaMa += 'CD'\nelse: LaMa += Xet*'C'\nXet = n%100//10\nif Xet == 9: LaMa += 'XC'\nelif Xet >= 5: LaMa += 'L'+(Xet-5)*'X'\nelif Xet == 4: LaMa += 'XL'\nelse: LaMa += Xet*'X'\nXet = n%10\nif Xet == 9: LaMa += 'IX'\nelif Xet >= 5: LaMa += 'V'+(Xet-5)*'I'\nelif Xet == 4: LaMa += 'IV'\nelse: LaMa += Xet*'I'\nprint(LaMa)",
       "minh__Bài 86 (Tập hợp & Mảng): Tìm giao của hai dãy số nguyên": "# Viết mã Python của em ở đây...\nn, m = map(int,input().split())\nDayn = set(map(int,input().split()))\nDaym = set(map(int,input().split()))\nKetQua = sorted(Dayn & Daym)\nif KetQua == []:\n    print(\"NONE\")\nelse:\n    print(' '.join(map(str,KetQua)))",
       "minh__Bài 87 (Mảng đánh dấu): Đếm số lượng giá trị phân biệt trong dãy": "# Viết mã Python của em ở đây...\nn = int(input())\nDayn = set(map(int,input().split()))\nprint(len(Dayn))",
-      "minh__Bài 91 (Xử lý xâu): Đếm số từ phân biệt trong câu": "# Viết mã Python của em ở đây...\nS = set(map(str,input().upper().split()))\nprint(len(S))"
+      "minh__Bài 91 (Xử lý xâu): Đếm số từ phân biệt trong câu": "# Viết mã Python của em ở đây...\nS = set(map(str,input().upper().split()))\nprint(len(S))",
+      "minh__Bài 92 (Xử lý xâu): Kiểm tra câu Pangram": "# Viết mã Python của em ở đây...\nS = set(input().upper())\nflag = 0\nfor i in range(65,91):\n    if str(chr(i)) not in S:\n        flag = 1\n        break\nif flag == 0: print('Co')\nelse: print('Khong')"
     },
     "questionFlags": {
       "43": true,
