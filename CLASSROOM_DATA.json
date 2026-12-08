@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-08T15:02:11.838Z",
-    "updatedBy": "Bùi Hoàng Gia Bảo",
-    "action": "Đăng xuất: Bùi Hoàng Gia Bảo"
+    "updatedAt": "2026-12-08T15:02:36.033Z",
+    "updatedBy": "Bùi Lê Uyên Nhi",
+    "action": "Đăng xuất: Bùi Lê Uyên Nhi"
   },
   "data": {
     "registeredUsers": [
@@ -85,7 +85,7 @@
         "status": "active",
         "firstLogin": "2026-10-23 10:00",
         "lastLogin": "2026-10-25 08:50",
-        "loginCount": 6,
+        "loginCount": 7,
         "_hasPassword": true,
         "passwordHash": "fbdc9a142a86c7b7024c40df0fdfd2d2288f0b93ce3d28e343d3bf6b70a75aa3",
         "cccd": "",
@@ -202,7 +202,7 @@
         "phone": "Zalo cá nhân",
         "role": "student",
         "status": "active",
-        "loginCount": 3,
+        "loginCount": 2,
         "_hasPassword": true,
         "contact": "Zalo cá nhân",
         "passwordHash": "c434cdd0781e76d8b094d8fd12286d1ffbfac48021e312a78fbc2da2e15eb651",
@@ -33584,16 +33584,16 @@
     ],
     "loginLogs": [
       {
-        "time": "22:02:11 8/12/2026",
-        "name": "Bùi Hoàng Gia Bảo",
-        "identifier": "bao",
+        "time": "22:02:35 8/12/2026",
+        "name": "Bùi Lê Uyên Nhi",
+        "identifier": "nhi",
         "role": "student",
         "result": "Đăng xuất"
       },
       {
-        "time": "22:01:57 8/12/2026",
-        "name": "Bùi Hoàng Gia Bảo",
-        "identifier": "bao",
+        "time": "22:02:32 8/12/2026",
+        "name": "Bùi Lê Uyên Nhi",
+        "identifier": "nhi",
         "role": "student",
         "result": "Thành công"
       },
