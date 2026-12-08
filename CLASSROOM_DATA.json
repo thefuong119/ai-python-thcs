@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-08T14:56:51.757Z",
-    "updatedBy": "Khách",
-    "action": "Thoát ứng dụng - Đồng bộ cuối phiên"
+    "updatedAt": "2026-12-08T15:01:34.249Z",
+    "updatedBy": "Phan Trọng Khương",
+    "action": "Đăng xuất: Phan Trọng Khương"
   },
   "data": {
     "registeredUsers": [
@@ -145,7 +145,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 3,
+        "loginCount": 4,
         "_hasPassword": true,
         "passwordHash": "47a19a442d65afb4ca931fc9c8337258346df053b536e75cd69af07719c60b94",
         "cccd": "",
@@ -275,8 +275,8 @@
         "role": "teacher",
         "status": "active",
         "loginCount": 10,
-        "password": null,
-        "_hasPassword": true
+        "_hasPassword": false,
+        "password": null
       },
       {
         "id": 902,
@@ -292,8 +292,8 @@
         "role": "student",
         "status": "active",
         "loginCount": 15,
-        "password": null,
-        "_hasPassword": true
+        "_hasPassword": false,
+        "password": null
       }
     ],
     "assignments": [
@@ -33584,6 +33584,20 @@
     ],
     "loginLogs": [
       {
+        "time": "22:01:34 8/12/2026",
+        "name": "Phan Trọng Khương",
+        "identifier": "khuong",
+        "role": "student",
+        "result": "Đăng xuất"
+      },
+      {
+        "time": "22:01:28 8/12/2026",
+        "name": "Phan Trọng Khương",
+        "identifier": "khuong",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
         "time": "21:48:22 8/12/2026",
         "name": "Nguyễn Thế Phương",
         "identifier": "086081006094",
@@ -39436,7 +39450,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Cấu trúc rẽ nhánh dạng thiếu (chỉ xét 1 trường hợp đúng) sử dụng từ khóa 'if' kèm điều kiện và dấu hai chấm ':'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39452,7 +39466,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Biến x = 5. Điều kiện 5 > 3 là True, do đó khối lệnh bên trong if được thực thi, in ra chữ 'A'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39468,7 +39482,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Biến x = 2. Điều kiện 2 > 5 là False, do đó bỏ qua lệnh in 'Hello'. Lệnh in 'Python' nằm ngoài if nên luôn được thực thi.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39484,7 +39498,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "7 % 2 == 1 (không bằng 0), điều kiện sai nên chạy vào khối else, in ra 'Le'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39500,7 +39514,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "4 > 5 là False, nên chuyển sang khối else, in ra 'Nho'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39516,7 +39530,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "10 >= 10 là True, nên in ra 'Dat'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39532,7 +39546,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Chỉ có 'if' mà không có 'else', đây là cấu trúc rẽ nhánh thiếu.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39548,7 +39562,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "-2 > 0 là False, thực thi khối else, in ra 'Am'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39564,7 +39578,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "5 == 5 là True, in ra 'A'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39580,7 +39594,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "6 % 2 == 0 là True, in 'Chan'. Sau đó thoát if, in tiếp 'Done'. Kết quả in ra cả 2 dòng.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39596,7 +39610,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Vòng lặp for được thiết kế để lặp qua một chuỗi, list, hoặc một khoảng giá trị xác định trước (biết trước số lần lặp).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39612,7 +39626,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Hàm range(3) tạo dãy số bắt đầu từ 0 đến 2 (không bao gồm 3).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39628,7 +39642,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "range(2, 6) chạy từ 2 đến 5.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39644,7 +39658,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "range(1, 10, 3) bắt đầu từ 1, mỗi bước nhảy 3 đơn vị: 1, 4, 7.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39660,7 +39674,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Tính tổng từ 1 đến 4: s = 1 + 2 + 3 + 4 = 10.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39676,7 +39690,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Lặp trực tiếp qua các phần tử của list a, in ra 2, 4, 6.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39692,7 +39706,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Khi i = 3, lệnh break sẽ dừng vòng lặp ngay lập tức. Do đó chỉ in 0 1 2.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39708,7 +39722,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Khi i = 2, lệnh continue bỏ qua lần lặp hiện tại, do đó không in số 2.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39724,7 +39738,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Vòng lặp lồng nhau: vòng ngoài chạy 3 lần, vòng trong chạy 2 lần. Tổng cộng in 3 x 2 = 6 dấu *.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39740,7 +39754,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "range(2, 8, 2) sinh ra 2, 4, 6. Tổng s = 2 + 4 + 6 = 12.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39756,7 +39770,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Vòng lặp while tiếp tục thực hiện khối lệnh miễn là điều kiện kiểm tra còn đúng.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39772,7 +39786,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "i chạy từ 1, tăng 1 mỗi vòng lặp. Dừng lại khi i lớn hơn 3.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39788,7 +39802,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "i tăng dần: 0 -> 2 -> 4 -> 6. Khi i=6 thì điều kiện 6<5 sai, dừng lại và in ra 6.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39804,7 +39818,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Tính tổng i từ 1 đến 4: 1+2+3+4 = 10.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39820,7 +39834,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "i bắt đầu từ 5, giảm 2 đơn vị mỗi vòng. Sẽ in ra 5, 3, 1.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39836,7 +39850,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Do biến i không được cập nhật (không có i+=1) nên điều kiện 1 < 4 luôn đúng, gây ra lặp vô hạn.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39852,7 +39866,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Khi i đạt giá trị 3, vòng lặp dừng ngay lập tức bởi lệnh break.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39868,7 +39882,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "i được tăng trước khi kiểm tra. Các giá trị là 1,2,3,4,5. Khi i=3, continue bỏ qua lệnh print.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39884,7 +39898,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "n bắt đầu bằng 3, giảm 1 mỗi vòng lặp.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39900,7 +39914,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Chỉ in ra những số chẵn (chia hết cho 2) trong khoảng từ 1 đến 5, đó là 2 và 4.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39916,7 +39930,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Cắt chuỗi s[0:4] sẽ lấy các ký tự từ vị trí 0 đến 3: P, y, t, h.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39932,7 +39946,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Phép cộng chuỗi ghép nối trực tiếp không sinh thêm khoảng trắng ở giữa.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39948,7 +39962,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Vị trí chỉ số bắt đầu từ 0. s[0]='P', s[1]='y', s[2]='t', s[3]='h'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39964,7 +39978,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Hàm len() trả về độ dài chuỗi bao gồm cả dấu cách. 'Tin hoc' có 7 ký tự.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39980,7 +39994,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Hàm replace('l','x') thay thế tất cả chữ 'l' thành 'x'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -39996,7 +40010,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Hàm split() mặc định tách chuỗi thành list dựa trên khoảng trắng.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40012,7 +40026,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Hàm join() nối các phần tử của list thành một chuỗi, ở đây dùng dấu '-' làm dải phân cách.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40028,7 +40042,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Hàm strip() dùng để xóa khoảng trắng ở cả hai đầu của chuỗi.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40044,7 +40058,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Hàm upper() chuyển đổi tất cả các ký tự thành chữ in hoa.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40060,7 +40074,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Hàm find() trả về chỉ số xuất hiện đầu tiên của chuỗi con. 'th' bắt đầu tại vị trí 2.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40076,7 +40090,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Hàm lower() chuyển tất cả các ký tự thành chữ in thường.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40092,7 +40106,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Hàm title() viết hoa chữ cái đầu tiên của mỗi từ trong chuỗi.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40108,7 +40122,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Lấy ký tự từ vị trí 1 đến 4: y(1), t(2), h(3), o(4).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40124,7 +40138,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Chỉ số âm dùng để đếm từ cuối chuỗi lên, -1 là ký tự cuối cùng 'n'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40140,7 +40154,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Toán tử * dùng để lặp lại chuỗi nhiều lần.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40156,7 +40170,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Toán tử in kiểm tra chuỗi con có nằm trong chuỗi mẹ không, trả về boolean (True).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40172,7 +40186,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Hàm count() đếm số lần xuất hiện của ký tự, chữ 'm' xuất hiện 2 lần.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40188,7 +40202,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Hàm startswith() kiểm tra chuỗi có bắt đầu bằng chuỗi con cho trước hay không.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40204,7 +40218,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Hàm endswith() kiểm tra chuỗi có kết thúc bằng chuỗi con cho trước hay không.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40220,7 +40234,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Thay thế 'Py' bằng 'My', chuỗi mới là 'Mython'.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40236,7 +40250,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Tuple tương tự List nhưng mang tính chất immutable (bất biến) - không thể thêm, sửa, hay xóa các phần tử.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40252,7 +40266,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Tuple được khai báo bằng cách đặt các phần tử bên trong dấu ngoặc tròn ( ).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40268,7 +40282,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Lấy phần tử ở vị trí index 1 (vị trí thứ 2), là 20.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40284,7 +40298,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Tuple a có 3 phần tử, nên len(a) trả về 3.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40300,7 +40314,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Toán tử + dùng để nối hai tuple lại với nhau thành một tuple mới.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40316,7 +40330,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Hàm max() trả về phần tử lớn nhất trong tuple.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40332,7 +40346,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Hàm min() trả về phần tử nhỏ nhất trong tuple.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40348,7 +40362,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Vòng lặp for duyệt qua từng phần tử của tuple và in chúng ra.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40364,7 +40378,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Tuple là bất biến (immutable), nên không thể gán hay thay đổi giá trị của phần tử sau khi tạo, gây ra TypeError.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40380,7 +40394,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Hàm sum() tính tổng tất cả các phần tử: 2+4+6+8 = 20.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40396,7 +40410,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Set (Tập hợp) dùng để lưu các phần tử không trùng lặp và không quan tâm đến thứ tự.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40412,7 +40426,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Set được khởi tạo bằng dấu ngoặc nhọn { } có chứa giá trị bên trong.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40428,7 +40442,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Set tự động loại bỏ các phần tử trùng lặp, nên chỉ giữ lại {1, 2, 3}.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40444,7 +40458,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Phương thức add() dùng để thêm một phần tử duy nhất vào tập hợp.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40460,7 +40474,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Phương thức remove() xóa phần tử có giá trị 3 khỏi set.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40476,7 +40490,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Toán tử | tính hợp của hai tập hợp (lấy tất cả các phần tử duy nhất ở cả hai bên).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40492,7 +40506,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Toán tử & tính giao của hai tập hợp (lấy các phần tử chung). Chỉ có 3 là chung.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40508,7 +40522,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Toán tử - tính hiệu của hai tập (lấy những phần tử có trong a mà không có trong b). Đó là 1 và 2.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40524,7 +40538,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Tập hợp có 4 phần tử (không có phần tử trùng lặp), nên len = 4.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40540,7 +40554,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Vòng lặp for sẽ lặp qua để in giá trị của từng phần tử có trong set (không đảm bảo thứ tự).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40556,7 +40570,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "max(a) tìm phần tử lớn nhất, là 9.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40572,7 +40586,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Tất cả các số trong a đều chia hết cho 3, nên tổng = 3+6+9+12 = 30.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40588,7 +40602,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "min(a) tìm phần tử nhỏ nhất, là 2.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40604,7 +40618,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Đếm các số chẵn (chia hết cho 2). Có số 2 và 4 là chẵn. Vậy đếm được 2.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40620,7 +40634,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Duyệt list a, số chẵn (2, 4, 6) được thêm vào mảng b mới.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40636,7 +40650,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Hàm sort() sắp xếp mảng tăng dần, vậy phần tử đầu tiên a[0] sẽ là số nhỏ nhất (là 1).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40652,7 +40666,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Đếm các số lớn hơn 5. Đó là số 8 và 11 (2 số).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40668,7 +40682,7 @@
         "classLevel": "9",
         "difficulty": "hard",
         "explanation": "i=0: 1+2=3. i=1: 2+3=5. i=2: 3+4=7. Tổng s = 3 + 5 + 7 = 15.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40684,7 +40698,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Toán tử + nối hai mảng, tổng cộng mảng c có 4 + 3 = 7 phần tử.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40700,7 +40714,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "Tính tổng các phần tử lớn hơn 3. Đó là 4+5+6 = 15.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40716,7 +40730,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "List là cấu trúc dữ liệu cho phép lưu trữ tuần tự, lập chỉ mục và có thể thay đổi (mutable).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40732,7 +40746,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "List được khai báo bằng cặp ngoặc vuông [ ].",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40748,7 +40762,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Chỉ số mảng bắt đầu từ 0. a[0]=10, a[1]=20, a[2]=30.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40764,7 +40778,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "append() thêm một phần tử vào cuối list.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40780,7 +40794,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "insert(index, obj) chèn đối tượng vào vị trí index được chỉ định. Chèn 4 vào vị trí index 1.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40796,7 +40810,7 @@
         "classLevel": "8",
         "difficulty": "medium",
         "explanation": "remove(val) sẽ tìm và xóa phần tử có giá trị là val (số 3) đầu tiên trong list.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40812,7 +40826,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Hàm len() trả về số phần tử của list, ở đây là 4.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40828,7 +40842,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Hàm sort() sắp xếp mảng theo thứ tự tăng dần.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40844,7 +40858,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Lặp in lần lượt các phần tử của list theo đúng thứ tự.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40860,7 +40874,7 @@
         "classLevel": "8",
         "difficulty": "easy",
         "explanation": "Phép cộng + đối với 2 list sẽ ghép nối trực tiếp mảng b vào đuôi mảng a.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40876,7 +40890,7 @@
         "classLevel": "9",
         "difficulty": "easy",
         "explanation": "Chế độ 'r' (read) được sử dụng để mở file chỉ đọc.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40892,7 +40906,7 @@
         "classLevel": "9",
         "difficulty": "easy",
         "explanation": "f.read() đọc toàn bộ nội dung file dưới dạng một chuỗi văn bản duy nhất.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40908,7 +40922,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "f.read() đọc ra chuỗi, .split() tách thành mảng chuỗi, map(int) đổi sang số nguyên, và list() ép kiểu thành danh sách.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40924,7 +40938,7 @@
         "classLevel": "9",
         "difficulty": "easy",
         "explanation": "readline() dùng để đọc dòng hiện tại (đến khi gặp ký tự xuống dòng).",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40940,7 +40954,7 @@
         "classLevel": "9",
         "difficulty": "easy",
         "explanation": "Chế độ 'w' (write) dùng để mở tệp cho mục đích ghi. Nếu tệp tồn tại, nó bị ghi đè.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40956,7 +40970,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Cần mở tệp chế độ 'w' và gọi hàm f.write('chuỗi').",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40972,7 +40986,7 @@
         "classLevel": "9",
         "difficulty": "easy",
         "explanation": "f.close() dùng để giải phóng bộ nhớ và tài nguyên hệ thống sau khi thao tác với tệp xong.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -40988,7 +41002,7 @@
         "classLevel": "9",
         "difficulty": "hard",
         "explanation": "Dòng 1 dùng int(f.readline()) đọc n. Dòng 2 dùng f.readline().split() để đọc mảng số.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41004,7 +41018,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Hàm print() có tham số file=f hỗ trợ ghi kết quả xuất thẳng vào tệp tin tiện lợi.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41020,7 +41034,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Cú pháp 'with open(...)' (Context Manager) tự động xử lý việc đóng file kể cả khi xảy ra lỗi.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41036,7 +41050,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Đọc dòng 2 làm mảng a = [1,3,5,7,9]. Tổng của mảng = 25.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41052,7 +41066,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Tìm các số trong a chia hết cho 4: 4, 8. Tổng = 12.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41068,7 +41082,7 @@
         "classLevel": "9",
         "difficulty": "easy",
         "explanation": "Hàm max(a) được sử dụng để in ra số có giá trị lớn nhất trong tệp.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41084,7 +41098,7 @@
         "classLevel": "9",
         "difficulty": "hard",
         "explanation": "Mảng sau khi sắp xếp: 1, 2, 3, 5, 8, 9. a[-1] là 9 (max), a[0] là 1 (min). Hiệu: 9 - 1 = 8.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41100,7 +41114,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Đếm các số lẻ (chia 2 dư 1). Có 3 số lẻ là 3, 5, 11.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41116,7 +41130,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Tính tổng các số lớn hơn 5. Là 6 + 9 + 10 = 25.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41132,7 +41146,7 @@
         "classLevel": "9",
         "difficulty": "hard",
         "explanation": "Tìm phần tử liền kề có số đằng trước lớn hơn đằng sau (a[i] > a[i+1]). 5 > 2 (in 5); 7 > 1 (in 7). Output: 5 7.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41148,7 +41162,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "sort(reverse=True) sắp xếp giảm dần: 8, 6, 3, 2, 1. In a[0] và a[-1] tức là phần tử đầu (lớn nhất) và cuối (nhỏ nhất) -> 8 1.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41164,7 +41178,7 @@
         "classLevel": "9",
         "difficulty": "hard",
         "explanation": "range(1, 5, 2) sinh ra index 1 và 3. Tổng s = a[1] + a[3] = 2 + 4 = 6.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       },
       {
@@ -41180,7 +41194,7 @@
         "classLevel": "9",
         "difficulty": "medium",
         "explanation": "Dùng with open 'w' và print(..., file=f) để tính tổng mảng a và ghi trực tiếp tổng đó vào file output.txt.",
-        "createdAt": "20:04:56 9/11/2026",
+        "createdAt": "21:55:19 8/12/2026",
         "createdBy": "Nguyễn Thế Phương"
       }
     ],
