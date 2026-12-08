@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-08T13:38:55.705Z",
-    "updatedBy": "Khách",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "updatedAt": "2026-12-08T13:40:46.419Z",
+    "updatedBy": "Nguyễn Thế Phương",
+    "action": "Đăng xuất: Nguyễn Thế Phương"
   },
   "data": {
     "registeredUsers": [
@@ -33622,6 +33622,13 @@
       }
     ],
     "loginLogs": [
+      {
+        "time": "20:40:46 8/12/2026",
+        "name": "Nguyễn Thế Phương",
+        "identifier": "086081006094",
+        "role": "admin",
+        "result": "Đăng xuất"
+      },
       {
         "time": "20:32:23 8/12/2026",
         "name": "Nguyễn Thế Phương",
