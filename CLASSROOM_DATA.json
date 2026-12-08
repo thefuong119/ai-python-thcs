@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-08T15:01:34.249Z",
-    "updatedBy": "Phan Trọng Khương",
-    "action": "Đăng xuất: Phan Trọng Khương"
+    "updatedAt": "2026-12-08T15:02:11.838Z",
+    "updatedBy": "Bùi Hoàng Gia Bảo",
+    "action": "Đăng xuất: Bùi Hoàng Gia Bảo"
   },
   "data": {
     "registeredUsers": [
@@ -145,7 +145,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 4,
+        "loginCount": 3,
         "_hasPassword": true,
         "passwordHash": "47a19a442d65afb4ca931fc9c8337258346df053b536e75cd69af07719c60b94",
         "cccd": "",
@@ -202,7 +202,7 @@
         "phone": "Zalo cá nhân",
         "role": "student",
         "status": "active",
-        "loginCount": 2,
+        "loginCount": 3,
         "_hasPassword": true,
         "contact": "Zalo cá nhân",
         "passwordHash": "c434cdd0781e76d8b094d8fd12286d1ffbfac48021e312a78fbc2da2e15eb651",
@@ -33584,16 +33584,16 @@
     ],
     "loginLogs": [
       {
-        "time": "22:01:34 8/12/2026",
-        "name": "Phan Trọng Khương",
-        "identifier": "khuong",
+        "time": "22:02:11 8/12/2026",
+        "name": "Bùi Hoàng Gia Bảo",
+        "identifier": "bao",
         "role": "student",
         "result": "Đăng xuất"
       },
       {
-        "time": "22:01:28 8/12/2026",
-        "name": "Phan Trọng Khương",
-        "identifier": "khuong",
+        "time": "22:01:57 8/12/2026",
+        "name": "Bùi Hoàng Gia Bảo",
+        "identifier": "bao",
         "role": "student",
         "result": "Thành công"
       },
