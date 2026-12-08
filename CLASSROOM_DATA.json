@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-08T14:50:20.658Z",
+    "updatedAt": "2026-12-08T14:50:33.291Z",
     "updatedBy": "Nguyễn Thế Phương",
-    "action": "Admin cập nhật TK: Phan Trọng Khương"
+    "action": "Admin xóa TK: Học sinh Demo"
   },
   "data": {
     "registeredUsers": [
@@ -226,24 +226,6 @@
         "loginCount": 0,
         "_hasPassword": true,
         "passwordHash": "efe0c2e1d528a912d6356c9520f3a1e41a0ba85f71758c5f799de6c465a6778e",
-        "cccd": "",
-        "email": "",
-        "password": null
-      },
-      {
-        "id": 1793526930010,
-        "name": "Học sinh Demo",
-        "username": "hocsinh",
-        "identifier": "hocsinh",
-        "school": "THCS Thành Đông",
-        "className": "8A1",
-        "role": "student",
-        "status": "active",
-        "loginCount": 14,
-        "phone": "Zalo cá nhân",
-        "_hasPassword": true,
-        "contact": "Zalo cá nhân",
-        "passwordHash": "b2708c4e7776c7c57b56fbb8de31e7662418f123bec87f7810282c9858ad69c9",
         "cccd": "",
         "email": "",
         "password": null
