@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-08T15:03:30.550Z",
-    "updatedBy": "Trần Ngọc Hân",
-    "action": "Đăng xuất: Trần Ngọc Hân"
+    "updatedAt": "2026-12-08T15:04:04.955Z",
+    "updatedBy": "Trần Lê Phúc Khang",
+    "action": "Đăng xuất: Trần Lê Phúc Khang"
   },
   "data": {
     "registeredUsers": [
@@ -43,7 +43,7 @@
         "status": "active",
         "firstLogin": "2026-10-22 09:00",
         "lastLogin": "2026-10-25 08:35",
-        "loginCount": 11,
+        "loginCount": 10,
         "_hasPassword": true,
         "passwordHash": "73571db6b3eaa073ff9a5db6f1948d3d904b6179e43c68c1c5877d21d95f0ff1",
         "cccd": "",
@@ -64,7 +64,7 @@
         "status": "active",
         "firstLogin": "2026-10-22 09:15",
         "lastLogin": "2026-10-25 08:42",
-        "loginCount": 6,
+        "loginCount": 7,
         "_hasPassword": true,
         "passwordHash": "2163b766c2ba53b6e45996281cd4e2c016cbb21c1a9376c2567a1dc98134417f",
         "cccd": "",
@@ -33584,16 +33584,16 @@
     ],
     "loginLogs": [
       {
-        "time": "22:03:30 8/12/2026",
-        "name": "Trần Ngọc Hân",
-        "identifier": "han",
+        "time": "22:04:04 8/12/2026",
+        "name": "Trần Lê Phúc Khang",
+        "identifier": "khang",
         "role": "student",
         "result": "Đăng xuất"
       },
       {
-        "time": "22:02:53 8/12/2026",
-        "name": "Trần Ngọc Hân",
-        "identifier": "han",
+        "time": "22:03:47 8/12/2026",
+        "name": "Trần Lê Phúc Khang",
+        "identifier": "khang",
         "role": "student",
         "result": "Thành công"
       },
