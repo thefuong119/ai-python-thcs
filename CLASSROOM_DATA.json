@@ -1,8 +1,8 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-08T14:44:37.768Z",
-    "updatedBy": "Nguyễn Phú Lộc",
+    "updatedAt": "2026-12-08T14:44:42.851Z",
+    "updatedBy": "Khách",
     "action": "Đăng xuất: Nguyễn Phú Lộc"
   },
   "data": {
@@ -146,7 +146,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 33,
+        "loginCount": 32,
         "_hasPassword": true,
         "passwordHash": "c0b2d4bafa0165dad3d29c61687eae696cb29c040ae316dffa5d57d8a07900d2",
         "password": null
@@ -33622,20 +33622,6 @@
       }
     ],
     "loginLogs": [
-      {
-        "time": "21:44:37 8/12/2026",
-        "name": "Nguyễn Phú Lộc",
-        "identifier": "loc",
-        "role": "student",
-        "result": "Đăng xuất"
-      },
-      {
-        "time": "21:44:13 8/12/2026",
-        "name": "Nguyễn Phú Lộc",
-        "identifier": "loc",
-        "role": "student",
-        "result": "Thành công"
-      },
       {
         "time": "20:32:23 8/12/2026",
         "name": "Nguyễn Thế Phương",
