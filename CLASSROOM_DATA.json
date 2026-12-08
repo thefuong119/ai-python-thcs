@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-08T15:04:04.955Z",
-    "updatedBy": "Trần Lê Phúc Khang",
-    "action": "Đăng xuất: Trần Lê Phúc Khang"
+    "updatedAt": "2026-12-08T15:04:46.176Z",
+    "updatedBy": "Khách",
+    "action": "Thoát ứng dụng - Đồng bộ cuối phiên"
   },
   "data": {
     "registeredUsers": [
@@ -64,7 +64,7 @@
         "status": "active",
         "firstLogin": "2026-10-22 09:15",
         "lastLogin": "2026-10-25 08:42",
-        "loginCount": 7,
+        "loginCount": 6,
         "_hasPassword": true,
         "passwordHash": "2163b766c2ba53b6e45996281cd4e2c016cbb21c1a9376c2567a1dc98134417f",
         "cccd": "",
@@ -33583,20 +33583,6 @@
       }
     ],
     "loginLogs": [
-      {
-        "time": "22:04:04 8/12/2026",
-        "name": "Trần Lê Phúc Khang",
-        "identifier": "khang",
-        "role": "student",
-        "result": "Đăng xuất"
-      },
-      {
-        "time": "22:03:47 8/12/2026",
-        "name": "Trần Lê Phúc Khang",
-        "identifier": "khang",
-        "role": "student",
-        "result": "Thành công"
-      },
       {
         "time": "21:48:22 8/12/2026",
         "name": "Nguyễn Thế Phương",
