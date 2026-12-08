@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-08T14:56:27.827Z",
+    "updatedAt": "2026-12-08T14:56:38.017Z",
     "updatedBy": "Nguyễn Thế Phương",
-    "action": "Admin áp dụng phân quyền cho Giáo viên"
+    "action": "Đăng xuất: Nguyễn Thế Phương"
   },
   "data": {
     "registeredUsers": [
@@ -33188,7 +33188,22 @@
         "timestamp": "19:10:17 29/10/2026"
       }
     ],
-    "loginLogs": [],
+    "loginLogs": [
+      {
+        "time": "21:56:37 8/12/2026",
+        "name": "Nguyễn Thế Phương",
+        "identifier": "086081006094",
+        "role": "admin",
+        "result": "Đăng xuất"
+      },
+      {
+        "time": "21:56:32 8/12/2026",
+        "name": "Nguyễn Thế Phương",
+        "identifier": "086081006094",
+        "role": "admin",
+        "result": "Áp dụng phân quyền"
+      }
+    ],
     "studentFlags": {
       "086081006094": {
         "1": true,
