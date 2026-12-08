@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-08T14:51:09.378Z",
+    "updatedAt": "2026-12-08T14:51:18.087Z",
     "updatedBy": "Nguyễn Thế Phương",
-    "action": "Admin xóa TK: Giáo Viên Tin Học"
+    "action": "Admin xóa TK: Trần Thị Trúc Mai"
   },
   "data": {
     "registeredUsers": [
@@ -25,27 +25,6 @@
         "loginCount": 84,
         "_hasPassword": true,
         "passwordHash": "311cfa09f124f9bd3409f6f7f839590ae49d237dfdcc2b0a39c218ba085b4ba1",
-        "cccd": "",
-        "password": null
-      },
-      {
-        "id": 2,
-        "name": "Trần Thị Trúc Mai",
-        "username": "comai",
-        "identifier": "comai",
-        "school": "Trường THCS - THPT Mỹ Thuận",
-        "className": "11A1",
-        "teacherName": "---",
-        "phone": "Zalo cá nhân",
-        "email": "",
-        "role": "teacher",
-        "authMethod": "Tên đăng nhập + Mật khẩu",
-        "status": "active",
-        "firstLogin": "2026-10-21 08:15",
-        "lastLogin": "12:46:00 30/10/2026",
-        "loginCount": 38,
-        "_hasPassword": true,
-        "passwordHash": "efe0c2e1d528a912d6356c9520f3a1e41a0ba85f71758c5f799de6c465a6778e",
         "cccd": "",
         "password": null
       },
