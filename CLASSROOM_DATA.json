@@ -1,8 +1,8 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-10T13:22:03.156Z",
-    "updatedBy": "Khách",
+    "updatedAt": "2026-12-10T13:24:22.243Z",
+    "updatedBy": "Phan Trọng Khương",
     "action": "Ẩn trang - Đồng bộ tự động"
   },
   "data": {
@@ -145,7 +145,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 4,
+        "loginCount": 5,
         "_hasPassword": true,
         "passwordHash": "47a19a442d65afb4ca931fc9c8337258346df053b536e75cd69af07719c60b94",
         "cccd": "",
@@ -33628,6 +33628,13 @@
       }
     ],
     "loginLogs": [
+      {
+        "time": "20:23:38 10/12/2026",
+        "name": "Phan Trọng Khương",
+        "identifier": "khuong",
+        "role": "student",
+        "result": "Thành công"
+      },
       {
         "time": "20:09:06 10/12/2026",
         "name": "Phan Trọng Khương",
