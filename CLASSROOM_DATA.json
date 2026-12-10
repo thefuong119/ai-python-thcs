@@ -1,9 +1,9 @@
 {
   "metadata": {
     "repo": "https://github.com/thefuong119/ai-python-thcs",
-    "updatedAt": "2026-12-10T02:40:41.742Z",
-    "updatedBy": "Lê Nguyễn Quang Minh",
-    "action": "Ẩn trang - Đồng bộ tự động"
+    "updatedAt": "2026-12-10T13:15:29.115Z",
+    "updatedBy": "Phan Trọng Khương",
+    "action": "Học sinh Phan Trọng Khương nộp bài"
   },
   "data": {
     "registeredUsers": [
@@ -145,7 +145,7 @@
         "status": "active",
         "firstLogin": "Từ Admin",
         "lastLogin": "Chưa ĐN",
-        "loginCount": 3,
+        "loginCount": 4,
         "_hasPassword": true,
         "passwordHash": "47a19a442d65afb4ca931fc9c8337258346df053b536e75cd69af07719c60b94",
         "cccd": "",
@@ -19952,9 +19952,9 @@
       {
         "student": "Phan Trọng Khương",
         "username": "trongkhuong8a4",
-        "attempts": 14,
+        "attempts": 15,
         "highestScore": 10,
-        "lastSubmit": "20:27:34 3/12/2026"
+        "lastSubmit": "20:15:28 10/12/2026"
       },
       {
         "student": "Phan TRọng Khương",
@@ -20498,6 +20498,51 @@
       }
     ],
     "studentSubmissions": [
+      {
+        "id": 1796908528857,
+        "student": "Phan Trọng Khương",
+        "username": "khuong",
+        "assignmentTitle": "Bài 103 (Bài toán thực tế): Tính thời điểm kết thúc sự kiện trong ngày",
+        "assignmentId": 594,
+        "score": 10,
+        "timestamp": "20:15:28 10/12/2026",
+        "date": "2026-12-10",
+        "answers": [
+          {
+            "testId": 1,
+            "input": "8 30 0 3665",
+            "expected": "09:31:05",
+            "actual": "09:31:05",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 2,
+            "input": "23 59 50 25",
+            "expected": "00:00:15",
+            "actual": "00:00:15",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 3,
+            "input": "14 0 0 0",
+            "expected": "14:00:00",
+            "actual": "14:00:00",
+            "passed": true,
+            "points": 2.5
+          },
+          {
+            "testId": 4,
+            "input": "10 45 30 86400",
+            "expected": "10:45:30",
+            "actual": "10:45:30",
+            "passed": true,
+            "points": 2.5
+          }
+        ],
+        "code": "h, m, s, k = map(int, input().split())\ntong_giay = (h * 3600 + m * 60 + s + k) % 86400\nhh = tong_giay // 3600\nmm = (tong_giay % 3600) // 60\nss = tong_giay % 60\nprint(f\"{hh:02d}:{mm:02d}:{ss:02d}\")"
+      },
       {
         "id": 1796653558006,
         "student": "Lê Nguyễn Quang Minh",
@@ -33584,6 +33629,27 @@
     ],
     "loginLogs": [
       {
+        "time": "20:09:06 10/12/2026",
+        "name": "Phan Trọng Khương",
+        "identifier": "khuong",
+        "role": "student",
+        "result": "Thành công"
+      },
+      {
+        "time": "20:08:46 10/12/2026",
+        "name": "Phan Trọng Khương",
+        "identifier": "khuong",
+        "role": "student",
+        "result": "Reset pw"
+      },
+      {
+        "time": "20:08:37 10/12/2026",
+        "name": "Phan Trọng Khương",
+        "identifier": "khuong",
+        "role": "student",
+        "result": "Reset pw"
+      },
+      {
         "time": "06:44:56 10/12/2026",
         "name": "Lê Nguyễn Quang Minh",
         "identifier": "minh",
@@ -34813,7 +34879,8 @@
         "28": true,
         "34": true,
         "37": true,
-        "44": true
+        "44": true,
+        "594": true
       },
       "bao": {
         "12": true
@@ -39065,6 +39132,45 @@
             "is_hidden": false
           }
         ]
+      },
+      "594": {
+        "id": 594,
+        "title": "Bài 103 (Bài toán thực tế): Tính thời điểm kết thúc sự kiện trong ngày",
+        "classLevel": "8",
+        "difficulty": "medium",
+        "timeLimit": 2,
+        "description": "Một sự kiện bắt đầu tại thời điểm $h$ giờ $m$ phút $s$ giây ($0 \\le h < 24, 0 \\le m, s < 60$) và kéo dài trong $k$ giây ($k \\ge 0$). Nhập vào bốn số nguyên $h, m, s, k$ trên cùng một dòng. Hãy tính và in ra thời điểm kết thúc sự kiện theo định dạng chuẩn HH:MM:SS (luôn đủ $2$ chữ số cho mỗi thành phần, nếu qua ngày mới thì tính theo đồng hồ $24$ giờ).",
+        "templateCode": "h, m, s, k = map(int, input().split())\ntong_giay = (h * 3600 + m * 60 + s + k) % 86400\nhh = tong_giay // 3600\nmm = (tong_giay % 3600) // 60\nss = tong_giay % 60\nprint(f\"{hh:02d}:{mm:02d}:{ss:02d}\")",
+        "tests": [
+          {
+            "id": 1,
+            "input": "8 30 0 3665",
+            "expected": "09:31:05",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 2,
+            "input": "23 59 50 25",
+            "expected": "00:00:15",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 3,
+            "input": "14 0 0 0",
+            "expected": "14:00:00",
+            "point": 2.5,
+            "is_hidden": false
+          },
+          {
+            "id": 4,
+            "input": "10 45 30 86400",
+            "expected": "10:45:30",
+            "point": 2.5,
+            "is_hidden": false
+          }
+        ]
       }
     },
     "testSets": [
@@ -39327,7 +39433,8 @@
       "minh__Bài 91 (Xử lý xâu): Đếm số từ phân biệt trong câu": "# Viết mã Python của em ở đây...\nS = set(map(str,input().upper().split()))\nprint(len(S))",
       "minh__Bài 92 (Xử lý xâu): Kiểm tra câu Pangram": "# Viết mã Python của em ở đây...\nS = set(input().upper())\nflag = 0\nfor i in range(65,91):\n    if str(chr(i)) not in S:\n        flag = 1\n        break\nif flag == 0: print('Co')\nelse: print('Khong')",
       "minh__Bài 94 (Tham lam): Bài toán đổi tiền với số lượng tờ tiền ít nhất": "# Viết mã Python của em ở đây...\nn = int(input())\nto = n//500\nn %= 500\nto += n//200\nn %= 200\nto += n//100\nn %= 100\nto += n//50\nn %= 50\nto += n//20\nn %= 20\nto += n//10\nn %= 10\nto += n//5\nn %= 5\nto += n//2\nn %= 2\nto += n\nprint(to)",
-      "minh__Bài 96 (Tham lam & Sắp xếp): Mua được nhiều món quà nhất với ngân sách S": "# Viết mã Python của em ở đây...\nn, s = map(int,input().split())\ngia = sorted(input().split())\nqua = 0\nfor i in gia:\n    s -= int(i)\n    if s == 0:\n        qua += 1\n        break\n    elif s < 0:\n        break\n    qua += 1\nprint(qua)"
+      "minh__Bài 96 (Tham lam & Sắp xếp): Mua được nhiều món quà nhất với ngân sách S": "# Viết mã Python của em ở đây...\nn, s = map(int,input().split())\ngia = sorted(input().split())\nqua = 0\nfor i in gia:\n    s -= int(i)\n    if s == 0:\n        qua += 1\n        break\n    elif s < 0:\n        break\n    qua += 1\nprint(qua)",
+      "khuong__Bài 103 (Bài toán thực tế): Tính thời điểm kết thúc sự kiện trong ngày": "h, m, s, k = map(int, input().split())\ntong_giay = (h * 3600 + m * 60 + s + k) % 86400\nhh = tong_giay // 3600\nmm = (tong_giay % 3600) // 60\nss = tong_giay % 60\nprint(f\"{hh:02d}:{mm:02d}:{ss:02d}\")"
     },
     "questionFlags": {
       "43": true,
@@ -39339,18 +39446,6 @@
       "teacherCanDelete": false,
       "teacherCanPushServer": true,
       "teacherCanLoadServer": false,
-      "teacherCanAddLectures": true,
-      "teacherCanEditLectures": true,
-      "teacherCanDeleteLectures": false,
-      "teacherCanAddAssignments": true,
-      "teacherCanEditAssignments": true,
-      "teacherCanDeleteAssignments": false,
-      "teacherCanAddQuiz": true,
-      "teacherCanEditQuiz": true,
-      "teacherCanDeleteQuiz": false,
-      "teacherCanReplyMessages": true,
-      "teacherCanDeleteMessages": false,
-      "teacherCanViewLogs": true,
       "lectures": {
         "add": true,
         "edit": true,
@@ -39373,12 +39468,21 @@
       "logs": {
         "delete": true
       },
+      "teacherCanAddLectures": true,
+      "teacherCanEditLectures": true,
+      "teacherCanDeleteLectures": false,
       "teacherCanViewLectures": true,
+      "teacherCanAddAssignments": true,
+      "teacherCanEditAssignments": true,
+      "teacherCanDeleteAssignments": false,
       "teacherCanViewAssignments": true,
       "teacherCanAddTests": true,
       "teacherCanEditTests": true,
       "teacherCanDeleteTests": false,
       "teacherCanViewTests": true,
+      "teacherCanAddQuiz": true,
+      "teacherCanEditQuiz": true,
+      "teacherCanDeleteQuiz": false,
       "teacherCanViewQuiz": true,
       "teacherCanAddSubmissions": true,
       "teacherCanEditSubmissions": true,
@@ -39391,9 +39495,12 @@
       "teacherCanAddLogs": true,
       "teacherCanEditLogs": true,
       "teacherCanDeleteLogs": false,
+      "teacherCanViewLogs": true,
       "teacherCanAddMessages": true,
       "teacherCanEditMessages": true,
-      "teacherCanViewMessages": true
+      "teacherCanDeleteMessages": false,
+      "teacherCanViewMessages": true,
+      "teacherCanReplyMessages": true
     },
     "studentMessages": [
       {
