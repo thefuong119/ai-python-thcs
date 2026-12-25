@@ -1,23 +1,23 @@
 {
   "name": "counter.json",
   "path": "counter.json",
-  "sha": "f42ae5b5bc0b63845cbe2878a183793b393256a3",
-  "size": 138,
+  "sha": "689c9315f775479f3008c1c4eccceaae4fb454cd",
+  "size": 1243,
   "url": "https://api.github.com/repos/thefuong119/ai-python-thcs/contents/counter.json?ref=main",
   "html_url": "https://github.com/thefuong119/ai-python-thcs/blob/main/counter.json",
-  "git_url": "https://api.github.com/repos/thefuong119/ai-python-thcs/git/blobs/f42ae5b5bc0b63845cbe2878a183793b393256a3",
+  "git_url": "https://api.github.com/repos/thefuong119/ai-python-thcs/git/blobs/689c9315f775479f3008c1c4eccceaae4fb454cd",
   "download_url": "https://raw.githubusercontent.com/thefuong119/ai-python-thcs/main/counter.json",
   "type": "file",
-  "content": "ewogICJ0b3RhbFZpc2l0cyI6IDEwMTEsCiAgInRvZGF5VmlzaXRzIjogMCwK\nICAidG90YWxMb2dpbnMiOiA2NjEsCiAgImxhc3REYXRlIjogIjIwMjYtMTEt\nMzAiLAogICJ1cGRhdGVkQXQiOiAiMjAyNi0xMS0zMFQxMDo1MzowMS4zMjla\nIgp9\n",
+  "content": "ewogICJuYW1lIjogImNvdW50ZXIuanNvbiIsCiAgInBhdGgiOiAiY291bnRl\nci5qc29uIiwKICAic2hhIjogImY0MmFlNWI1YmMwYjYzODQ1Y2JlMjg3OGEx\nODM3OTNiMzkzMjU2YTMiLAogICJzaXplIjogMTM4LAogICJ1cmwiOiAiaHR0\ncHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy90aGVmdW9uZzExOS9haS1weXRo\nb24tdGhjcy9jb250ZW50cy9jb3VudGVyLmpzb24/cmVmPW1haW4iLAogICJo\ndG1sX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vdGhlZnVvbmcxMTkvYWkt\ncHl0aG9uLXRoY3MvYmxvYi9tYWluL2NvdW50ZXIuanNvbiIsCiAgImdpdF91\ncmwiOiAiaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy90aGVmdW9uZzEx\nOS9haS1weXRob24tdGhjcy9naXQvYmxvYnMvZjQyYWU1YjViYzBiNjM4NDVj\nYmUyODc4YTE4Mzc5M2IzOTMyNTZhMyIsCiAgImRvd25sb2FkX3VybCI6ICJo\ndHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vdGhlZnVvbmcxMTkv\nYWktcHl0aG9uLXRoY3MvbWFpbi9jb3VudGVyLmpzb24iLAogICJ0eXBlIjog\nImZpbGUiLAogICJjb250ZW50IjogImV3b2dJQ0owYjNSaGJGWnBjMmwwY3lJ\nNklERXdNVEVzQ2lBZ0luUnZaR0Y1Vm1semFYUnpJam9nTUN3S1xuSUNBaWRH\nOTBZV3hNYjJkcGJuTWlPaUEyTmpFc0NpQWdJbXhoYzNSRVlYUmxJam9nSWpJ\nd01qWXRNVEV0XG5NekFpTEFvZ0lDSjFjR1JoZEdWa1FYUWlPaUFpTWpBeU5p\nMHhNUzB6TUZReE1EbzFNem93TVM0ek1qbGFcbklncDlcbiIsCiAgImVuY29k\naW5nIjogImJhc2U2NCIsCiAgIl9saW5rcyI6IHsKICAgICJzZWxmIjogImh0\ndHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3MvdGhlZnVvbmcxMTkvYWktcHl0\naG9uLXRoY3MvY29udGVudHMvY291bnRlci5qc29uP3JlZj1tYWluIiwKICAg\nICJnaXQiOiAiaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy90aGVmdW9u\nZzExOS9haS1weXRob24tdGhjcy9naXQvYmxvYnMvZjQyYWU1YjViYzBiNjM4\nNDVjYmUyODc4YTE4Mzc5M2IzOTMyNTZhMyIsCiAgICAiaHRtbCI6ICJodHRw\nczovL2dpdGh1Yi5jb20vdGhlZnVvbmcxMTkvYWktcHl0aG9uLXRoY3MvYmxv\nYi9tYWluL2NvdW50ZXIuanNvbiIKICB9LAogICJ0b3RhbFZpc2l0cyI6IDEy\nMDcsCiAgInRvZGF5VmlzaXRzIjogMCwKICAidG90YWxMb2dpbnMiOiAxMDk4\nLAogICJsYXN0RGF0ZSI6ICIyMDI2LTEyLTIyIiwKICAidXBkYXRlZEF0Ijog\nIjIwMjYtMTItMjJUMDQ6NTU6NDAuMzYyWiIKfQ==\n",
   "encoding": "base64",
   "_links": {
     "self": "https://api.github.com/repos/thefuong119/ai-python-thcs/contents/counter.json?ref=main",
-    "git": "https://api.github.com/repos/thefuong119/ai-python-thcs/git/blobs/f42ae5b5bc0b63845cbe2878a183793b393256a3",
+    "git": "https://api.github.com/repos/thefuong119/ai-python-thcs/git/blobs/689c9315f775479f3008c1c4eccceaae4fb454cd",
     "html": "https://github.com/thefuong119/ai-python-thcs/blob/main/counter.json"
   },
-  "totalVisits": 1207,
-  "todayVisits": 0,
-  "totalLogins": 1098,
-  "lastDate": "2026-12-22",
-  "updatedAt": "2026-12-22T04:55:40.362Z"
+  "totalVisits": 1,
+  "todayVisits": 1,
+  "totalLogins": 0,
+  "lastDate": "2026-12-25",
+  "updatedAt": "2026-12-25T06:01:59.412Z"
 }
